@@ -358,8 +358,8 @@
      "latin": "Abelmesraim",
      "it": "Abel-Misraim",
      "en": "Abel-mizraim",
-     "descr_it": "luogo oltre il Giordano del lutto per Giacobbe",
-     "descr_en": "place beyond the Jordan of the mourning for Jacob",
+     "descr_it": "luogo oltre il Giordano del lutto per Giacobbe, detto «lutto dell'Egitto» (Gn 50,11)",
+     "descr_en": "place beyond the Jordan of the mourning for Jacob, called 'mourning of Egypt' (Gn 50:11)",
      "relations": [],
      "certain": true
     },
@@ -1043,8 +1043,8 @@
    "latin": "Abraham",
    "it": "Abramo",
    "en": "Abraham",
-   "descr_it": "patriarca, figlio di Terach, padre di Isacco e Ismaele",
-   "descr_en": "patriarch, son of Terah, father of Isaac and Ishmael",
+   "descr_it": "patriarca, figlio di Terach, padre di Isacco e Ismaele; Dio ne mutò il nome perché fosse padre di molti popoli (Gn 17,5)",
+   "descr_en": "patriarch, son of Terah, father of Isaac and Ishmael; God renamed him as father of many nations (Gn 17:5)",
    "relations": [
     {
      "rel": "child_of",
@@ -1077,8 +1077,8 @@
    "latin": "Abraham",
    "it": "Abramo",
    "en": "Abraham",
-   "descr_it": "patriarca, figlio di Terach, padre di Isacco e Ismaele",
-   "descr_en": "patriarch, son of Terah, father of Isaac and Ishmael",
+   "descr_it": "patriarca, figlio di Terach, padre di Isacco e Ismaele; Dio ne mutò il nome perché fosse padre di molti popoli (Gn 17,5)",
+   "descr_en": "patriarch, son of Terah, father of Isaac and Ishmael; God renamed him as father of many nations (Gn 17:5)",
    "relations": [
     {
      "rel": "same_as",
@@ -1096,8 +1096,8 @@
    "latin": "Abraham",
    "it": "Abramo",
    "en": "Abraham",
-   "descr_it": "patriarca, figlio di Terach, padre di Isacco e Ismaele",
-   "descr_en": "patriarch, son of Terah, father of Isaac and Ishmael",
+   "descr_it": "patriarca, figlio di Terach, padre di Isacco e Ismaele; Dio ne mutò il nome perché fosse padre di molti popoli (Gn 17,5)",
+   "descr_en": "patriarch, son of Terah, father of Isaac and Ishmael; God renamed him as father of many nations (Gn 17:5)",
    "relations": [
     {
      "rel": "same_as",
@@ -1115,8 +1115,8 @@
    "latin": "Abraham",
    "it": "Abramo",
    "en": "Abraham",
-   "descr_it": "patriarca, figlio di Terach, padre di Isacco e Ismaele",
-   "descr_en": "patriarch, son of Terah, father of Isaac and Ishmael",
+   "descr_it": "patriarca, figlio di Terach, padre di Isacco e Ismaele; Dio ne mutò il nome perché fosse padre di molti popoli (Gn 17,5)",
+   "descr_en": "patriarch, son of Terah, father of Isaac and Ishmael; God renamed him as father of many nations (Gn 17:5)",
    "relations": [
     {
      "rel": "same_as",
@@ -1134,8 +1134,8 @@
    "latin": "Abraham",
    "it": "Abramo",
    "en": "Abraham",
-   "descr_it": "patriarca, figlio di Terach, padre di Isacco e Ismaele",
-   "descr_en": "patriarch, son of Terah, father of Isaac and Ishmael",
+   "descr_it": "patriarca, figlio di Terach, padre di Isacco e Ismaele; Dio ne mutò il nome perché fosse padre di molti popoli (Gn 17,5)",
+   "descr_en": "patriarch, son of Terah, father of Isaac and Ishmael; God renamed him as father of many nations (Gn 17:5)",
    "relations": [
     {
      "rel": "same_as",
@@ -2619,8 +2619,8 @@
      "latin": "Aceldamach",
      "it": "Akeldamà",
      "en": "Akeldama",
-     "descr_it": "campo comprato col prezzo del tradimento di Giuda",
-     "descr_en": "field bought with the price of Judas's betrayal",
+     "descr_it": "campo comprato col prezzo del tradimento di Giuda, detto «campo di sangue» (At 1,19; Mt 27,8)",
+     "descr_en": "field bought with the price of Judas's betrayal, called 'field of blood' (Acts 1:19; Mt 27:8)",
      "relations": [],
      "certain": true
     }
@@ -5667,8 +5667,8 @@
      "latin": "Aser",
      "it": "Aser",
      "en": "Asher",
-     "descr_it": "ottavo figlio di Giacobbe, nato da Zilpa",
-     "descr_en": "eighth son of Jacob, born of Zilpah",
+     "descr_it": "ottavo figlio di Giacobbe, nato da Zilpa; Lia lo chiamò così perché le donne l'avrebbero detta beata (Gn 30,13)",
+     "descr_en": "eighth son of Jacob, born of Zilpah; Leah so named him because women would call her happy (Gn 30:13)",
      "relations": [
       {
        "rel": "child_of",
@@ -7108,8 +7108,8 @@
    "latin": "Baalpharasim",
    "it": "Baal-Perazìm",
    "en": "Baal-perazim",
-   "descr_it": "luogo presso Gerusalemme dove Davide vinse i Filistei",
-   "descr_en": "place near Jerusalem where David beat the Philistines",
+   "descr_it": "luogo presso Gerusalemme dove Davide vinse i Filistei, detto «signore delle brecce» (2 Sam 5,20)",
+   "descr_en": "place near Jerusalem where David beat the Philistines, called 'lord of breakthroughs' (2 Sam 5:20)",
    "relations": [],
    "certain": true
   },
@@ -7348,8 +7348,8 @@
      "latin": "Babylon",
      "it": "Babele",
      "en": "Babel",
-     "descr_it": "città di Nimrod in Sennaar, l'antica Babilonia",
-     "descr_en": "Nimrod's city in Shinar, ancient Babylon",
+     "descr_it": "città di Nimrod in Sennaar, l'antica Babilonia; detta Babele perché vi fu confusa la lingua di tutta la terra (Gn 11,9)",
+     "descr_en": "Nimrod's city in Shinar, ancient Babylon; called Babel because there the language of all the earth was confused (Gn 11:9)",
      "relations": [
       {
        "rel": "same_as",
@@ -7382,8 +7382,8 @@
    "latin": "Babylon",
    "it": "Babilonia",
    "en": "Babylon",
-   "descr_it": "città sull'Eufrate, capitale dell'impero babilonese",
-   "descr_en": "city on the Euphrates, capital of the Babylonian empire",
+   "descr_it": "città di Nimrod in Sennaar, l'antica Babilonia; detta Babele perché vi fu confusa la lingua di tutta la terra (Gn 11,9)",
+   "descr_en": "Nimrod's city in Shinar, ancient Babylon; called Babel because there the language of all the earth was confused (Gn 11:9)",
    "relations": [],
    "certain": true
   },
@@ -7757,8 +7757,8 @@
    "latin": "Barnabas",
    "it": "Barnaba",
    "en": "Barnabas",
-   "descr_it": "levita di Cipro, missionario compagno di Paolo",
-   "descr_en": "Levite from Cyprus, missionary companion of Paul",
+   "descr_it": "levita di Cipro, missionario compagno di Paolo; il nome datogli dagli apostoli significa «figlio della consolazione» (At 4,36)",
+   "descr_en": "Levite from Cyprus, missionary companion of Paul; the apostles' name for him means 'son of consolation' (Acts 4:36)",
    "relations": [],
    "certain": true
   },
@@ -8274,8 +8274,8 @@
    "latin": "Benammi",
    "it": "Ben-Ammi",
    "en": "Ben-ammi",
-   "descr_it": "figlio di Lot e della figlia minore, padre degli Ammoniti",
-   "descr_en": "son of Lot by his younger daughter, ancestor of the Ammonites",
+   "descr_it": "figlio di Lot e della figlia minore, padre degli Ammoniti; il nome significa «figlio del mio popolo» (Gn 19,38)",
+   "descr_en": "son of Lot by his younger daughter, ancestor of the Ammonites; his name means 'son of my people' (Gn 19:38)",
    "relations": [
     {
      "rel": "child_of",
@@ -8351,8 +8351,8 @@
      "latin": "Beniamin",
      "it": "Beniamino",
      "en": "Benjamin",
-     "descr_it": "ultimo figlio di Giacobbe e Rachele",
-     "descr_en": "youngest son of Jacob and Rachel",
+     "descr_it": "ultimo figlio di Giacobbe e Rachele; la madre morente lo chiamò «figlio del mio dolore», il padre «figlio della destra» (Gn 35,18)",
+     "descr_en": "youngest son of Jacob and Rachel; his dying mother called him 'son of my sorrow', his father 'son of the right hand' (Gn 35:18)",
      "relations": [
       {
        "rel": "child_of",
@@ -8648,8 +8648,8 @@
      "latin": "Beria",
      "it": "Beria",
      "en": "Beriah",
-     "descr_it": "figlio di Efraim nato in tempo di sventura",
-     "descr_en": "son of Ephraim born in a time of misfortune",
+     "descr_it": "figlio di Efraim, così chiamato perché nato in tempo di sventura per la sua casa (1 Cr 7,23)",
+     "descr_en": "son of Ephraim, so named because he was born when misfortune struck his house (1 Chr 7:23)",
      "relations": [
       {
        "rel": "child_of",
@@ -8700,8 +8700,8 @@
    "latin": "Bersabee",
    "it": "Bersabea",
    "en": "Beer-sheba",
-   "descr_it": "città e pozzi del Negheb, legata ai patriarchi",
-   "descr_en": "Negeb town and wells linked with the patriarchs",
+   "descr_it": "città e pozzi del Negheb, legata ai patriarchi; chiamata così per il giuramento che vi fu fatto (Gn 21,31)",
+   "descr_en": "Negeb town and wells linked with the patriarchs; named for the oath sworn there (Gn 21:31)",
    "relations": [],
    "certain": true
   },
@@ -8970,8 +8970,8 @@
    "latin": "Bethel",
    "it": "Betel",
    "en": "Bethel",
-   "descr_it": "città a nord di Gerusalemme, santuario di Giacobbe",
-   "descr_en": "town north of Jerusalem, Jacob's sanctuary",
+   "descr_it": "città a nord di Gerusalemme, santuario di Giacobbe, che la chiamò casa di Dio (Gn 28,17-19)",
+   "descr_en": "town north of Jerusalem, Jacob's sanctuary, which he called the house of God (Gn 28:17-19)",
    "relations": [
     {
      "rel": "same_as",
@@ -9334,8 +9334,8 @@
    "latin": "Boanerges",
    "it": "Boanerghes",
    "en": "Boanerges",
-   "descr_it": "soprannome dato da Gesù a Giacomo e Giovanni",
-   "descr_en": "nickname Jesus gave James and John",
+   "descr_it": "soprannome dato da Gesù a Giacomo e Giovanni: «figli del tuono» (Mc 3,17)",
+   "descr_en": "nickname Jesus gave James and John: 'sons of thunder' (Mk 3:17)",
    "relations": [
     {
      "rel": "child_of",
@@ -9638,8 +9638,8 @@
      "latin": "Cain",
      "it": "Caino",
      "en": "Cain",
-     "descr_it": "primogenito di Adamo ed Eva, uccise Abele",
-     "descr_en": "firstborn of Adam and Eve, killer of Abel",
+     "descr_it": "primogenito di Adamo ed Eva, uccise Abele; il nome ricorda la madre che disse di aver acquistato un uomo dal Signore (Gn 4,1)",
+     "descr_en": "firstborn of Adam and Eve, killer of Abel; his name recalls his mother's saying that she had gained a man from the Lord (Gn 4:1)",
      "relations": [
       {
        "rel": "child_of",
@@ -12756,8 +12756,8 @@
    "latin": "Horma",
    "it": "Corma",
    "en": "Hormah",
-   "descr_it": "città del Negheb, già Zefat, votata allo sterminio",
-   "descr_en": "Negeb town, formerly Zephath, put under the ban",
+   "descr_it": "città del Negheb, già Zefat, votata allo sterminio, da cui il nome (Gdc 1,17)",
+   "descr_en": "Negeb town, formerly Zephath, put under the ban, whence its name (Judg 1:17)",
    "relations": [],
    "certain": true
   },
@@ -13461,8 +13461,8 @@
      "latin": "Dan",
      "it": "Dan",
      "en": "Dan",
-     "descr_it": "figlio di Giacobbe e Bila, capostipite della tribù di Dan",
-     "descr_en": "son of Jacob and Bilhah, ancestor of the tribe of Dan",
+     "descr_it": "figlio di Giacobbe e Bila, capostipite della tribù di Dan; Rachele lo chiamò così perché Dio le aveva reso giustizia (Gn 30,6)",
+     "descr_en": "son of Jacob and Bilhah, ancestor of the tribe of Dan; Rachel so named him because God had judged in her favour (Gn 30:6)",
      "relations": [
       {
        "rel": "child_of",
@@ -14767,8 +14767,8 @@
      "latin": "Abenezer",
      "it": "Eben-Ezer",
      "en": "Ebenezer",
-     "descr_it": "pietra eretta da Samuele tra Mizpa e Sen",
-     "descr_en": "stone set up by Samuel between Mizpah and Shen",
+     "descr_it": "pietra eretta da Samuele tra Mizpa e Sen, detta «pietra dell'aiuto» (1 Sam 7,12)",
+     "descr_en": "stone set up by Samuel between Mizpah and Shen, called 'stone of help' (1 Sam 7:12)",
      "relations": [],
      "certain": true
     }
@@ -15093,8 +15093,8 @@
      "latin": "Esau",
      "it": "Esaù",
      "en": "Esau",
-     "descr_it": "figlio di Isacco, gemello di Giacobbe, detto anche Edom",
-     "descr_en": "son of Isaac, Jacob's twin, also called Edom",
+     "descr_it": "figlio di Isacco, gemello di Giacobbe, detto anche Edom, «rosso», per la minestra rossa che chiese (Gn 25,30)",
+     "descr_en": "son of Isaac, Jacob's twin, also called Edom, 'red', from the red stew he asked for (Gn 25:30)",
      "relations": [
       {
        "rel": "same_as",
@@ -15305,8 +15305,8 @@
      "latin": "Ephraim",
      "it": "Èfraim",
      "en": "Ephraim",
-     "descr_it": "secondo figlio di Giuseppe e Asenat, adottato da Giacobbe",
-     "descr_en": "second son of Joseph and Asenath, adopted by Jacob",
+     "descr_it": "secondo figlio di Giuseppe e Asenat, adottato da Giacobbe; il nome ricorda che Dio rese fecondo il padre nella terra della sua miseria (Gn 41,52)",
+     "descr_en": "second son of Joseph and Asenath, adopted by Jacob; his name recalls that God made his father fruitful in the land of his affliction (Gn 41:52)",
      "relations": [
       {
        "rel": "child_of",
@@ -16563,8 +16563,8 @@
      "latin": "Eliezer",
      "it": "Elièzer",
      "en": "Eliezer",
-     "descr_it": "secondo figlio di Mosè, padre di Recabia",
-     "descr_en": "second son of Moses, father of Rehabiah",
+     "descr_it": "secondo figlio di Mosè, padre di Recabia; il nome ricorda che Dio era stato l'aiuto del padre (Es 18,4)",
+     "descr_en": "second son of Moses, father of Rehabiah; his name recalls that God was his father's help (Ex 18:4)",
      "relations": [
       {
        "rel": "child_of",
@@ -18174,8 +18174,8 @@
    "latin": "Esau",
    "it": "Esaù",
    "en": "Esau",
-   "descr_it": "figlio maggiore di Isacco, gemello di Giacobbe, padre degli Edomiti",
-   "descr_en": "elder son of Isaac, Jacob's twin, father of the Edomites",
+   "descr_it": "figlio di Isacco, gemello di Giacobbe, detto anche Edom, «rosso», per la minestra rossa che chiese (Gn 25,30)",
+   "descr_en": "son of Isaac, Jacob's twin, also called Edom, 'red', from the red stew he asked for (Gn 25:30)",
    "relations": [
     {
      "rel": "child_of",
@@ -20248,8 +20248,8 @@
    "latin": "Gad",
    "it": "Gad",
    "en": "Gad",
-   "descr_it": "figlio di Giacobbe e Zilpa, capostipite della tribù di Gad",
-   "descr_en": "son of Jacob and Zilpah, ancestor of the tribe of Gad",
+   "descr_it": "figlio di Giacobbe e Zilpa, capostipite della tribù di Gad; Lia lo chiamò così per la buona sorte (Gn 30,11)",
+   "descr_en": "son of Jacob and Zilpah, ancestor of the tribe of Gad; Leah so named him for good fortune (Gn 30:11)",
    "relations": [
     {
      "rel": "child_of",
@@ -20508,8 +20508,8 @@
    "latin": "Galgala",
    "it": "Gàlgala",
    "en": "Gilgal",
-   "descr_it": "luogo tra Gerico e il Giordano, primo accampamento d'Israele",
-   "descr_en": "place between Jericho and the Jordan, Israel's first camp",
+   "descr_it": "luogo tra Gerico e il Giordano, primo accampamento d'Israele; chiamato così quando il Signore tolse l'obbrobrio d'Egitto (Gs 5,9)",
+   "descr_en": "place between Jericho and the Jordan, Israel's first camp; so named when the Lord removed the reproach of Egypt (Jos 5:9)",
    "relations": [],
    "certain": true
   },
@@ -20540,8 +20540,8 @@
    "latin": "Galgala",
    "it": "Gàlgala",
    "en": "Gilgal",
-   "descr_it": "Gàlgala nominata in Dt 11,30 presso i monti Ebal e Garizim",
-   "descr_en": "Gilgal named in Deut 11:30 near Ebal and Gerizim",
+   "descr_it": "luogo tra Gerico e il Giordano, primo accampamento d'Israele; chiamato così quando il Signore tolse l'obbrobrio d'Egitto (Gs 5,9)",
+   "descr_en": "place between Jericho and the Jordan, Israel's first camp; so named when the Lord removed the reproach of Egypt (Jos 5:9)",
    "relations": [
     {
      "rel": "same_as",
@@ -20875,8 +20875,8 @@
    "latin": "Gedeon",
    "it": "Gedeone",
    "en": "Gideon",
-   "descr_it": "giudice di Manasse, liberò Israele dai Madianiti; detto Ierub-Baal",
-   "descr_en": "judge from Manasseh who freed Israel from Midian; called Jerubbaal",
+   "descr_it": "giudice di Manasse, liberò Israele dai Madianiti; detto Ierub-Baal, «Baal contenda con lui», perché ne distrusse l'altare (Gdc 6,32)",
+   "descr_en": "judge from Manasseh who freed Israel from Midian; called Jerubbaal, 'let Baal contend with him', for he destroyed Baal's altar (Judg 6:32)",
    "relations": [
     {
      "rel": "child_of",
@@ -21301,8 +21301,8 @@
    "latin": "Iesus Christus",
    "it": "Gesù Cristo",
    "en": "Jesus Christ",
-   "descr_it": "Gesù di Nazaret, il Cristo",
-   "descr_en": "Jesus of Nazareth, the Christ",
+   "descr_it": "Gesù di Nazaret, il Cristo; il suo nome dice che salverà il suo popolo dai peccati (Mt 1,21); chiamato Emmanuele, «Dio con noi» (Mt 1,23)",
+   "descr_en": "Jesus of Nazareth, the Christ; his name says he will save his people from their sins (Mt 1:21); called Emmanuel, 'God with us' (Mt 1:23)",
    "relations": [],
    "certain": true
   },
@@ -21588,8 +21588,8 @@
      "latin": "Gersam",
      "it": "Ghersom",
      "en": "Gershom",
-     "descr_it": "Mosè lo ebbe come primogenito in terra di Madian",
-     "descr_en": "Moses' eldest, born in the land of Midian",
+     "descr_it": "primogenito di Mosè, nato in terra di Madian; il nome ricorda il padre forestiero in terra straniera (Es 2,22; 18,3)",
+     "descr_en": "Moses' eldest, born in the land of Midian; his name recalls his father, a stranger in a foreign land (Ex 2:22; 18:3)",
      "relations": [
       {
        "rel": "child_of",
@@ -21808,8 +21808,8 @@
    "latin": "Iacob",
    "it": "Giacobbe",
    "en": "Jacob",
-   "descr_it": "figlio di Isacco, padre delle dodici tribù, detto Israele",
-   "descr_en": "son of Isaac, father of the twelve tribes, called Israel",
+   "descr_it": "figlio di Isacco, padre delle dodici tribù; nacque tenendo il calcagno di Esaù e lo soppiantò (Gn 25,25; 27,36); detto Israele perché lottò con Dio (Gn 32,29)",
+   "descr_en": "son of Isaac, father of the twelve tribes; born holding Esau's heel, he supplanted him (Gn 25:25; 27:36); called Israel, for he strove with God (Gn 32:29)",
    "relations": [
     {
      "rel": "child_of",
@@ -23372,8 +23372,8 @@
      "latin": "Iudas",
      "it": "Giuda",
      "en": "Judah",
-     "descr_it": "quarto figlio di Giacobbe e Lia",
-     "descr_en": "fourth son of Jacob and Leah",
+     "descr_it": "quarto figlio di Giacobbe e Lia, così chiamato perché la madre volle lodare il Signore (Gn 29,35)",
+     "descr_en": "fourth son of Jacob and Leah, so named because his mother would praise the Lord (Gn 29:35)",
      "relations": [
       {
        "rel": "child_of",
@@ -23701,8 +23701,8 @@
    "latin": "Ioseph",
    "it": "Giuseppe",
    "en": "Joseph",
-   "descr_it": "figlio di Giacobbe e Rachele, venduto in Egitto e divenuto viceré",
-   "descr_en": "son of Jacob and Rachel, sold into Egypt, became viceroy",
+   "descr_it": "figlio di Giacobbe e Rachele, venduto in Egitto e divenuto viceré; Rachele lo chiamò così chiedendo al Signore un altro figlio (Gn 30,24)",
+   "descr_en": "son of Jacob and Rachel, sold into Egypt, became viceroy; Rachel so named him, asking the Lord for another son (Gn 30:24)",
    "relations": [
     {
      "rel": "child_of",
@@ -23725,8 +23725,8 @@
    "latin": "Ioseph",
    "it": "Giuseppe",
    "en": "Joseph",
-   "descr_it": "figlio di Giacobbe e Rachele, venduto in Egitto e divenuto viceré",
-   "descr_en": "son of Jacob and Rachel, sold into Egypt, became viceroy",
+   "descr_it": "figlio di Giacobbe e Rachele, venduto in Egitto e divenuto viceré; Rachele lo chiamò così chiedendo al Signore un altro figlio (Gn 30,24)",
+   "descr_en": "son of Jacob and Rachel, sold into Egypt, became viceroy; Rachel so named him, asking the Lord for another son (Gn 30:24)",
    "relations": [
     {
      "rel": "child_of",
@@ -23754,8 +23754,8 @@
    "latin": "Ioseph",
    "it": "Giuseppe",
    "en": "Joseph",
-   "descr_it": "figlio di Giacobbe e Rachele, venduto in Egitto e divenuto viceré",
-   "descr_en": "son of Jacob and Rachel, sold into Egypt, became viceroy",
+   "descr_it": "figlio di Giacobbe e Rachele, venduto in Egitto e divenuto viceré; Rachele lo chiamò così chiedendo al Signore un altro figlio (Gn 30,24)",
+   "descr_en": "son of Jacob and Rachel, sold into Egypt, became viceroy; Rachel so named him, asking the Lord for another son (Gn 30:24)",
    "relations": [
     {
      "rel": "child_of",
@@ -23783,8 +23783,8 @@
    "latin": "Ioseph",
    "it": "Giuseppe",
    "en": "Joseph",
-   "descr_it": "figlio di Giacobbe e Rachele, venduto in Egitto e divenuto viceré",
-   "descr_en": "son of Jacob and Rachel, sold into Egypt, became viceroy",
+   "descr_it": "figlio di Giacobbe e Rachele, venduto in Egitto e divenuto viceré; Rachele lo chiamò così chiedendo al Signore un altro figlio (Gn 30,24)",
+   "descr_en": "son of Jacob and Rachel, sold into Egypt, became viceroy; Rachel so named him, asking the Lord for another son (Gn 30:24)",
    "relations": [
     {
      "rel": "child_of",
@@ -23812,8 +23812,8 @@
    "latin": "Ioseph",
    "it": "Giuseppe",
    "en": "Joseph",
-   "descr_it": "figlio di Giacobbe e Rachele, venduto in Egitto e divenuto viceré",
-   "descr_en": "son of Jacob and Rachel, sold into Egypt, became viceroy",
+   "descr_it": "figlio di Giacobbe e Rachele, venduto in Egitto e divenuto viceré; Rachele lo chiamò così chiedendo al Signore un altro figlio (Gn 30,24)",
+   "descr_en": "son of Jacob and Rachel, sold into Egypt, became viceroy; Rachel so named him, asking the Lord for another son (Gn 30:24)",
    "relations": [
     {
      "rel": "child_of",
@@ -23841,8 +23841,8 @@
    "latin": "Ioseph",
    "it": "Giuseppe",
    "en": "Joseph",
-   "descr_it": "figlio di Giacobbe e Rachele, venduto in Egitto e divenuto viceré",
-   "descr_en": "son of Jacob and Rachel, sold into Egypt, became viceroy",
+   "descr_it": "figlio di Giacobbe e Rachele, venduto in Egitto e divenuto viceré; Rachele lo chiamò così chiedendo al Signore un altro figlio (Gn 30,24)",
+   "descr_en": "son of Jacob and Rachel, sold into Egypt, became viceroy; Rachel so named him, asking the Lord for another son (Gn 30:24)",
    "relations": [
     {
      "rel": "child_of",
@@ -24037,8 +24037,8 @@
      "latin": "Ioseph",
      "it": "Giuseppe",
      "en": "Joseph",
-     "descr_it": "levita di Cipro detto Barnaba",
-     "descr_en": "Levite of Cyprus called Barnabas",
+     "descr_it": "levita di Cipro detto Barnaba, «figlio della consolazione» (At 4,36)",
+     "descr_en": "Levite of Cyprus called Barnabas, 'son of consolation' (Acts 4:36)",
      "relations": [
       {
        "rel": "same_as",
@@ -24310,8 +24310,8 @@
    "latin": "Golgotha",
    "it": "Gòlgota",
    "en": "Golgotha",
-   "descr_it": "luogo della crocifissione di Gesù fuori Gerusalemme",
-   "descr_en": "place of Jesus' crucifixion outside Jerusalem",
+   "descr_it": "luogo della crocifissione di Gesù fuori Gerusalemme; il nome significa «luogo del cranio» (Mt 27,33)",
+   "descr_en": "place of Jesus' crucifixion outside Jerusalem; the name means 'place of the skull' (Mt 27:33)",
    "relations": [
     {
      "rel": "located_in",
@@ -25398,8 +25398,8 @@
    "latin": "Ichabod",
    "it": "Icabòd",
    "en": "Ichabod",
-   "descr_it": "figlio di Finees, nipote di Eli, nato alla presa dell'arca",
-   "descr_en": "son of Phinehas, grandson of Eli, born when the ark was taken",
+   "descr_it": "figlio di Finees, nipote di Eli, nato alla presa dell'arca; il nome dice che la gloria se n'è andata da Israele (1 Sam 4,21)",
+   "descr_en": "son of Phinehas, grandson of Eli, born when the ark was taken; his name says the glory has gone from Israel (1 Sam 4:21)",
    "relations": [
     {
      "rel": "child_of",
@@ -27585,8 +27585,8 @@
      "latin": "Barnabas",
      "it": "Barnaba",
      "en": "Barnabas",
-     "descr_it": "Barnaba, il cui nome originario era Iosès",
-     "descr_en": "Barnabas, whose original name was Joses",
+     "descr_it": "levita di Cipro, missionario compagno di Paolo; il nome datogli dagli apostoli significa «figlio della consolazione» (At 4,36)",
+     "descr_en": "Levite from Cyprus, missionary companion of Paul; the apostles' name for him means 'son of consolation' (Acts 4:36)",
      "relations": [
       {
        "rel": "same_as",
@@ -27923,8 +27923,8 @@
    "latin": "Isaac",
    "it": "Isacco",
    "en": "Isaac",
-   "descr_it": "figlio di Abramo e Sara, padre di Esaù e Giacobbe",
-   "descr_en": "son of Abraham and Sarah, father of Esau and Jacob",
+   "descr_it": "figlio di Abramo e Sara, padre di Esaù e Giacobbe; il suo nome richiama il riso di Sara (Gn 21,6)",
+   "descr_en": "son of Abraham and Sarah, father of Esau and Jacob; his name recalls Sarah's laughter (Gn 21:6)",
    "relations": [
     {
      "rel": "child_of",
@@ -27996,8 +27996,8 @@
      "latin": "Ismael",
      "it": "Ismaele",
      "en": "Ishmael",
-     "descr_it": "figlio di Abramo e della schiava Agar",
-     "descr_en": "son of Abraham and the slave Hagar",
+     "descr_it": "figlio di Abramo e della schiava Agar, così chiamato perché il Signore aveva ascoltato l'afflizione della madre (Gn 16,11)",
+     "descr_en": "son of Abraham and the slave Hagar, so named because the Lord had heard his mother's distress (Gn 16:11)",
      "relations": [
       {
        "rel": "child_of",
@@ -28162,8 +28162,8 @@
    "latin": "Israel",
    "it": "Israele",
    "en": "Israel",
-   "descr_it": "nome dato a Giacobbe dopo la lotta a Penuel",
-   "descr_en": "name given to Jacob after the struggle at Penuel",
+   "descr_it": "figlio di Isacco, padre delle dodici tribù; nacque tenendo il calcagno di Esaù e lo soppiantò (Gn 25,25; 27,36); detto Israele perché lottò con Dio (Gn 32,29)",
+   "descr_en": "son of Isaac, father of the twelve tribes; born holding Esau's heel, he supplanted him (Gn 25:25; 27:36); called Israel, for he strove with God (Gn 32:29)",
    "relations": [
     {
      "rel": "same_as",
@@ -28229,8 +28229,8 @@
      "latin": "Issachar",
      "it": "Issacar",
      "en": "Issachar",
-     "descr_it": "nono figlio di Giacobbe, quinto di Lia",
-     "descr_en": "ninth son of Jacob, fifth by Leah",
+     "descr_it": "nono figlio di Giacobbe, quinto di Lia; il nome ricorda la ricompensa che Dio le diede (Gn 30,18)",
+     "descr_en": "ninth son of Jacob, fifth by Leah; his name recalls the reward God gave her (Gn 30:18)",
      "relations": [
       {
        "rel": "child_of",
@@ -28514,8 +28514,8 @@
      "latin": "Iezrahel",
      "it": "Izreel",
      "en": "Jezreel",
-     "descr_it": "primogenito del profeta Osea, dal nome simbolico",
-     "descr_en": "firstborn of the prophet Hosea, given a symbolic name",
+     "descr_it": "primogenito del profeta Osea; il nome annuncia la punizione della casa di Ieu per il sangue di Izreel (Os 1,4)",
+     "descr_en": "firstborn of the prophet Hosea; his name announces punishment on Jehu's house for the blood of Jezreel (Hos 1:4)",
      "relations": [
       {
        "rel": "child_of",
@@ -29156,8 +29156,8 @@
    "latin": "Cibrottaava",
    "it": "Kibrot-Taava",
    "en": "Kibroth-hattaavah",
-   "descr_it": "accampamento nel deserto dove morirono i bramosi di carne",
-   "descr_en": "wilderness camp where those who craved meat died",
+   "descr_it": "accampamento nel deserto, chiamato così perché vi furono sepolti i bramosi di carne (Nm 11,34)",
+   "descr_en": "wilderness camp so named because those who craved meat were buried there (Nm 11:34)",
    "relations": [],
    "certain": true
   },
@@ -29518,8 +29518,8 @@
    "latin": "Lahairoi",
    "it": "Lacai-Roi",
    "en": "Beer-lahai-roi",
-   "descr_it": "pozzo nel deserto dove Agar incontrò l'angelo",
-   "descr_en": "well in the desert where Hagar met the angel",
+   "descr_it": "pozzo nel deserto dove Agar incontrò l'angelo; il nome significa «del Vivente che mi vede» (Gn 16,14)",
+   "descr_en": "well in the desert where Hagar met the angel; its name means 'of the Living One who sees me' (Gn 16:14)",
    "relations": [],
    "certain": true
   },
@@ -29808,8 +29808,8 @@
    "latin": "Levi",
    "it": "Levi",
    "en": "Levi",
-   "descr_it": "figlio di Giacobbe e Lia, capostipite della tribù di Levi",
-   "descr_en": "son of Jacob and Leah, ancestor of the tribe of Levi",
+   "descr_it": "figlio di Giacobbe e Lia, capostipite della tribù di Levi; il nome esprime la speranza della madre che il marito si unisse a lei (Gn 29,34)",
+   "descr_en": "son of Jacob and Leah, ancestor of the tribe of Levi; his name voices his mother's hope that her husband would be joined to her (Gn 29:34)",
    "relations": [
     {
      "rel": "child_of",
@@ -30239,8 +30239,8 @@
    "latin": "Sitna",
    "it": "Lite",
    "en": "Sitnah",
-   "descr_it": "pozzo scavato da Isacco presso Gerar, conteso",
-   "descr_en": "well dug by Isaac near Gerar, fought over",
+   "descr_it": "pozzo scavato da Isacco presso Gerar, conteso, perciò chiamato «inimicizia» (Gn 26,21)",
+   "descr_en": "well dug by Isaac near Gerar, fought over, hence named 'enmity' (Gn 26:21)",
    "relations": [],
    "certain": false
   },
@@ -30995,8 +30995,8 @@
    "latin": "Mahanaim",
    "it": "Macanaim",
    "en": "Mahanaim",
-   "descr_it": "città levitica di Galaad, capitale di Is-Baal",
-   "descr_en": "Levitical city of Gilead, capital of Ishbaal",
+   "descr_it": "città levitica di Galaad, capitale di Is-Baal; Giacobbe la chiamò «accampamento» vedendovi l'accampamento di Dio (Gn 32,3)",
+   "descr_en": "Levitical city of Gilead, capital of Ishbaal; Jacob named it 'camp' when he saw God's camp there (Gn 32:3)",
    "relations": [
     {
      "rel": "located_in",
@@ -31794,8 +31794,8 @@
    "latin": "Manasses",
    "it": "Manasse",
    "en": "Manasseh",
-   "descr_it": "primogenito di Giuseppe e Asenat",
-   "descr_en": "firstborn of Joseph and Asenath",
+   "descr_it": "primogenito di Giuseppe e Asenat, così chiamato perché Dio aveva fatto dimenticare al padre i suoi affanni (Gn 41,51)",
+   "descr_en": "firstborn of Joseph and Asenath, so named because God had made his father forget his troubles (Gn 41:51)",
    "relations": [
     {
      "rel": "child_of",
@@ -32031,8 +32031,8 @@
    "latin": "Mara",
    "it": "Mara",
    "en": "Marah",
-   "descr_it": "primo accampamento dopo il Mar Rosso, dalle acque amare",
-   "descr_en": "first camp after the Red Sea, with bitter water",
+   "descr_it": "primo accampamento dopo il Mar Rosso, chiamato «amarezza» per le sue acque amare (Es 15,23)",
+   "descr_en": "first camp after the Red Sea, named 'bitterness' for its bitter water (Ex 15:23)",
    "relations": [],
    "certain": true
   },
@@ -32231,8 +32231,8 @@
    "latin": "Massa et Meriba",
    "it": "Massa e Meriba",
    "en": "Massah and Meribah",
-   "descr_it": "località desertica in cui Israele tentò il Signore",
-   "descr_en": "desert site where Israel put the Lord to the test",
+   "descr_it": "località desertica, chiamata «prova» e «contesa» perché Israele vi contese e tentò il Signore (Es 17,7)",
+   "descr_en": "desert site named 'testing' and 'quarrel' because Israel quarrelled there and put the Lord to the test (Ex 17:7)",
    "relations": [],
    "certain": true
   },
@@ -32537,8 +32537,8 @@
    "latin": "Melchisedech",
    "it": "Melchisedek",
    "en": "Melchizedek",
-   "descr_it": "re di Salem e sacerdote che benedisse Abramo",
-   "descr_en": "king of Salem and priest who blessed Abraham",
+   "descr_it": "re di Salem e sacerdote che benedisse Abramo; il nome significa «re di giustizia», e re di Salem «re di pace» (Eb 7,2)",
+   "descr_en": "king of Salem and priest who blessed Abraham; his name means 'king of righteousness', and king of Salem 'king of peace' (Heb 7:2)",
    "relations": [],
    "certain": true
   },
@@ -32550,8 +32550,8 @@
    "latin": "Melchisedech",
    "it": "Melchisedek",
    "en": "Melchizedek",
-   "descr_it": "il re-sacerdote di Salem nella tradizione giudaica",
-   "descr_en": "the priest-king of Salem in Jewish tradition",
+   "descr_it": "re di Salem e sacerdote che benedisse Abramo; il nome significa «re di giustizia», e re di Salem «re di pace» (Eb 7,2)",
+   "descr_en": "king of Salem and priest who blessed Abraham; his name means 'king of righteousness', and king of Salem 'king of peace' (Heb 7:2)",
    "relations": [
     {
      "rel": "same_as",
@@ -32569,8 +32569,8 @@
    "latin": "Melchisedech",
    "it": "Melchisedek",
    "en": "Melchizedek",
-   "descr_it": "il re-sacerdote di Salem nella Lettera agli Ebrei",
-   "descr_en": "the priest-king of Salem in the Letter to the Hebrews",
+   "descr_it": "re di Salem e sacerdote che benedisse Abramo; il nome significa «re di giustizia», e re di Salem «re di pace» (Eb 7,2)",
+   "descr_en": "king of Salem and priest who blessed Abraham; his name means 'king of righteousness', and king of Salem 'king of peace' (Heb 7:2)",
    "relations": [
     {
      "rel": "same_as",
@@ -32819,8 +32819,8 @@
      "latin": "Meriba",
      "it": "Meriba",
      "en": "Meribah",
-     "descr_it": "luogo presso Refidim, detto Massa e Meriba",
-     "descr_en": "place near Rephidim, called Massah and Meribah",
+     "descr_it": "località desertica, chiamata «prova» e «contesa» perché Israele vi contese e tentò il Signore (Es 17,7)",
+     "descr_en": "desert site named 'testing' and 'quarrel' because Israel quarrelled there and put the Lord to the test (Ex 17:7)",
      "relations": [],
      "certain": true
     }
@@ -34038,8 +34038,8 @@
      "latin": "Maspha",
      "it": "Mizpa",
      "en": "Mizpah",
-     "descr_it": "luogo in Galaad, del patto Giacobbe-Labano e di Iefte",
-     "descr_en": "site in Gilead, of the Jacob-Laban covenant and of Jephthah",
+     "descr_it": "luogo in Galaad, del patto Giacobbe-Labano e di Iefte; detto «vedetta» perché il Signore vegliasse tra loro (Gn 31,49)",
+     "descr_en": "site in Gilead, of the Jacob-Laban covenant and of Jephthah; called 'watchtower', for the Lord would watch between them (Gn 31:49)",
      "relations": [
       {
        "rel": "located_in",
@@ -34350,8 +34350,8 @@
    "latin": "Moyses",
    "it": "Mosè",
    "en": "Moses",
-   "descr_it": "condottiero e legislatore che guidò Israele fuori dall'Egitto",
-   "descr_en": "leader and lawgiver who led Israel out of Egypt",
+   "descr_it": "condottiero e legislatore che guidò Israele fuori dall'Egitto; la figlia del faraone lo chiamò così perché lo aveva tratto dalle acque (Es 2,10)",
+   "descr_en": "leader and lawgiver who led Israel out of Egypt; Pharaoh's daughter so named him because she drew him out of the water (Ex 2:10)",
    "relations": [
     {
      "rel": "child_of",
@@ -34581,8 +34581,8 @@
    "latin": "Nabal",
    "it": "Nabal",
    "en": "Nabal",
-   "descr_it": "ricco calebita di Maon, primo marito di Abigail",
-   "descr_en": "wealthy Calebite of Maon, first husband of Abigail",
+   "descr_it": "ricco calebita di Maon, primo marito di Abigail; stolto come dice il suo nome (1 Sam 25,25)",
+   "descr_en": "wealthy Calebite of Maon, first husband of Abigail; a fool, as his name says (1 Sam 25:25)",
    "relations": [
     {
      "rel": "spouse_of",
@@ -35461,8 +35461,8 @@
      "latin": "Nephthali",
      "it": "Nèftali",
      "en": "Naphtali",
-     "descr_it": "figlio di Giacobbe e Bila, capostipite di una tribù",
-     "descr_en": "son of Jacob and Bilhah, ancestor of a tribe",
+     "descr_it": "figlio di Giacobbe e Bila, capostipite di una tribù; il nome ricorda la lotta di Rachele con la sorella (Gn 30,8)",
+     "descr_en": "son of Jacob and Bilhah, ancestor of a tribe; his name recalls Rachel's struggle with her sister (Gn 30:8)",
      "relations": [
       {
        "rel": "child_of",
@@ -35788,8 +35788,8 @@
    "latin": "Noe",
    "it": "Noè",
    "en": "Noah",
-   "descr_it": "patriarca giusto salvato dal diluvio nell'arca",
-   "descr_en": "righteous patriarch saved from the flood in the ark",
+   "descr_it": "patriarca giusto salvato dal diluvio nell'arca; il padre lo chiamò così sperando che desse conforto dalla fatica (Gn 5,29)",
+   "descr_en": "righteous patriarch saved from the flood in the ark; his father so named him, hoping he would bring relief from toil (Gn 5:29)",
    "relations": [
     {
      "rel": "child_of",
@@ -35819,8 +35819,8 @@
    "latin": "Noemi",
    "it": "Noemi",
    "en": "Naomi",
-   "descr_it": "betlemita, moglie di Elimelech e suocera di Rut",
-   "descr_en": "woman of Bethlehem, wife of Elimelech, mother-in-law of Ruth",
+   "descr_it": "betlemita, moglie di Elimelech e suocera di Rut; volle chiamarsi Mara, «amara», non più Noemi, «bella» (Rt 1,20)",
+   "descr_en": "woman of Bethlehem, wife of Elimelech, mother-in-law of Ruth; she would be called Mara, 'bitter', no longer Naomi, 'beautiful' (Ru 1:20)",
    "relations": [
     {
      "rel": "spouse_of",
@@ -37720,8 +37720,8 @@
    "latin": "Phaleg",
    "it": "Peleg",
    "en": "Peleg",
-   "descr_it": "figlio di Eber, ai cui giorni la terra fu divisa",
-   "descr_en": "son of Eber, in whose days the earth was divided",
+   "descr_it": "figlio di Eber, chiamato così perché ai suoi giorni la terra fu divisa (Gn 10,25)",
+   "descr_en": "son of Eber, so named because in his days the earth was divided (Gn 10:25)",
    "relations": [
     {
      "rel": "child_of",
@@ -37813,8 +37813,8 @@
    "latin": "Phanuel",
    "it": "Penuel",
    "en": "Penuel",
-   "descr_it": "luogo sullo Iabbok dove Giacobbe lottò con Dio",
-   "descr_en": "place on the Jabbok where Jacob wrestled with God",
+   "descr_it": "luogo sullo Iabbok dove Giacobbe lottò con Dio; lo chiamò così perché vi aveva visto Dio faccia a faccia (Gn 32,31)",
+   "descr_en": "place on the Jabbok where Jacob wrestled with God; he named it for seeing God face to face (Gn 32:31)",
    "relations": [],
    "certain": true
   },
@@ -37898,8 +37898,8 @@
      "latin": "Phares",
      "it": "Perez",
      "en": "Perez",
-     "descr_it": "figlio di Giuda e Tamar, antenato del messia",
-     "descr_en": "son of Judah and Tamar, ancestor of the Messiah",
+     "descr_it": "figlio di Giuda e Tamar, antenato del messia; chiamato così per la breccia che si aprì nascendo (Gn 38,29)",
+     "descr_en": "son of Judah and Tamar, ancestor of the Messiah; named for the breach he made at his birth (Gn 38:29)",
      "relations": [
       {
        "rel": "child_of",
@@ -38164,8 +38164,8 @@
    "latin": "Simon Petrus",
    "it": "Pietro",
    "en": "Peter",
-   "descr_it": "Simone figlio di Giovanni, primo degli apostoli",
-   "descr_en": "Simon son of John, first of the apostles",
+   "descr_it": "Simone figlio di Giovanni, primo degli apostoli; Gesù lo chiamò Cefa, cioè Pietro, la pietra su cui edifica la Chiesa (Gv 1,42; Mt 16,18)",
+   "descr_en": "Simon son of John, first of the apostles; Jesus called him Cephas, that is Peter, the rock on which he builds his Church (Jn 1:42; Mt 16:18)",
    "relations": [
     {
      "rel": "sibling_of",
@@ -39274,8 +39274,8 @@
      "latin": "Rehoboth",
      "it": "Recobot",
      "en": "Rehoboth",
-     "descr_it": "pozzo scavato da Isacco presso Gerar",
-     "descr_en": "well dug by Isaac near Gerar",
+     "descr_it": "pozzo scavato da Isacco presso Gerar, non conteso; chiamato «spazio» perché il Signore aveva fatto loro largo (Gn 26,22)",
+     "descr_en": "well dug by Isaac near Gerar, not disputed; named 'room' because the Lord had made room for them (Gn 26:22)",
      "relations": [],
      "certain": true
     },
@@ -40043,8 +40043,8 @@
    "latin": "Ruben",
    "it": "Ruben",
    "en": "Reuben",
-   "descr_it": "primogenito di Giacobbe e Lia",
-   "descr_en": "firstborn of Jacob and Leah",
+   "descr_it": "primogenito di Giacobbe e Lia, così chiamato perché il Signore aveva visto l'umiliazione della madre (Gn 29,32)",
+   "descr_en": "firstborn of Jacob and Leah, so named because the Lord had seen his mother's misery (Gn 29:32)",
    "relations": [
     {
      "rel": "child_of",
@@ -40744,8 +40744,8 @@
    "latin": "Salomon",
    "it": "Salomone",
    "en": "Solomon",
-   "descr_it": "figlio di Davide e Betsabea, terzo re di Israele",
-   "descr_en": "son of David and Bathsheba, third king of Israel",
+   "descr_it": "figlio di Davide e Betsabea, terzo re di Israele; Natan lo chiamò Iedidia, «amato dal Signore» (2 Sam 12,25)",
+   "descr_en": "son of David and Bathsheba, third king of Israel; Nathan named him Jedidiah, 'beloved of the Lord' (2 Sam 12:25)",
    "relations": [
     {
      "rel": "child_of",
@@ -41006,8 +41006,8 @@
      "latin": "Samuel",
      "it": "Samuele",
      "en": "Samuel",
-     "descr_it": "profeta e giudice, figlio di Elkana e Anna",
-     "descr_en": "prophet and judge, son of Elkanah and Hannah",
+     "descr_it": "profeta e giudice, figlio di Elkana e Anna; così chiamato perché la madre lo aveva chiesto al Signore (1 Sam 1,20)",
+     "descr_en": "prophet and judge, son of Elkanah and Hannah; so named because his mother had asked the Lord for him (1 Sam 1:20)",
      "relations": [
       {
        "rel": "child_of",
@@ -43159,8 +43159,8 @@
    "latin": "Seth",
    "it": "Set",
    "en": "Seth",
-   "descr_it": "terzo figlio di Adamo ed Eva",
-   "descr_en": "third son of Adam and Eve",
+   "descr_it": "terzo figlio di Adamo ed Eva, così chiamato perché Dio lo aveva posto al posto di Abele (Gn 4,25)",
+   "descr_en": "third son of Adam and Eve, so named because God had appointed him in place of Abel (Gn 4:25)",
    "relations": [
     {
      "rel": "child_of",
@@ -43414,8 +43414,8 @@
    "latin": "Siloe",
    "it": "Sìloe",
    "en": "Siloam",
-   "descr_it": "canale e piscina di Gerusalemme alimentati dal Ghicon",
-   "descr_en": "Jerusalem channel and pool fed by Gihon",
+   "descr_it": "canale e piscina di Gerusalemme alimentati dal Ghicon; il nome significa «Inviato» (Gv 9,7)",
+   "descr_en": "Jerusalem channel and pool fed by Gihon; the name means 'Sent' (Jn 9:7)",
    "relations": [],
    "certain": true
   },
@@ -43712,8 +43712,8 @@
      "latin": "Simeon",
      "it": "Simeone",
      "en": "Simeon",
-     "descr_it": "secondo figlio di Giacobbe e Lia",
-     "descr_en": "second son of Jacob and Leah",
+     "descr_it": "secondo figlio di Giacobbe e Lia, così chiamato perché il Signore aveva udito che la madre era trascurata (Gn 29,33)",
+     "descr_en": "second son of Jacob and Leah, so named because the Lord had heard his mother was unloved (Gn 29:33)",
      "relations": [
       {
        "rel": "child_of",
@@ -43795,8 +43795,8 @@
      "latin": "Simon Petrus",
      "it": "Pietro",
      "en": "Peter",
-     "descr_it": "Simone figlio di Giovanni, primo degli apostoli",
-     "descr_en": "Simon son of John, first of the apostles",
+     "descr_it": "Simone figlio di Giovanni, primo degli apostoli; Gesù lo chiamò Cefa, cioè Pietro, la pietra su cui edifica la Chiesa (Gv 1,42; Mt 16,18)",
+     "descr_en": "Simon son of John, first of the apostles; Jesus called him Cephas, that is Peter, the rock on which he builds his Church (Jn 1:42; Mt 16:18)",
      "relations": [],
      "certain": true
     }
@@ -43815,8 +43815,8 @@
      "latin": "Simon Petrus",
      "it": "Pietro",
      "en": "Peter",
-     "descr_it": "Simone figlio di Giovanni, primo degli apostoli",
-     "descr_en": "Simon son of John, first of the apostles",
+     "descr_it": "Simone figlio di Giovanni, primo degli apostoli; Gesù lo chiamò Cefa, cioè Pietro, la pietra su cui edifica la Chiesa (Gv 1,42; Mt 16,18)",
+     "descr_en": "Simon son of John, first of the apostles; Jesus called him Cephas, that is Peter, the rock on which he builds his Church (Jn 1:42; Mt 16:18)",
      "relations": [
       {
        "rel": "same_as",
@@ -44712,8 +44712,8 @@
      "latin": "Succoth",
      "it": "Succot",
      "en": "Succoth",
-     "descr_it": "città di Gad nella valle del Giordano",
-     "descr_en": "town of Gad in the Jordan valley",
+     "descr_it": "città di Gad nella valle del Giordano, detta «capanne» per i ripari che vi fece Giacobbe (Gn 33,17)",
+     "descr_en": "town of Gad in the Jordan valley, called 'booths' for the shelters Jacob made there (Gn 33:17)",
      "relations": [
       {
        "rel": "located_in",
@@ -48094,8 +48094,8 @@
      "latin": "Zabulon",
      "it": "Zàbulon",
      "en": "Zebulun",
-     "descr_it": "decimo figlio di Giacobbe, sesto di Lia",
-     "descr_en": "tenth son of Jacob, sixth by Leah",
+     "descr_it": "decimo figlio di Giacobbe, sesto di Lia; il nome ricorda il dono di Dio e l'onore che lei sperava dal marito (Gn 30,20)",
+     "descr_en": "tenth son of Jacob, sixth by Leah; his name recalls God's gift and the honour she hoped for from her husband (Gn 30:20)",
      "relations": [
       {
        "rel": "child_of",
@@ -49269,8 +49269,8 @@
      "latin": "Zara",
      "it": "Zerach",
      "en": "Zerah",
-     "descr_it": "figlio di Giuda e Tamar, gemello di Perez",
-     "descr_en": "son of Judah and Tamar, twin of Perez",
+     "descr_it": "figlio di Giuda e Tamar, gemello di Perez; il nome significa «sorgere del sole» (Gn 38,30)",
+     "descr_en": "son of Judah and Tamar, twin of Perez; his name means 'sunrise' (Gn 38:30)",
      "relations": [
       {
        "rel": "child_of",

@@ -554,8 +554,8 @@
    "latin": "Absque misericordia",
    "it": "Non-amata",
    "en": "Lo-ruhamah",
-   "descr_it": "figlia di Osea e Gomer dal nome simbolico",
-   "descr_en": "daughter of Hosea and Gomer with a symbolic name",
+   "descr_it": "figlia di Osea e Gomer, il cui nome dice che Dio non avrà più misericordia d'Israele (Os 1,6)",
+   "descr_en": "daughter of Hosea and Gomer, whose name says God will no longer show mercy to Israel (Hos 1:6)",
    "attested": [
     "btu:os.1.6",
     "btu:os.1.8"
@@ -5838,8 +5838,8 @@
    "latin": "Bariesu",
    "it": "Bar-Iesus",
    "en": "Bar-Jesus",
-   "descr_it": "mago giudeo di Pafo, detto Elimas, che si oppose a Paolo",
-   "descr_en": "Jewish magician of Paphos, called Elymas, who opposed Paul",
+   "descr_it": "mago giudeo di Pafo, detto Elimas, cioè «mago», che si oppose a Paolo (At 13,8)",
+   "descr_en": "Jewish magician of Paphos, called Elymas, that is 'magician', who opposed Paul (Acts 13:8)",
    "attested": [
     "btu:act.13.6",
     "btu:act.13.8"
@@ -13906,8 +13906,8 @@
    "latin": "Iabes",
    "it": "Iabes",
    "en": "Jabez",
-   "descr_it": "giudeo onorato, nato nel dolore, la cui preghiera fu esaudita",
-   "descr_en": "honoured Judahite, named for his birth pain, whose prayer God granted",
+   "descr_it": "giudeo onorato, così chiamato perché la madre lo partorì nel dolore (1 Cr 4,9); Dio esaudì la sua preghiera",
+   "descr_en": "honoured Judahite, so named because his mother bore him in pain (1 Chr 4:9); God granted his prayer",
    "attested": [
     "btu:1par.4.9",
     "btu:1par.4.10"
@@ -25195,8 +25195,8 @@
    "latin": "Non populus meus",
    "it": "Non-popolo-mio",
    "en": "Lo-ammi",
-   "descr_it": "figlio di Osea e Gomer dal nome simbolico",
-   "descr_en": "son of Hosea and Gomer with a symbolic name",
+   "descr_it": "figlio di Osea e Gomer, il cui nome dice che Israele non è più il popolo di Dio (Os 1,9)",
+   "descr_en": "son of Hosea and Gomer, whose name says Israel is no longer God's people (Hos 1:9)",
    "attested": [
     "btu:os.1.9"
    ],
@@ -30521,8 +30521,8 @@
    "latin": "Seariasub",
    "it": "Seariasùb",
    "en": "Shear-jashub",
-   "descr_it": "figlio di Isaia, dal nome simbolico",
-   "descr_en": "son of Isaiah, bearing a symbolic name",
+   "descr_it": "figlio di Isaia, il cui nome annuncia che un resto ritornerà (Is 7,3)",
+   "descr_en": "son of Isaiah, whose name announces that a remnant will return (Is 7:3)",
    "attested": [
     "btu:is.7.3"
    ],
@@ -38938,8 +38938,8 @@
    "latin": "Esec",
    "it": "Esek",
    "en": "Esek",
-   "descr_it": "pozzo presso Gerar conteso dai pastori di Isacco",
-   "descr_en": "well near Gerar disputed by Isaac's herdsmen",
+   "descr_it": "pozzo presso Gerar conteso dai pastori di Isacco, perciò chiamato «contesa» (Gn 26,20)",
+   "descr_en": "well near Gerar disputed by Isaac's herdsmen, hence named 'contention' (Gn 26:20)",
    "attested": [
     "btu:gn.26.20"
    ],
@@ -39061,8 +39061,8 @@
    "latin": "fons Invocantis",
    "it": "En-Kore",
    "en": "En-hakkore",
-   "descr_it": "fonte a Lechi aperta da Dio per Sansone assetato",
-   "descr_en": "spring at Lehi that God opened for the thirsty Samson",
+   "descr_it": "fonte a Lechi aperta da Dio per Sansone assetato, chiamata così perché egli lo aveva invocato (Gdc 15,19)",
+   "descr_en": "spring at Lehi that God opened for the thirsty Samson, named for his calling on God (Judg 15:19)",
    "attested": [
     "btu:idc.15.19"
    ],
@@ -41357,8 +41357,8 @@
    "latin": "Pharesoza",
    "it": "Peres-Uzzà",
    "en": "Perez-uzza",
-   "descr_it": "luogo dove Uzzà fu colpito presso l'arca",
-   "descr_en": "place where Uzzah was struck down beside the ark",
+   "descr_it": "luogo dove Uzzà fu colpito presso l'arca, detto «breccia di Uzzà» (2 Sam 6,8)",
+   "descr_en": "place where Uzzah was struck down beside the ark, called 'breach of Uzzah' (2 Sam 6:8)",
    "attested": [
     "btu:2sam.6.8",
     "btu:1par.13.11"
@@ -42048,8 +42048,8 @@
    "latin": "Ramathlehi",
    "it": "Ramat-Lechì",
    "en": "Ramath-lehi",
-   "descr_it": "luogo dove Sansone gettò la mascella d'asino",
-   "descr_en": "place where Samson threw away the jawbone",
+   "descr_it": "luogo dove Sansone gettò la mascella d'asino, detto «altura della mascella» (Gdc 15,17)",
+   "descr_en": "place where Samson threw away the jawbone, called 'height of the jawbone' (Judg 15:17)",
    "attested": [
     "btu:idc.15.17"
    ],
@@ -43190,8 +43190,8 @@
    "latin": "Tabera",
    "it": "Taberà",
    "en": "Taberah",
-   "descr_it": "luogo del deserto dove arse il fuoco del Signore",
-   "descr_en": "wilderness place where the Lord's fire burned",
+   "descr_it": "luogo del deserto chiamato così perché vi arse il fuoco del Signore (Nm 11,3)",
+   "descr_en": "wilderness place so named because the Lord's fire burned there (Nm 11:3)",
    "attested": [
     "btu:nm.11.3",
     "btu:dt.9.22"
