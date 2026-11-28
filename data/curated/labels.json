@@ -1515,7 +1515,11 @@
    "btu:act.4.36": {
     "as": "name",
     "editions": {
-     "NVBSE": "Ioseph"
+     "CEI2008": "Giuseppe",
+     "DRB": "Joseph",
+     "NABRE": "Joseph",
+     "NVBSE": "Ioseph",
+     "VGCL": "Joseph"
     }
    }
   },
