@@ -158,8 +158,8 @@
     "en": "Abel-mizraim"
    },
    "description": {
-    "it": "luogo oltre il Giordano del lutto per Giacobbe",
-    "en": "place beyond the Jordan of the mourning for Jacob"
+    "it": "luogo oltre il Giordano del lutto per Giacobbe, detto «lutto dell'Egitto» (Gn 50,11)",
+    "en": "place beyond the Jordan of the mourning for Jacob, called 'mourning of Egypt' (Gn 50:11)"
    },
    "attested": [
     "btu:gn.50.10",
@@ -195,8 +195,8 @@
     "en": "Ebenezer"
    },
    "description": {
-    "it": "pietra eretta da Samuele tra Mizpa e Sen",
-    "en": "stone set up by Samuel between Mizpah and Shen"
+    "it": "pietra eretta da Samuele tra Mizpa e Sen, detta «pietra dell'aiuto» (1 Sam 7,12)",
+    "en": "stone set up by Samuel between Mizpah and Shen, called 'stone of help' (1 Sam 7:12)"
    },
    "attested": [
     "btu:1sam.7.12"
@@ -4676,8 +4676,8 @@
     "en": "Baal-perazim"
    },
    "description": {
-    "it": "luogo presso Gerusalemme dove Davide vinse i Filistei",
-    "en": "place near Jerusalem where David beat the Philistines"
+    "it": "luogo presso Gerusalemme dove Davide vinse i Filistei, detto «signore delle brecce» (2 Sam 5,20)",
+    "en": "place near Jerusalem where David beat the Philistines, called 'lord of breakthroughs' (2 Sam 5:20)"
    },
    "attested": [
     "btu:2sam.5.20",
@@ -4820,8 +4820,8 @@
     "en": "Babel"
    },
    "description": {
-    "it": "città di Nimrod in Sennaar, l'antica Babilonia",
-    "en": "Nimrod's city in Shinar, ancient Babylon"
+    "it": "città di Nimrod in Sennaar, l'antica Babilonia; detta Babele perché vi fu confusa la lingua di tutta la terra (Gn 11,9)",
+    "en": "Nimrod's city in Shinar, ancient Babylon; called Babel because there the language of all the earth was confused (Gn 11:9)"
    },
    "attested": [
     "btu:gn.10.10",
@@ -5546,8 +5546,8 @@
     "en": "Beer-sheba"
    },
    "description": {
-    "it": "città e pozzi del Negheb, legata ai patriarchi",
-    "en": "Negeb town and wells linked with the patriarchs"
+    "it": "città e pozzi del Negheb, legata ai patriarchi; chiamata così per il giuramento che vi fu fatto (Gn 21,31)",
+    "en": "Negeb town and wells linked with the patriarchs; named for the oath sworn there (Gn 21:31)"
    },
    "attested": [
     "btu:gn.21.14",
@@ -6184,8 +6184,8 @@
     "en": "Bethel"
    },
    "description": {
-    "it": "città a nord di Gerusalemme, santuario di Giacobbe",
-    "en": "town north of Jerusalem, Jacob's sanctuary"
+    "it": "città a nord di Gerusalemme, santuario di Giacobbe, che la chiamò casa di Dio (Gn 28,17-19)",
+    "en": "town north of Jerusalem, Jacob's sanctuary, which he called the house of God (Gn 28:17-19)"
    },
    "attested": [
     "btu:gn.12.8",
@@ -10013,8 +10013,8 @@
     "en": "Kibroth-hattaavah"
    },
    "description": {
-    "it": "accampamento nel deserto dove morirono i bramosi di carne",
-    "en": "wilderness camp where those who craved meat died"
+    "it": "accampamento nel deserto, chiamato così perché vi furono sepolti i bramosi di carne (Nm 11,34)",
+    "en": "wilderness camp so named because those who craved meat were buried there (Nm 11:34)"
    },
    "attested": [
     "btu:nm.11.34",
@@ -12916,8 +12916,8 @@
     "en": "Esek"
    },
    "description": {
-    "it": "pozzo presso Gerar conteso dai pastori di Isacco",
-    "en": "well near Gerar disputed by Isaac's herdsmen"
+    "it": "pozzo presso Gerar conteso dai pastori di Isacco, perciò chiamato «contesa» (Gn 26,20)",
+    "en": "well near Gerar disputed by Isaac's herdsmen, hence named 'contention' (Gn 26:20)"
    },
    "attested": [
     "btu:gn.26.20"
@@ -13395,8 +13395,8 @@
     "en": "En-hakkore"
    },
    "description": {
-    "it": "fonte a Lechi aperta da Dio per Sansone assetato",
-    "en": "spring at Lehi that God opened for the thirsty Samson"
+    "it": "fonte a Lechi aperta da Dio per Sansone assetato, chiamata così perché egli lo aveva invocato (Gdc 15,19)",
+    "en": "spring at Lehi that God opened for the thirsty Samson, named for his calling on God (Judg 15:19)"
    },
    "attested": [
     "btu:idc.15.19"
@@ -14081,8 +14081,8 @@
     "en": "Gilgal"
    },
    "description": {
-    "it": "luogo tra Gerico e il Giordano, primo accampamento d'Israele",
-    "en": "place between Jericho and the Jordan, Israel's first camp"
+    "it": "luogo tra Gerico e il Giordano, primo accampamento d'Israele; chiamato così quando il Signore tolse l'obbrobrio d'Egitto (Gs 5,9)",
+    "en": "place between Jericho and the Jordan, Israel's first camp; so named when the Lord removed the reproach of Egypt (Jos 5:9)"
    },
    "attested": [
     "btu:ios.4.19",
@@ -15464,8 +15464,8 @@
     "en": "Golgotha"
    },
    "description": {
-    "it": "luogo della crocifissione di Gesù fuori Gerusalemme",
-    "en": "place of Jesus' crucifixion outside Jerusalem"
+    "it": "luogo della crocifissione di Gesù fuori Gerusalemme; il nome significa «luogo del cranio» (Mt 27,33)",
+    "en": "place of Jesus' crucifixion outside Jerusalem; the name means 'place of the skull' (Mt 27:33)"
    },
    "attested": [
     "btu:mt.27.33",
@@ -15808,8 +15808,8 @@
     "en": "Akeldama"
    },
    "description": {
-    "it": "campo comprato col prezzo del tradimento di Giuda",
-    "en": "field bought with the price of Judas's betrayal"
+    "it": "campo comprato col prezzo del tradimento di Giuda, detto «campo di sangue» (At 1,19; Mt 27,8)",
+    "en": "field bought with the price of Judas's betrayal, called 'field of blood' (Acts 1:19; Mt 27:8)"
    },
    "attested": [
     "btu:act.1.18",
@@ -17199,8 +17199,8 @@
     "en": "Hormah"
    },
    "description": {
-    "it": "città del Negheb, già Zefat, votata allo sterminio",
-    "en": "Negeb town, formerly Zephath, put under the ban"
+    "it": "città del Negheb, già Zefat, votata allo sterminio, da cui il nome (Gdc 1,17)",
+    "en": "Negeb town, formerly Zephath, put under the ban, whence its name (Judg 1:17)"
    },
    "attested": [
     "btu:idc.1.17",
@@ -20974,8 +20974,8 @@
     "en": "Beer-lahai-roi"
    },
    "description": {
-    "it": "pozzo nel deserto dove Agar incontrò l'angelo",
-    "en": "well in the desert where Hagar met the angel"
+    "it": "pozzo nel deserto dove Agar incontrò l'angelo; il nome significa «del Vivente che mi vede» (Gn 16,14)",
+    "en": "well in the desert where Hagar met the angel; its name means 'of the Living One who sees me' (Gn 16:14)"
    },
    "attested": [
     "btu:gn.16.14",
@@ -22365,8 +22365,8 @@
     "en": "Mahanaim"
    },
    "description": {
-    "it": "città levitica di Galaad, capitale di Is-Baal",
-    "en": "Levitical city of Gilead, capital of Ishbaal"
+    "it": "città levitica di Galaad, capitale di Is-Baal; Giacobbe la chiamò «accampamento» vedendovi l'accampamento di Dio (Gn 32,3)",
+    "en": "Levitical city of Gilead, capital of Ishbaal; Jacob named it 'camp' when he saw God's camp there (Gn 32:3)"
    },
    "attested": [
     "btu:gn.32.3",
@@ -22518,8 +22518,8 @@
     "en": "Marah"
    },
    "description": {
-    "it": "primo accampamento dopo il Mar Rosso, dalle acque amare",
-    "en": "first camp after the Red Sea, with bitter water"
+    "it": "primo accampamento dopo il Mar Rosso, chiamato «amarezza» per le sue acque amare (Es 15,23)",
+    "en": "first camp after the Red Sea, named 'bitterness' for its bitter water (Ex 15:23)"
    },
    "attested": [
     "btu:ex.15.23",
@@ -23095,8 +23095,8 @@
     "en": "Mizpah"
    },
    "description": {
-    "it": "luogo in Galaad, del patto Giacobbe-Labano e di Iefte",
-    "en": "site in Gilead, of the Jacob-Laban covenant and of Jephthah"
+    "it": "luogo in Galaad, del patto Giacobbe-Labano e di Iefte; detto «vedetta» perché il Signore vegliasse tra loro (Gn 31,49)",
+    "en": "site in Gilead, of the Jacob-Laban covenant and of Jephthah; called 'watchtower', for the Lord would watch between them (Gn 31:49)"
    },
    "attested": [
     "btu:gn.31.46",
@@ -23261,8 +23261,8 @@
     "en": "Massah and Meribah"
    },
    "description": {
-    "it": "località desertica in cui Israele tentò il Signore",
-    "en": "desert site where Israel put the Lord to the test"
+    "it": "località desertica, chiamata «prova» e «contesa» perché Israele vi contese e tentò il Signore (Es 17,7)",
+    "en": "desert site named 'testing' and 'quarrel' because Israel quarrelled there and put the Lord to the test (Ex 17:7)"
    },
    "attested": [
     "btu:ps.95.8",
@@ -26583,8 +26583,8 @@
     "en": "Penuel"
    },
    "description": {
-    "it": "luogo sullo Iabbok dove Giacobbe lottò con Dio",
-    "en": "place on the Jabbok where Jacob wrestled with God"
+    "it": "luogo sullo Iabbok dove Giacobbe lottò con Dio; lo chiamò così perché vi aveva visto Dio faccia a faccia (Gn 32,31)",
+    "en": "place on the Jabbok where Jacob wrestled with God; he named it for seeing God face to face (Gn 32:31)"
    },
    "attested": [
     "btu:idc.8.8",
@@ -26712,8 +26712,8 @@
     "en": "Perez-uzza"
    },
    "description": {
-    "it": "luogo dove Uzzà fu colpito presso l'arca",
-    "en": "place where Uzzah was struck down beside the ark"
+    "it": "luogo dove Uzzà fu colpito presso l'arca, detto «breccia di Uzzà» (2 Sam 6,8)",
+    "en": "place where Uzzah was struck down beside the ark, called 'breach of Uzzah' (2 Sam 6:8)"
    },
    "attested": [
     "btu:2sam.6.8",
@@ -28506,8 +28506,8 @@
     "en": "Ramath-lehi"
    },
    "description": {
-    "it": "luogo dove Sansone gettò la mascella d'asino",
-    "en": "place where Samson threw away the jawbone"
+    "it": "luogo dove Sansone gettò la mascella d'asino, detto «altura della mascella» (Gdc 15,17)",
+    "en": "place where Samson threw away the jawbone, called 'height of the jawbone' (Judg 15:17)"
    },
    "attested": [
     "btu:idc.15.17"
@@ -28884,8 +28884,8 @@
     "en": "Rehoboth"
    },
    "description": {
-    "it": "pozzo scavato da Isacco presso Gerar",
-    "en": "well dug by Isaac near Gerar"
+    "it": "pozzo scavato da Isacco presso Gerar, non conteso; chiamato «spazio» perché il Signore aveva fatto loro largo (Gn 26,22)",
+    "en": "well dug by Isaac near Gerar, not disputed; named 'room' because the Lord had made room for them (Gn 26:22)"
    },
    "attested": [
     "btu:gn.26.22"
@@ -31978,8 +31978,8 @@
     "en": "Siloam"
    },
    "description": {
-    "it": "canale e piscina di Gerusalemme alimentati dal Ghicon",
-    "en": "Jerusalem channel and pool fed by Gihon"
+    "it": "canale e piscina di Gerusalemme alimentati dal Ghicon; il nome significa «Inviato» (Gv 9,7)",
+    "en": "Jerusalem channel and pool fed by Gihon; the name means 'Sent' (Jn 9:7)"
    },
    "attested": [
     "btu:is.8.6",
@@ -32317,8 +32317,8 @@
     "en": "Sitnah"
    },
    "description": {
-    "it": "pozzo scavato da Isacco presso Gerar, conteso",
-    "en": "well dug by Isaac near Gerar, fought over"
+    "it": "pozzo scavato da Isacco presso Gerar, conteso, perciò chiamato «inimicizia» (Gn 26,21)",
+    "en": "well dug by Isaac near Gerar, fought over, hence named 'enmity' (Gn 26:21)"
    },
    "attested": [
     "btu:gn.26.21"
@@ -32827,8 +32827,8 @@
     "en": "Succoth"
    },
    "description": {
-    "it": "città di Gad nella valle del Giordano",
-    "en": "town of Gad in the Jordan valley"
+    "it": "città di Gad nella valle del Giordano, detta «capanne» per i ripari che vi fece Giacobbe (Gn 33,17)",
+    "en": "town of Gad in the Jordan valley, called 'booths' for the shelters Jacob made there (Gn 33:17)"
    },
    "attested": [
     "btu:ios.13.27",
@@ -33218,8 +33218,8 @@
     "en": "Taberah"
    },
    "description": {
-    "it": "luogo del deserto dove arse il fuoco del Signore",
-    "en": "wilderness place where the Lord's fire burned"
+    "it": "luogo del deserto chiamato così perché vi arse il fuoco del Signore (Nm 11,3)",
+    "en": "wilderness place so named because the Lord's fire burned there (Nm 11:3)"
    },
    "attested": [
     "btu:nm.11.3",
