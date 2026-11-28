@@ -19332,20 +19332,6 @@
     }
    ]
   },
-  "bpers:ioseph.barnabas": {
-   "relations": [
-    {
-     "rel": "same_as",
-     "target": "bpers:barnabas",
-     "evidence": [
-      "nv:btu:act.4.36"
-     ]
-    }
-   ],
-   "evidence": [
-    "nv:btu:act.4.36"
-   ]
-  },
   "bpers:iosphia": {
    "type": "person",
    "kind": "individual",
@@ -44747,6 +44733,11 @@
     "reviewer:round3",
     "nv:btu:lc.1.5",
     "nv:btu:mt.2.1"
+   ]
+  },
+  "bpers:barnabas": {
+   "evidence": [
+    "nv:btu:act.4.36"
    ]
   }
  }

@@ -1511,6 +1511,12 @@
      "NVBSE": "apostolis",
      "VGCL": "Apostolis"
     }
+   },
+   "btu:act.4.36": {
+    "as": "name",
+    "editions": {
+     "NVBSE": "Ioseph"
+    }
    }
   },
   "bpers:bartimaeus": {

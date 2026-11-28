@@ -2417,7 +2417,8 @@
    "Barnabae",
    "Barnabæ",
    "Barnabam",
-   "Barnaba"
+   "Barnaba",
+   "Ioseph"
   ],
   "bpers:bartholomaeus": [
    "Bartholomaeus",
@@ -7657,9 +7658,6 @@
    "Ioseph"
   ],
   "bpers:ioseph.bani-filius": [
-   "Ioseph"
-  ],
-  "bpers:ioseph.barnabas": [
    "Ioseph"
   ],
   "bpers:ioseph.barsabbas": [

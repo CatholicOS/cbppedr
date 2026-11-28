@@ -7757,8 +7757,8 @@
    "latin": "Barnabas",
    "it": "Barnaba",
    "en": "Barnabas",
-   "descr_it": "levita di Cipro, missionario compagno di Paolo; il nome datogli dagli apostoli significa «figlio della consolazione» (At 4,36)",
-   "descr_en": "Levite from Cyprus, missionary companion of Paul; the apostles' name for him means 'son of consolation' (Acts 4:36)",
+   "descr_it": "levita di Cipro di nome Giuseppe, missionario compagno di Paolo; gli apostoli lo chiamarono Barnaba, «figlio della consolazione» (At 4,36)",
+   "descr_en": "Levite from Cyprus named Joseph, missionary companion of Paul; the apostles called him Barnabas, 'son of consolation' (Acts 4:36)",
    "relations": [],
    "certain": true
   },
@@ -24033,20 +24033,14 @@
     {
      "type": "person",
      "kind": "individual",
-     "id": "bpers:ioseph.barnabas",
-     "latin": "Ioseph",
-     "it": "Giuseppe",
-     "en": "Joseph",
-     "descr_it": "levita di Cipro detto Barnaba, «figlio della consolazione» (At 4,36)",
-     "descr_en": "Levite of Cyprus called Barnabas, 'son of consolation' (Acts 4:36)",
-     "relations": [
-      {
-       "rel": "same_as",
-       "target": "Barnaba",
-       "target_key": null
-      }
-     ],
-     "certain": false
+     "id": "bpers:barnabas",
+     "latin": "Barnabas",
+     "it": "Barnaba",
+     "en": "Barnabas",
+     "descr_it": "levita di Cipro di nome Giuseppe, missionario compagno di Paolo; gli apostoli lo chiamarono Barnaba, «figlio della consolazione» (At 4,36)",
+     "descr_en": "Levite from Cyprus named Joseph, missionary companion of Paul; the apostles called him Barnabas, 'son of consolation' (Acts 4:36)",
+     "relations": [],
+     "certain": true
     }
    ],
    "certain": false
@@ -27585,8 +27579,8 @@
      "latin": "Barnabas",
      "it": "Barnaba",
      "en": "Barnabas",
-     "descr_it": "levita di Cipro, missionario compagno di Paolo; il nome datogli dagli apostoli significa «figlio della consolazione» (At 4,36)",
-     "descr_en": "Levite from Cyprus, missionary companion of Paul; the apostles' name for him means 'son of consolation' (Acts 4:36)",
+     "descr_it": "levita di Cipro di nome Giuseppe, missionario compagno di Paolo; gli apostoli lo chiamarono Barnaba, «figlio della consolazione» (At 4,36)",
+     "descr_en": "Levite from Cyprus named Joseph, missionary companion of Paul; the apostles called him Barnabas, 'son of consolation' (Acts 4:36)",
      "relations": [
       {
        "rel": "same_as",
