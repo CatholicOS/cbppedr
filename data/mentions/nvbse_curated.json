@@ -1,5 +1,5 @@
 {
- "$comment": "NVBSE mentions: hand corrections, unit by unit; a unit here replaces the generated one in nvbse.json (same shape; \"mentions\": [] removes that unit's mentions). Validated by scripts/validate.py. act.16.1, act.24.24: Iudaeae/Iudaea is the adjective (a Jewish woman), not the region: under review. nm.34.7: montem Hor and the Hor inside it name the northern Mount Hor, which the catalog holds twice (hor.septentrionalis, mons-hor.libani): under review until they are merged. nm.33.8: Etham there is the wilderness (desertum Etham), which has no entry; the camp bplace:etham.castra is under review. gn.1.10: Maria there is the seas God names, not a person: no mention. 1mac.10.67: Demetrius (II, nicator) son of Demetrius (I, soter): each span settled to its king.",
+ "$comment": "NVBSE mentions: hand corrections, unit by unit; a unit here replaces the generated one in nvbse.json (same shape; \"mentions\": [] removes that unit's mentions). Validated by scripts/validate.py. act.16.1, act.24.24: Iudaeae/Iudaea is the adjective (a Jewish woman), not the region: under review. nm.34.7: montem Hor and the Hor inside it name the northern Mount Hor, which the catalog holds twice (hor.septentrionalis, mons-hor.libani): under review until they are merged. nm.33.8: Etham there is the wilderness (desertum Etham), which has no entry; the camp bplace:etham.castra is under review. gn.1.10: Maria there is the seas God names, not a person: no mention. 1mac.10.67: Demetrius (II, nicator) son of Demetrius (I, soter): each span settled to its king. gn.4.17: the first Henoch is Cain's son, the second the city named after him. dt.32.4, 32.15, 32.18, 32.30, 32.31, 2sam.23.3, is.44.8: Petra there is God called the Rock, not the place.",
  "edition": "NVBSE",
  "units": {
   "btu:1mac.10.67": {
@@ -23,6 +23,29 @@
      "check": "a7144d9c",
      "candidates": [
       "bplace:creta"
+     ]
+    }
+   ]
+  },
+  "btu:2sam.23.3": {
+   "hash": "1c4c7b319f28f17630e5ef72ece49eece3d1420f40ad27b998d5590031cf2912",
+   "mentions": [
+    {
+     "start": 17,
+     "end": 23,
+     "check": "3552ac0c",
+     "candidates": [
+      "bpers:israel.populus",
+      "bplace:israel.terra"
+     ]
+    },
+    {
+     "start": 42,
+     "end": 48,
+     "check": "3552ac0c",
+     "candidates": [
+      "bpers:israel.populus",
+      "bplace:israel.terra"
      ]
     }
    ]
@@ -98,8 +121,55 @@
     }
    ]
   },
+  "btu:dt.32.15": {
+   "hash": "38356b91b88e7903f27b658af9776da46e578037e2f9b2e18f9d25ab2d71830a",
+   "mentions": []
+  },
+  "btu:dt.32.18": {
+   "hash": "cf0ed67bd03b616cd8f2e76ad0b48bbe9f645d8fed0349c013945aa2c790e1fc",
+   "mentions": []
+  },
+  "btu:dt.32.30": {
+   "hash": "fee05b949e056c8085306f743fc44953c3eeaea63a86d4547a6ace35a307fa3b",
+   "mentions": []
+  },
+  "btu:dt.32.31": {
+   "hash": "f26f7ce299707417bf2e7e9244ade6d8f771a159887ae0f7eb3b7f11413117a3",
+   "mentions": []
+  },
+  "btu:dt.32.4": {
+   "hash": "9b5c701de7086be7dda1a23c8bf7cd0eb7a68d63e247bb8eab88944885128dad",
+   "mentions": []
+  },
   "btu:gn.1.10": {
    "hash": "ad48a43700f0e06c25a38af6e69860b992273970c1198eb0f1ea36f173b102a5",
+   "mentions": []
+  },
+  "btu:gn.4.17": {
+   "hash": "e67ac33306103301f5bd53e538172b36f886f966210326145c976aeec44d4dc7",
+   "mentions": [
+    {
+     "start": 15,
+     "end": 19,
+     "check": "4f296ef7",
+     "entry": "bpers:cain.adae-filius"
+    },
+    {
+     "start": 58,
+     "end": 64,
+     "check": "dc73cb02",
+     "entry": "bpers:henoch.cain-filius"
+    },
+    {
+     "start": 133,
+     "end": 139,
+     "check": "dc73cb02",
+     "entry": "bplace:henoch"
+    }
+   ]
+  },
+  "btu:is.44.8": {
+   "hash": "4ac7bf6389245b507a05d7c7a73269615be8da3c4ce9bf016602ca8501b086b5",
    "mentions": []
   },
   "btu:nm.33.8": {

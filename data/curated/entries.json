@@ -44739,6 +44739,41 @@
    "evidence": [
     "nv:btu:act.4.36"
    ]
+  },
+  "bpers:henoch.cain-filius": {
+   "attested": [
+    "btu:gn.4.18"
+   ],
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:gn.4.18"
+   ]
+  },
+  "bpers:henoch.iared-filius": {
+   "attested": [
+    "btu:gn.5.19",
+    "btu:gn.5.23",
+    "btu:1par.1.3",
+    "btu:eccli.44.16",
+    "btu:eccli.49.16",
+    "btu:lc.3.37",
+    "btu:heb.11.5",
+    "btu:ids.1.14"
+   ],
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:lc.3.37",
+    "nv:btu:ids.1.14"
+   ]
+  },
+  "bplace:petra": {
+   "attested": [
+    "btu:is.42.11"
+   ],
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:is.42.11"
+   ]
   }
  }
 }

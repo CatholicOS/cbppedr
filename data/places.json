@@ -16712,8 +16712,8 @@
     "en": "Enoch"
    },
    "description": {
-    "it": "città costruita da Caino e chiamata col nome del figlio",
-    "en": "city built by Cain and named after his son"
+    "it": "città costruita da Caino e chiamata col nome del figlio Enoc (Gn 4,17)",
+    "en": "city built by Cain and named after his son Enoch (Gn 4:17)"
    },
    "attested": [
     "btu:gn.4.17"
@@ -26472,14 +26472,17 @@
    },
    "attested": [
     "btu:2reg.14.7",
-    "btu:2par.25.12"
+    "btu:2par.25.12",
+    "btu:is.42.11"
    ],
    "relations": [],
    "qid": "Q5788",
    "qid_status": "adjudicated",
    "evidence": [
     "ndeib:PETRA",
-    "ndeib:SELA"
+    "ndeib:SELA",
+    "reviewer:round3",
+    "nv:btu:is.42.11"
    ],
    "review": "uncertain"
   },
