@@ -38,6 +38,7 @@ An id is the Nova Vulgata Latin name as a lowercase ASCII slug (words joined by 
 | | `group` | a people, tribe, clan, family or other collective (the Amalekites, the Levites of Kohath) |
 | | `deity` | a god or goddess worshipped in the Bible's world (Baal, Molech) |
 | | `extra-biblical` | a historical person the Bible does not name but the sources need (Mariamne II in the Herodian tree) |
+| | `other` | a title that the text speaks of as such and that is `applied_to` a person (the Christ, the Messiah) |
 | place | `city` | a town, village or city |
 | | `region` | a land, territory or district |
 | | `mountain` | a mountain, hill or range |
@@ -89,10 +90,12 @@ Stated one way, from the entry (the *source*) to `target`, as the evidence state
 | `part_of` | is a part of the target: a wall of a city, a peak of a range, a clan of a tribe | any | same type | the Broad Wall `part_of` Jerusalem |
 | `participant` | (an event) has the target among its participants | event | person | David's census `participant` David |
 | `same_as` | is the same person or place as the target, which the catalog keeps as a separate entry | any | same type | Adonijah the signer `same_as` Adonikam |
+| `applied_to` | (a title) is given to the target, who bears it | person of kind `other` | person | the Christ (Messiah) `applied_to` Jesus Christ |
 
 `build_catalog.py` resolves a relation only when its source and target have these types (otherwise it is reported as unresolved), and `validate.py` checks them again.
 
 - **same_as** links two entries the catalog has kept apart, because the sources treated them apart (two dictionary headwords, two name forms), when the evidence establishes they are one: the text (a parallel passage with the same parents, office and events, e.g. Hoshea renamed Joshua in Nm 13:16) or an authoritative source stating it as fact. Both entries keep their ids; neither is deleted.
+- **applied_to** is never `same_as`: the title and the person are two entries, and each name form marks one of them. "Christus" marks the title where the text speaks of the expected Messiah as such ("Tu es Christus": "Tu" is Jesus, "Christus" the title; the false christs; "Messias"), and Jesus where it is his name ("Iesus Christus", "in Christo", "Christus mortuus est"). The matcher marks a title form as the person inside one of the person's longer names, or next to one of the person's one-word names or after *Dominus*, *Domino*, *Dominum* or *Domine*; as the title where a review attests the title in the verse; elsewhere it is under review between the two (Jev's group `christus`), even where the person is attested, since the person may be the one the title is applied to. In a confession the person stays attested in the verse as its subject.
 - **possibly_same_as** is not a relation: it is a [conjecture](#conjectures), for an identity the text does not establish.
 
 ### Evidence

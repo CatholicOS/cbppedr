@@ -29,13 +29,13 @@ import sys
 from functools import cache
 from pathlib import Path
 
-from build_catalog import SOURCE_TYPE, TARGET_TYPE
+from build_catalog import SOURCE_KIND, SOURCE_TYPE, TARGET_TYPE
 from units import CBTUDR
 
 ROOT = Path(__file__).resolve().parent.parent
 PREFIX = {"persons": "bpers", "places": "bplace", "events": "bevent"}
 TYPE = {"persons": "person", "places": "place", "events": "event"}
-KINDS = {"person": {"individual", "group", "deity", "extra-biblical"},
+KINDS = {"person": {"individual", "group", "deity", "extra-biblical", "other"},
          "place": {"city", "region", "mountain", "river", "sea", "valley", "desert", "site", "building", "other"},
          "event": {"episode", "battle", "assembly", "other"}}
 QID = re.compile(r"^Q[1-9][0-9]*$")
@@ -145,6 +145,8 @@ def problems(catalogs: dict[str, dict], sources: dict[str, dict] | None = None) 
                     continue
                 if SOURCE_TYPE.get(r["rel"]) not in (None, e.get("type")):
                     out.append(f"{eid}: {r['rel']} needs a {SOURCE_TYPE[r['rel']]} as its source")
+                if SOURCE_KIND.get(r["rel"]) not in (None, e.get("kind")):
+                    out.append(f"{eid}: {r['rel']} needs a source of kind {SOURCE_KIND[r['rel']]}")
                 want = TARGET_TYPE.get(r["rel"])
                 want = e.get("type") if want == "same" else want
                 if want and types[r["target"]] != want:
@@ -257,7 +259,7 @@ UNIT_KEY = re.compile(r"^(btu:\S+?)(@(?:GREEK|HEBREW))?$")
 TOP_KEYS = frozenset({"$comment", "edition", "units"})
 UNIT_KEYS = frozenset({"hash", "mentions"})
 MENTION_KEYS = frozenset({"start", "end", "check", "entry", "candidates", "by"})
-JEV_GROUPS = frozenset({"person+place", "persons-several", "places-several", "person-one", "place-one"})
+JEV_GROUPS = frozenset({"person+place", "persons-several", "places-several", "person-one", "place-one", "christus"})
 JEV_KEYS = frozenset({"start", "end", "check", "choice", "candidates", "p", "group", "model", "date"})
 
 

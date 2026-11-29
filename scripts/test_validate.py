@@ -63,6 +63,14 @@ class RuleTest(unittest.TestCase):
                         "bpers:b": person()}, {"bplace:c": place})
         self.assertEqual(len(p), 2, p)
 
+    def test_applied_to_from_a_title_to_a_person(self):
+        rel = [{"rel": "applied_to", "target": "bpers:b", "evidence": ["nv:btu:gn.29.34"]}]
+        place = dict(person(), type="place", kind="city")
+        self.assertEqual(self.run_p({"bpers:a": person(kind="other", relations=rel), "bpers:b": person()}), [])
+        self.assertEqual(len(self.run_p({"bpers:a": person(relations=rel), "bpers:b": person()})), 1)  # not a title
+        bad = [{"rel": "applied_to", "target": "bplace:c", "evidence": ["nv:btu:gn.29.34"]}]
+        self.assertEqual(len(self.run_p({"bpers:a": person(kind="other", relations=bad)}, {"bplace:c": place})), 1)
+
     def test_kind_qid_format_and_duplicate_qid(self):
         p = self.run_p({"bpers:a": person(kind="hero"),
                         "bpers:b": person(qid="Q12", qid_status="auto"),
@@ -286,9 +294,12 @@ class JevMentionsTest(MentionsTest):
 
     def test_jev_file(self):
         from validate import jev_problems
-        cut = {"person+place": 0.95, "persons-several": 0.9, "places-several": 0.99, "person-one": 0.9, "place-one": 0.99}
+        cut = {"person+place": 0.95, "persons-several": 0.9, "places-several": 0.99, "person-one": 0.9, "place-one": 0.99,
+               "christus": 0.9}
         ok = {"$comment": "x", "cutoffs": cut, "units": {"btu:gn.29.34": [self.d(), self.d(start=5, end=9, choice=None)]}}
         self.assertEqual(jev_problems(ok, self.IDS, self.UNITS), [])
+        title = {"cutoffs": cut, "units": {"btu:gn.29.34": [self.d(group="christus", p=0.9)]}}  # a title or the name
+        self.assertEqual(jev_problems(title, self.IDS, self.UNITS), [])
         bad = {"cutoffs": cut, "units": {"btu:gn.99.1": [self.d(choice="bpers:nemo"), self.d(start=5, end=9, p=2, group="x", date="29/11", check="xyz")]}}
         p = jev_problems(bad, self.IDS, self.UNITS)
         self.assertEqual(len(p), 6, p)
