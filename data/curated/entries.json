@@ -42410,8 +42410,8 @@
    "latin": "saltus Ephraim",
    "it": "foresta di Èfraim",
    "en": "Forest of Ephraim",
-   "descr_it": "foresta dove fu sconfitto l'esercito di Assalonne",
-   "descr_en": "forest where Absalom's army was defeated",
+   "descr_it": "foresta in Galaad dove fu sconfitto l'esercito di Assalonne (2 Sam 18,6)",
+   "descr_en": "forest in Gilead where Absalom's army was defeated (2 Sam 18:6)",
    "attested": [
     "btu:2sam.18.6"
    ],
@@ -44773,6 +44773,73 @@
    "evidence": [
     "reviewer:round3",
     "nv:btu:is.42.11"
+   ]
+  },
+  "bplace:iezrahel.in-issachar": {
+   "attested": [
+    "btu:os.1.4"
+   ],
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:os.1.4"
+   ]
+  },
+  "bplace:moab": {
+   "attested": [
+    "btu:1sam.22.3"
+   ],
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:1sam.22.3"
+   ]
+  },
+  "bplace:ephraim.regio": {
+   "attested": [
+    "btu:2par.30.10"
+   ],
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:2par.30.10"
+   ]
+  },
+  "bplace:manasses": {
+   "attested": [
+    "btu:2par.30.10"
+   ],
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:2par.30.10"
+   ]
+  },
+  "bplace:edom": {
+   "attested": [
+    "btu:1reg.11.14",
+    "btu:2par.20.2"
+   ],
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:1reg.11.14",
+    "nv:btu:2par.20.2"
+   ]
+  },
+  "bpers:manasses.filius-ioseph": {
+   "attested": [
+    "btu:ios.17.3"
+   ],
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:ios.17.3"
+   ]
+  },
+  "bplace:topheth": {
+   "attested": [
+    "btu:ier.19.6",
+    "btu:is.30.33"
+   ],
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:ier.19.6",
+    "nv:btu:is.30.33"
    ]
   }
  }

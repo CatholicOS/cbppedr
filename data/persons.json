@@ -27259,10 +27259,8 @@
     "btu:2sam.8.13",
     "btu:1par.18.13",
     "btu:1reg.11.15",
-    "btu:1reg.11.14",
     "btu:1reg.11.16",
     "btu:1reg.11.17",
-    "btu:2par.20.2",
     "btu:2reg.3.8",
     "btu:2reg.3.9",
     "btu:2reg.3.12",
@@ -27307,9 +27305,6 @@
     "btu:dt.2.29",
     "btu:1par.1.34",
     "btu:1par.1.35",
-    "btu:2par.8.17",
-    "btu:2par.25.19",
-    "btu:2par.25.20",
     "btu:1mac.5.3",
     "btu:ier.9.25",
     "btu:ier.25.21",
@@ -32505,7 +32500,6 @@
     "btu:os.9.16",
     "btu:zach.9.10",
     "btu:2par.30.1",
-    "btu:2par.30.10",
     "btu:2par.34.6",
     "btu:2par.34.9",
     "btu:1par.9.3",
@@ -65482,7 +65476,8 @@
    },
    "attested": [
     "btu:gn.48.5",
-    "btu:gn.48.14"
+    "btu:gn.48.14",
+    "btu:ios.17.3"
    ],
    "relations": [
     {
@@ -65496,7 +65491,9 @@
    "qid": "Q1056931",
    "qid_status": "auto",
    "evidence": [
-    "ndeib:MANASSE#1"
+    "ndeib:MANASSE#1",
+    "reviewer:round3",
+    "nv:btu:ios.17.3"
    ],
    "mentioned": [
     "btu:gn.48.1",
@@ -65535,13 +65532,7 @@
     "btu:2reg.21.16",
     "btu:2reg.21.17",
     "btu:2reg.21.18",
-    "btu:2reg.21.20",
-    "btu:2par.33.9",
-    "btu:2par.33.13",
-    "btu:2par.33.18",
-    "btu:2par.33.20",
-    "btu:2par.33.22",
-    "btu:2par.33.23"
+    "btu:2reg.21.20"
    ]
   },
   "bpers:manasses.tribus": {
@@ -70708,7 +70699,6 @@
     "ndeib:MOAB"
    ],
    "mentioned": [
-    "btu:1sam.12.9",
     "btu:1reg.11.33",
     "btu:2reg.3.21",
     "btu:2reg.3.22"

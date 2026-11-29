@@ -2515,7 +2515,9 @@
    "btu:ier.49.16",
    "btu:ier.49.18",
    "btu:ier.49.19",
-   "btu:ier.49.21"
+   "btu:ier.49.21",
+   "btu:1reg.11.14",
+   "btu:2par.20.2"
   ],
   "bpers:ela.baasa-filius": [
    "btu:1reg.16.7",
@@ -2917,7 +2919,8 @@
    "btu:2sam.2.8",
    "btu:1reg.11.29",
    "btu:ez.37.17",
-   "btu:ez.37.18"
+   "btu:ez.37.18",
+   "btu:2par.30.10"
   ],
   "bpers:erastus.minister-pauli": [
    "btu:1cor.4.17"
@@ -15231,7 +15234,8 @@
    "btu:1reg.9.19"
   ],
   "bplace:manasses": [
-   "btu:ios.17.4"
+   "btu:ios.17.4",
+   "btu:ios.17.3"
   ],
   "bplace:maon": [
    "btu:1sam.23.27"
@@ -17461,7 +17465,8 @@
    "btu:2reg.18.17",
    "btu:il.4.2",
    "btu:il.4.12",
-   "btu:il.4.14"
+   "btu:il.4.14",
+   "btu:is.30.33"
   ],
   "bplace:vallis-gad": [
    "btu:dt.2.36"

@@ -11590,13 +11590,18 @@
     "btu:ios.15.21",
     "btu:2sam.8.13",
     "btu:1par.18.13",
-    "btu:1reg.22.48"
+    "btu:1reg.22.48",
+    "btu:1reg.11.14",
+    "btu:2par.20.2"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:EDOM, EDOMITI"
+    "ndeib:EDOM, EDOMITI",
+    "reviewer:round3",
+    "nv:btu:1reg.11.14",
+    "nv:btu:2par.20.2"
    ],
    "labels": {
     "btu:gn.36.6": {
@@ -12714,13 +12719,16 @@
     "btu:2par.31.1",
     "btu:2par.34.6",
     "btu:2par.34.9",
-    "btu:ez.48.5"
+    "btu:ez.48.5",
+    "btu:2par.30.10"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:EFRAIM, EFRAIMITI"
+    "ndeib:EFRAIM, EFRAIMITI",
+    "reviewer:round3",
+    "nv:btu:2par.30.10"
    ]
   },
   "bplace:ephratha": {
@@ -20102,13 +20110,16 @@
     "btu:2reg.10.6",
     "btu:2reg.10.7",
     "btu:2reg.10.8",
-    "btu:2reg.10.11"
+    "btu:2reg.10.11",
+    "btu:os.1.4"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:IZREEL"
+    "ndeib:IZREEL",
+    "reviewer:round3",
+    "nv:btu:os.1.4"
    ],
    "mentioned": [
     "btu:1reg.21.23",
@@ -22462,7 +22473,6 @@
     "btu:dt.3.13",
     "btu:ios.17.1",
     "btu:ios.17.2",
-    "btu:ios.17.3",
     "btu:ios.17.5",
     "btu:ios.17.6",
     "btu:ios.17.7",
@@ -22472,13 +22482,16 @@
     "btu:ios.17.11",
     "btu:ios.17.12",
     "btu:ios.20.8",
-    "btu:ios.21.27"
+    "btu:ios.21.27",
+    "btu:2par.30.10"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:MANASSE#2"
+    "ndeib:MANASSE#2",
+    "reviewer:round3",
+    "nv:btu:2par.30.10"
    ]
   },
   "bplace:maon": {
@@ -23998,13 +24011,16 @@
     "btu:am.2.1",
     "btu:am.2.2",
     "btu:soph.2.8",
-    "btu:soph.2.9"
+    "btu:soph.2.9",
+    "btu:1sam.22.3"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:MOAB"
+    "ndeib:MOAB",
+    "reviewer:round3",
+    "nv:btu:1sam.22.3"
    ],
    "mentioned": [
     "btu:is.11.14",
@@ -29925,8 +29941,8 @@
     "en": "Forest of Ephraim"
    },
    "description": {
-    "it": "foresta dove fu sconfitto l'esercito di Assalonne",
-    "en": "forest where Absalom's army was defeated"
+    "it": "foresta in Galaad dove fu sconfitto l'esercito di Assalonne (2 Sam 18,6)",
+    "en": "forest in Gilead where Absalom's army was defeated (2 Sam 18:6)"
    },
    "attested": [
     "btu:2sam.18.6"
@@ -34869,13 +34885,25 @@
    },
    "attested": [
     "btu:2reg.23.10",
-    "btu:ier.7.32"
+    "btu:ier.7.32",
+    "btu:ier.19.6",
+    "btu:is.30.33"
    ],
    "relations": [],
    "qid": "Q1298788",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:TOFET"
+    "ndeib:TOFET",
+    "reviewer:round3",
+    "nv:btu:ier.19.6",
+    "nv:btu:is.30.33"
+   ],
+   "mentioned": [
+    "btu:ier.7.31",
+    "btu:ier.19.11",
+    "btu:ier.19.12",
+    "btu:ier.19.13",
+    "btu:ier.19.14"
    ]
   },
   "bplace:torrens-aegypti": {
@@ -35519,8 +35547,7 @@
     "btu:ier.32.35",
     "btu:2reg.23.10",
     "btu:ier.7.32",
-    "btu:ier.19.6",
-    "btu:is.30.33"
+    "btu:ier.19.6"
    ],
    "relations": [
     {
@@ -35535,19 +35562,7 @@
    "qid_status": "unresolved",
    "evidence": [
     "ndeib:INNOM, VALLE DI I"
-   ],
-   "labels": {
-    "btu:is.30.33": {
-     "as": "name",
-     "editions": {
-      "CEI2008": "Tofet",
-      "DRB": "Topheth",
-      "NABRE": "tophet",
-      "NVBSE": "Topheth",
-      "VGCL": "Topheth"
-     }
-    }
-   }
+   ]
   },
   "bplace:vallis-gad": {
    "type": "place",

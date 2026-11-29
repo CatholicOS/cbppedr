@@ -11679,18 +11679,6 @@
     }
    }
   },
-  "bplace:vallis-filii-ennom": {
-   "btu:is.30.33": {
-    "as": "name",
-    "editions": {
-     "CEI2008": "Tofet",
-     "DRB": "Topheth",
-     "NABRE": "tophet",
-     "NVBSE": "Topheth",
-     "VGCL": "Topheth"
-    }
-   }
-  },
   "bplace:zabulon": {
    "btu:mt.4.16": {
     "as": "designation",

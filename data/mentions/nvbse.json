@@ -37085,7 +37085,7 @@
      "start": 90,
      "end": 94,
      "check": "1745b9cc",
-     "entry": "bpers:edom"
+     "entry": "bplace:edom"
     }
    ]
   },
@@ -50857,7 +50857,11 @@
      "start": 130,
      "end": 134,
      "check": "2c02ddee",
-     "entry": "bpers:moabitae"
+     "candidates": [
+      "bpers:moab",
+      "bpers:moabitae",
+      "bplace:moab"
+     ]
     }
    ]
   },
@@ -57077,13 +57081,21 @@
      "start": 48,
      "end": 52,
      "check": "2c02ddee",
-     "entry": "bpers:moabitae"
+     "candidates": [
+      "bpers:moab",
+      "bpers:moabitae",
+      "bplace:moab"
+     ]
     },
     {
      "start": 72,
      "end": 76,
      "check": "2c02ddee",
-     "entry": "bpers:moabitae"
+     "candidates": [
+      "bpers:moab",
+      "bpers:moabitae",
+      "bplace:moab"
+     ]
     },
     {
      "start": 93,
@@ -72590,7 +72602,7 @@
      "start": 127,
      "end": 131,
      "check": "1745b9cc",
-     "entry": "bpers:edom"
+     "entry": "bplace:edom"
     },
     {
      "start": 178,
@@ -75158,7 +75170,11 @@
      "start": 19,
      "end": 23,
      "check": "1745b9cc",
-     "entry": "bpers:edom"
+     "candidates": [
+      "bpers:edom",
+      "bpers:esau",
+      "bplace:edom"
+     ]
     },
     {
      "start": 138,
@@ -75187,7 +75203,11 @@
      "start": 109,
      "end": 113,
      "check": "1745b9cc",
-     "entry": "bpers:edom"
+     "candidates": [
+      "bpers:edom",
+      "bpers:esau",
+      "bplace:edom"
+     ]
     }
    ]
   },
@@ -77543,20 +77563,13 @@
      "start": 62,
      "end": 69,
      "check": "26209d27",
-     "entry": "bpers:ephraim.tribus"
+     "entry": "bplace:ephraim.regio"
     },
     {
      "start": 73,
      "end": 80,
      "check": "80b42b9b",
-     "candidates": [
-      "bpers:manasses.de-filiis-hasum",
-      "bpers:manasses.de-filiis-phahathmoab",
-      "bpers:manasses.filius-ioseph",
-      "bpers:manasses.rex-iudae",
-      "bpers:manasses.tribus",
-      "bplace:manasses"
-     ]
+     "entry": "bplace:manasses"
     },
     {
      "start": 87,
@@ -79043,7 +79056,14 @@
      "start": 116,
      "end": 124,
      "check": "1fe0b672",
-     "entry": "bpers:manasses.rex-iudae"
+     "candidates": [
+      "bpers:manasses.de-filiis-hasum",
+      "bpers:manasses.de-filiis-phahathmoab",
+      "bpers:manasses.filius-ioseph",
+      "bpers:manasses.rex-iudae",
+      "bpers:manasses.tribus",
+      "bplace:manasses"
+     ]
     }
    ]
   },
@@ -79126,7 +79146,14 @@
      "start": 23,
      "end": 30,
      "check": "80b42b9b",
-     "entry": "bpers:manasses.rex-iudae"
+     "candidates": [
+      "bpers:manasses.de-filiis-hasum",
+      "bpers:manasses.de-filiis-phahathmoab",
+      "bpers:manasses.filius-ioseph",
+      "bpers:manasses.rex-iudae",
+      "bpers:manasses.tribus",
+      "bplace:manasses"
+     ]
     },
     {
      "start": 133,
@@ -79169,7 +79196,14 @@
      "start": 14,
      "end": 22,
      "check": "1fe0b672",
-     "entry": "bpers:manasses.rex-iudae"
+     "candidates": [
+      "bpers:manasses.de-filiis-hasum",
+      "bpers:manasses.de-filiis-phahathmoab",
+      "bpers:manasses.filius-ioseph",
+      "bpers:manasses.rex-iudae",
+      "bpers:manasses.tribus",
+      "bplace:manasses"
+     ]
     },
     {
      "start": 105,
@@ -79208,13 +79242,27 @@
      "start": 50,
      "end": 58,
      "check": "1fe0b672",
-     "entry": "bpers:manasses.rex-iudae"
+     "candidates": [
+      "bpers:manasses.de-filiis-hasum",
+      "bpers:manasses.de-filiis-phahathmoab",
+      "bpers:manasses.filius-ioseph",
+      "bpers:manasses.rex-iudae",
+      "bpers:manasses.tribus",
+      "bplace:manasses"
+     ]
     },
     {
      "start": 95,
      "end": 103,
      "check": "1fe0b672",
-     "entry": "bpers:manasses.rex-iudae"
+     "candidates": [
+      "bpers:manasses.de-filiis-hasum",
+      "bpers:manasses.de-filiis-phahathmoab",
+      "bpers:manasses.filius-ioseph",
+      "bpers:manasses.rex-iudae",
+      "bpers:manasses.tribus",
+      "bplace:manasses"
+     ]
     }
    ]
   },
@@ -79225,7 +79273,14 @@
      "start": 63,
      "end": 71,
      "check": "1fe0b672",
-     "entry": "bpers:manasses.rex-iudae"
+     "candidates": [
+      "bpers:manasses.de-filiis-hasum",
+      "bpers:manasses.de-filiis-phahathmoab",
+      "bpers:manasses.filius-ioseph",
+      "bpers:manasses.rex-iudae",
+      "bpers:manasses.tribus",
+      "bplace:manasses"
+     ]
     }
    ]
   },
@@ -79346,7 +79401,14 @@
      "start": 7,
      "end": 15,
      "check": "1fe0b672",
-     "entry": "bpers:manasses.rex-iudae"
+     "candidates": [
+      "bpers:manasses.de-filiis-hasum",
+      "bpers:manasses.de-filiis-phahathmoab",
+      "bpers:manasses.filius-ioseph",
+      "bpers:manasses.rex-iudae",
+      "bpers:manasses.tribus",
+      "bplace:manasses"
+     ]
     },
     {
      "start": 24,
@@ -81946,7 +82008,11 @@
      "start": 85,
      "end": 89,
      "check": "1745b9cc",
-     "entry": "bpers:edom"
+     "candidates": [
+      "bpers:edom",
+      "bpers:esau",
+      "bplace:edom"
+     ]
     }
    ]
   },
@@ -92327,10 +92393,7 @@
      "start": 20,
      "end": 27,
      "check": "241c153b",
-     "candidates": [
-      "bplace:topheth",
-      "bplace:vallis-filii-ennom"
-     ]
+     "entry": "bplace:topheth"
     },
     {
      "start": 113,
@@ -103155,6 +103218,12 @@
       "bpers:israel.populus",
       "bplace:israel.terra"
      ]
+    },
+    {
+     "start": 79,
+     "end": 92,
+     "check": "51e1de25",
+     "entry": "bplace:saltus-ephraim"
     },
     {
      "start": 85,
@@ -134941,6 +135010,7 @@
      "end": 93,
      "check": "0250af7e",
      "candidates": [
+      "bplace:desertum-sin",
       "bplace:sin.aegypti",
       "bplace:sin.prope-cades"
      ]
@@ -150431,10 +150501,7 @@
      "start": 81,
      "end": 84,
      "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
+     "entry": "bplace:desertum-sin"
     },
     {
      "start": 101,
@@ -150845,10 +150912,7 @@
      "start": 61,
      "end": 64,
      "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
+     "entry": "bplace:desertum-sin"
     },
     {
      "start": 128,
@@ -200182,10 +200246,7 @@
      "start": 164,
      "end": 171,
      "check": "241c153b",
-     "candidates": [
-      "bplace:topheth",
-      "bplace:vallis-filii-ennom"
-     ]
+     "entry": "bplace:topheth"
     }
    ]
   },
@@ -200196,10 +200257,7 @@
      "start": 89,
      "end": 96,
      "check": "241c153b",
-     "candidates": [
-      "bplace:topheth",
-      "bplace:vallis-filii-ennom"
-     ]
+     "entry": "bplace:topheth"
     }
    ]
   },
@@ -200222,10 +200280,7 @@
      "start": 58,
      "end": 65,
      "check": "241c153b",
-     "candidates": [
-      "bplace:topheth",
-      "bplace:vallis-filii-ennom"
-     ]
+     "entry": "bplace:topheth"
     }
    ]
   },
@@ -200251,10 +200306,7 @@
      "start": 24,
      "end": 31,
      "check": "241c153b",
-     "candidates": [
-      "bplace:topheth",
-      "bplace:vallis-filii-ennom"
-     ]
+     "entry": "bplace:topheth"
     }
    ]
   },
@@ -200354,7 +200406,7 @@
      "start": 80,
      "end": 87,
      "check": "241c153b",
-     "entry": "bplace:vallis-filii-ennom"
+     "entry": "bplace:topheth"
     }
    ]
   },
@@ -213793,7 +213845,7 @@
      "start": 26,
      "end": 33,
      "check": "241c153b",
-     "entry": "bplace:vallis-filii-ennom"
+     "entry": "bplace:topheth"
     }
    ]
   },
@@ -213804,19 +213856,13 @@
      "start": 62,
      "end": 69,
      "check": "241c153b",
-     "candidates": [
-      "bplace:topheth",
-      "bplace:vallis-filii-ennom"
-     ]
+     "entry": "bplace:topheth"
     },
     {
      "start": 132,
      "end": 139,
      "check": "241c153b",
-     "candidates": [
-      "bplace:topheth",
-      "bplace:vallis-filii-ennom"
-     ]
+     "entry": "bplace:topheth"
     }
    ]
   },
@@ -228246,7 +228292,7 @@
      "start": 59,
      "end": 66,
      "check": "80b42b9b",
-     "entry": "bplace:manasses"
+     "entry": "bpers:manasses.filius-ioseph"
     },
     {
      "start": 127,
@@ -239158,7 +239204,7 @@
      "start": 28,
      "end": 35,
      "check": "241c153b",
-     "entry": "bplace:vallis-filii-ennom"
+     "entry": "bplace:topheth"
     }
    ]
   },
@@ -275680,6 +275726,7 @@
      "end": 61,
      "check": "0250af7e",
      "candidates": [
+      "bplace:desertum-sin",
       "bplace:sin.aegypti",
       "bplace:sin.prope-cades"
      ]
@@ -280092,6 +280139,7 @@
      "end": 34,
      "check": "0250af7e",
      "candidates": [
+      "bplace:desertum-sin",
       "bplace:sin.aegypti",
       "bplace:sin.prope-cades"
      ]
@@ -280116,6 +280164,7 @@
      "end": 163,
      "check": "0250af7e",
      "candidates": [
+      "bplace:desertum-sin",
       "bplace:sin.aegypti",
       "bplace:sin.prope-cades"
      ]
@@ -282534,10 +282583,7 @@
      "start": 29,
      "end": 32,
      "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
+     "entry": "bplace:desertum-sin"
     }
    ]
   },
@@ -282960,6 +283006,7 @@
      "end": 38,
      "check": "0250af7e",
      "candidates": [
+      "bplace:desertum-sin",
       "bplace:sin.aegypti",
       "bplace:sin.prope-cades"
      ]
@@ -283930,6 +283977,7 @@
      "end": 40,
      "check": "0250af7e",
      "candidates": [
+      "bplace:desertum-sin",
       "bplace:sin.aegypti",
       "bplace:sin.prope-cades"
      ]
@@ -283960,6 +284008,7 @@
      "end": 98,
      "check": "0250af7e",
      "candidates": [
+      "bplace:desertum-sin",
       "bplace:sin.aegypti",
       "bplace:sin.prope-cades"
      ]
@@ -286437,13 +286486,23 @@
      "start": 44,
      "end": 52,
      "check": "b2d7e485",
-     "entry": "bpers:iezrahel.osee-filius"
+     "candidates": [
+      "bpers:iezrahel.iudaeus",
+      "bpers:iezrahel.osee-filius",
+      "bplace:iezrahel.in-issachar",
+      "bplace:iezrahel.in-iuda"
+     ]
     },
     {
      "start": 99,
      "end": 107,
      "check": "b2d7e485",
-     "entry": "bpers:iezrahel.osee-filius"
+     "candidates": [
+      "bpers:iezrahel.iudaeus",
+      "bpers:iezrahel.osee-filius",
+      "bplace:iezrahel.in-issachar",
+      "bplace:iezrahel.in-iuda"
+     ]
     },
     {
      "start": 120,
