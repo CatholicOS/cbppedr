@@ -49,9 +49,12 @@ def _add_relation(entry: dict, rel: str, target: str, evidence: str) -> None:
 # The type a relation's target must have (None: any). same_as: the source's own type.
 TARGET_TYPE = {"child_of": "person", "parent_of": "person", "spouse_of": "person", "sibling_of": "person",
                "participant": "person", "located_in": "place", "part_of": "same", "land_of": "person",
-               "people_of": "place", "eponym_of": None, "same_as": "same"}
+               "people_of": "place", "eponym_of": None, "same_as": "same", "applied_to": "person"}
 SOURCE_TYPE = {"child_of": "person", "parent_of": "person", "spouse_of": "person", "sibling_of": "person",
-               "participant": "event", "land_of": "place", "people_of": "person", "eponym_of": "person"}
+               "participant": "event", "land_of": "place", "people_of": "person", "eponym_of": "person",
+               "applied_to": "person"}
+# The kind a relation's source must have: applied_to goes from a title (a person of kind other)
+SOURCE_KIND = {"applied_to": "other"}
 TREE_EVIDENCE = "bj:herodian-tree"
 
 
@@ -258,7 +261,8 @@ def build(decisions: list[dict], units: dict[str, list[str]], tree: dict | None 
         want = TARGET_TYPE.get(rel)
         if want == "same":
             want = by_id[eid]["type"]
-        source_ok = SOURCE_TYPE.get(rel) in (None, by_id[eid]["type"])
+        source_ok = (SOURCE_TYPE.get(rel) in (None, by_id[eid]["type"])
+                     and SOURCE_KIND.get(rel) in (None, by_id[eid].get("kind")))
         return source_ok and (want is None or by_id[target]["type"] == want)
 
     for eid, r, ev in pending:

@@ -73,7 +73,10 @@
      "start": 129,
      "end": 136,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -84,7 +87,10 @@
      "start": 12,
      "end": 20,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     },
     {
      "start": 30,
@@ -135,13 +141,15 @@
      "start": 18,
      "end": 26,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     },
     {
      "start": 102,
      "end": 109,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -200,7 +208,8 @@
      "start": 22,
      "end": 30,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -211,7 +220,10 @@
      "start": 44,
      "end": 52,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -273,7 +285,10 @@
      "start": 18,
      "end": 25,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -335,13 +350,15 @@
      "start": 67,
      "end": 74,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     },
     {
      "start": 134,
      "end": 141,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -376,7 +393,10 @@
      "start": 113,
      "end": 121,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -387,7 +407,8 @@
      "start": 15,
      "end": 23,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -398,7 +419,8 @@
      "start": 36,
      "end": 43,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -420,13 +442,19 @@
      "start": 43,
      "end": 51,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     },
     {
      "start": 94,
      "end": 101,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -437,7 +465,10 @@
      "start": 120,
      "end": 128,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -460,7 +491,8 @@
      "start": 23,
      "end": 30,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -488,7 +520,8 @@
      "start": 9,
      "end": 17,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -499,7 +532,10 @@
      "start": 46,
      "end": 54,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -510,7 +546,8 @@
      "start": 9,
      "end": 17,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -521,7 +558,8 @@
      "start": 97,
      "end": 105,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -532,7 +570,8 @@
      "start": 35,
      "end": 43,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -543,7 +582,8 @@
      "start": 8,
      "end": 16,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -554,7 +594,8 @@
      "start": 27,
      "end": 34,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -565,7 +606,8 @@
      "start": 25,
      "end": 32,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -576,7 +618,8 @@
      "start": 11,
      "end": 19,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -594,7 +637,8 @@
      "start": 46,
      "end": 53,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -605,13 +649,19 @@
      "start": 43,
      "end": 51,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     },
     {
      "start": 73,
      "end": 80,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -622,7 +672,8 @@
      "start": 54,
      "end": 62,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -890,7 +941,8 @@
      "start": 69,
      "end": 76,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -918,7 +970,8 @@
      "start": 101,
      "end": 108,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -969,13 +1022,19 @@
      "start": 10,
      "end": 17,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     },
     {
      "start": 19,
      "end": 27,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -1042,7 +1101,8 @@
      "start": 37,
      "end": 44,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -1053,13 +1113,15 @@
      "start": 19,
      "end": 27,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     },
     {
      "start": 52,
      "end": 59,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -1070,7 +1132,8 @@
      "start": 44,
      "end": 51,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     },
     {
      "start": 83,
@@ -1099,7 +1162,8 @@
      "start": 127,
      "end": 134,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -1149,7 +1213,8 @@
      "start": 108,
      "end": 116,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -1177,13 +1242,15 @@
      "start": 39,
      "end": 46,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     },
     {
      "start": 73,
      "end": 80,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -1194,7 +1261,8 @@
      "start": 105,
      "end": 112,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -1216,7 +1284,8 @@
      "start": 60,
      "end": 68,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -1227,7 +1296,8 @@
      "start": 79,
      "end": 87,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -1266,7 +1336,10 @@
      "start": 152,
      "end": 159,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -1277,7 +1350,8 @@
      "start": 98,
      "end": 105,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -1373,7 +1447,7 @@
      "start": 53,
      "end": 61,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -1474,7 +1548,7 @@
      "start": 36,
      "end": 44,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -32200,13 +32274,19 @@
      "start": 75,
      "end": 82,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     },
     {
      "start": 110,
      "end": 117,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -32234,7 +32314,8 @@
      "start": 61,
      "end": 68,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -32308,7 +32389,8 @@
      "start": 34,
      "end": 42,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -32349,8 +32431,10 @@
      "start": 14,
      "end": 22,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -32361,7 +32445,8 @@
      "start": 141,
      "end": 148,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -32372,7 +32457,8 @@
      "start": 8,
      "end": 16,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -32430,7 +32516,8 @@
      "start": 0,
      "end": 7,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -32458,7 +32545,8 @@
      "start": 30,
      "end": 37,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -32469,7 +32557,10 @@
      "start": 26,
      "end": 33,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -32519,7 +32610,8 @@
      "start": 70,
      "end": 77,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -59407,8 +59499,10 @@
      "start": 27,
      "end": 34,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -59448,7 +59542,8 @@
      "start": 71,
      "end": 78,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -59521,7 +59616,8 @@
      "start": 103,
      "end": 110,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -59880,7 +59976,8 @@
      "start": 74,
      "end": 82,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60114,7 +60211,10 @@
      "start": 36,
      "end": 44,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -60153,13 +60253,15 @@
      "start": 34,
      "end": 41,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     },
     {
      "start": 60,
      "end": 68,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60187,7 +60289,8 @@
      "start": 66,
      "end": 73,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60198,7 +60301,10 @@
      "start": 110,
      "end": 117,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -60209,7 +60315,8 @@
      "start": 121,
      "end": 128,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60220,13 +60327,19 @@
      "start": 57,
      "end": 64,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     },
     {
      "start": 118,
      "end": 125,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -60237,7 +60350,10 @@
      "start": 12,
      "end": 19,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     },
     {
      "start": 83,
@@ -60254,7 +60370,10 @@
      "start": 79,
      "end": 86,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -60276,7 +60395,8 @@
      "start": 86,
      "end": 93,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60305,7 +60425,8 @@
      "start": 9,
      "end": 16,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60316,7 +60437,8 @@
      "start": 129,
      "end": 137,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60355,8 +60477,10 @@
      "start": 27,
      "end": 35,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -60378,7 +60502,8 @@
      "start": 119,
      "end": 126,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60406,7 +60531,8 @@
      "start": 55,
      "end": 62,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60423,7 +60549,8 @@
      "start": 16,
      "end": 23,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60467,7 +60594,8 @@
      "start": 170,
      "end": 177,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60495,7 +60623,10 @@
      "start": 57,
      "end": 64,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -60523,7 +60654,8 @@
      "start": 99,
      "end": 106,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60545,7 +60677,8 @@
      "start": 41,
      "end": 48,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60573,7 +60706,8 @@
      "start": 47,
      "end": 54,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60584,7 +60718,8 @@
      "start": 5,
      "end": 12,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60595,7 +60730,8 @@
      "start": 110,
      "end": 117,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60624,7 +60760,8 @@
      "start": 138,
      "end": 145,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60646,7 +60783,8 @@
      "start": 35,
      "end": 42,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60657,7 +60795,8 @@
      "start": 33,
      "end": 41,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60737,7 +60876,8 @@
      "start": 104,
      "end": 111,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60788,7 +60928,8 @@
      "start": 49,
      "end": 56,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60799,7 +60940,8 @@
      "start": 13,
      "end": 20,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60810,7 +60952,8 @@
      "start": 84,
      "end": 92,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60821,7 +60964,8 @@
      "start": 16,
      "end": 23,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60832,7 +60976,8 @@
      "start": 51,
      "end": 59,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60843,7 +60988,8 @@
      "start": 28,
      "end": 35,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60854,13 +61000,15 @@
      "start": 4,
      "end": 11,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     },
     {
      "start": 84,
      "end": 91,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60871,7 +61019,10 @@
      "start": 21,
      "end": 28,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -60954,7 +61105,8 @@
      "start": 100,
      "end": 107,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -60993,7 +61145,10 @@
      "start": 102,
      "end": 109,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -61049,7 +61204,10 @@
      "start": 51,
      "end": 58,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -103797,7 +103955,8 @@
      "start": 66,
      "end": 73,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -107857,13 +108016,13 @@
      "start": 30,
      "end": 38,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     },
     {
      "start": 92,
      "end": 100,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     },
     {
      "start": 102,
@@ -108223,7 +108382,7 @@
      "start": 74,
      "end": 82,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     },
     {
      "start": 83,
@@ -108264,7 +108423,7 @@
      "start": 100,
      "end": 108,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     },
     {
      "start": 109,
@@ -108868,8 +109027,7 @@
      "start": 39,
      "end": 46,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -108909,7 +109067,7 @@
      "start": 64,
      "end": 72,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     },
     {
      "start": 90,
@@ -110822,8 +110980,7 @@
      "start": 14,
      "end": 22,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -111593,8 +111750,7 @@
      "start": 62,
      "end": 70,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -111605,7 +111761,7 @@
      "start": 94,
      "end": 102,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     },
     {
      "start": 104,
@@ -111825,8 +111981,7 @@
      "start": 87,
      "end": 95,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -112149,7 +112304,7 @@
      "start": 78,
      "end": 86,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     },
     {
      "start": 88,
@@ -113315,8 +113470,7 @@
      "start": 67,
      "end": 75,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -113557,8 +113711,7 @@
      "start": 107,
      "end": 115,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -115757,7 +115910,7 @@
      "start": 130,
      "end": 137,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -115798,7 +115951,7 @@
      "start": 108,
      "end": 115,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     },
     {
      "start": 141,
@@ -116153,7 +116306,8 @@
      "start": 282,
      "end": 289,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -116164,7 +116318,10 @@
      "start": 130,
      "end": 137,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -117511,7 +117668,8 @@
      "start": 58,
      "end": 65,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -117533,7 +117691,8 @@
      "start": 75,
      "end": 82,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -117544,7 +117703,8 @@
      "start": 86,
      "end": 94,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -117555,7 +117715,8 @@
      "start": 134,
      "end": 141,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -117606,7 +117767,8 @@
      "start": 90,
      "end": 97,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -117628,7 +117790,8 @@
      "start": 106,
      "end": 113,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -117639,7 +117802,8 @@
      "start": 40,
      "end": 47,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -117650,7 +117814,8 @@
      "start": 126,
      "end": 133,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -117661,7 +117826,8 @@
      "start": 20,
      "end": 27,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -117672,7 +117838,8 @@
      "start": 118,
      "end": 126,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -117700,7 +117867,8 @@
      "start": 139,
      "end": 147,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -117711,7 +117879,8 @@
      "start": 69,
      "end": 77,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -117722,7 +117891,10 @@
      "start": 116,
      "end": 124,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -117745,7 +117917,8 @@
      "start": 7,
      "end": 14,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -117778,7 +117951,8 @@
      "start": 53,
      "end": 60,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -117789,7 +117963,10 @@
      "start": 4,
      "end": 12,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -117936,7 +118113,10 @@
      "start": 89,
      "end": 96,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -127943,7 +128123,8 @@
      "start": 56,
      "end": 63,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -127999,7 +128180,8 @@
      "start": 21,
      "end": 28,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128022,7 +128204,8 @@
      "start": 120,
      "end": 127,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128067,7 +128250,8 @@
      "start": 33,
      "end": 40,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     },
     {
      "start": 67,
@@ -128097,7 +128281,8 @@
      "start": 90,
      "end": 97,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128125,7 +128310,8 @@
      "start": 51,
      "end": 58,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128210,7 +128396,8 @@
      "start": 9,
      "end": 17,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128221,7 +128408,8 @@
      "start": 47,
      "end": 54,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128249,7 +128437,10 @@
      "start": 64,
      "end": 71,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -128277,7 +128468,8 @@
      "start": 97,
      "end": 104,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128288,7 +128480,8 @@
      "start": 74,
      "end": 81,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128299,7 +128492,8 @@
      "start": 119,
      "end": 126,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128310,7 +128504,8 @@
      "start": 82,
      "end": 90,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128321,7 +128516,8 @@
      "start": 29,
      "end": 37,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128356,7 +128552,8 @@
      "start": 79,
      "end": 86,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128367,7 +128564,8 @@
      "start": 69,
      "end": 76,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128378,7 +128576,8 @@
      "start": 122,
      "end": 130,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128389,7 +128588,8 @@
      "start": 36,
      "end": 44,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128417,7 +128617,8 @@
      "start": 27,
      "end": 34,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128428,7 +128629,8 @@
      "start": 41,
      "end": 49,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128439,7 +128641,8 @@
      "start": 29,
      "end": 36,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128450,7 +128653,8 @@
      "start": 32,
      "end": 40,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128473,7 +128677,8 @@
      "start": 44,
      "end": 51,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128484,7 +128689,8 @@
      "start": 133,
      "end": 140,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128551,7 +128757,8 @@
      "start": 95,
      "end": 102,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -128562,7 +128769,8 @@
      "start": 66,
      "end": 73,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -152279,7 +152487,8 @@
      "start": 95,
      "end": 102,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -152380,7 +152589,8 @@
      "start": 57,
      "end": 64,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -152408,7 +152618,8 @@
      "start": 67,
      "end": 74,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -152419,7 +152630,8 @@
      "start": 89,
      "end": 96,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -152522,7 +152734,8 @@
      "start": 151,
      "end": 158,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -152533,13 +152746,17 @@
      "start": 33,
      "end": 40,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     },
     {
      "start": 84,
      "end": 92,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -152562,7 +152779,8 @@
      "start": 41,
      "end": 49,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -152573,7 +152791,8 @@
      "start": 64,
      "end": 72,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -152680,7 +152899,8 @@
      "start": 0,
      "end": 8,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -152720,7 +152940,10 @@
      "start": 144,
      "end": 152,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -152770,7 +152993,8 @@
      "start": 37,
      "end": 45,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -152798,13 +153022,15 @@
      "start": 18,
      "end": 26,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     },
     {
      "start": 44,
      "end": 52,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -152832,7 +153058,8 @@
      "start": 13,
      "end": 20,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     },
     {
      "start": 27,
@@ -152910,7 +153137,8 @@
      "start": 50,
      "end": 58,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -153065,7 +153293,8 @@
      "start": 18,
      "end": 26,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -153083,7 +153312,8 @@
      "start": 55,
      "end": 63,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -153111,7 +153341,8 @@
      "start": 17,
      "end": 24,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -153139,7 +153370,8 @@
      "start": 78,
      "end": 85,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -153207,7 +153439,10 @@
      "start": 55,
      "end": 62,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -171299,15 +171534,17 @@
      "start": 37,
      "end": 44,
      "check": "69b51400",
-     "candidates": [
-      "bplace:aegyptus"
-     ]
+     "entry": "bplace:aegyptus",
+     "by": "jev"
     },
     {
      "start": 57,
      "end": 64,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -171685,7 +171922,8 @@
      "start": 16,
      "end": 23,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -171747,7 +171985,10 @@
      "start": 0,
      "end": 8,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -171830,7 +172071,10 @@
      "start": 7,
      "end": 15,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -171853,7 +172097,10 @@
      "start": 41,
      "end": 48,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -172157,7 +172404,10 @@
      "start": 0,
      "end": 8,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -172182,7 +172432,8 @@
      "start": 21,
      "end": 28,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -172236,7 +172487,8 @@
      "start": 29,
      "end": 37,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -172261,7 +172513,10 @@
      "start": 7,
      "end": 15,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -198897,8 +199152,7 @@
      "start": 65,
      "end": 73,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -198933,8 +199187,7 @@
      "start": 74,
      "end": 82,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     },
     {
      "start": 89,
@@ -199121,10 +199374,16 @@
      "by": "jev"
     },
     {
+     "start": 65,
+     "end": 72,
+     "check": "6deaffcb",
+     "entry": "bpers:christus.titulus"
+    },
+    {
      "start": 100,
      "end": 108,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -199432,8 +199691,7 @@
      "start": 90,
      "end": 98,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -199763,8 +200021,7 @@
      "start": 51,
      "end": 59,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -200325,7 +200582,7 @@
      "start": 55,
      "end": 63,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -202288,7 +202545,7 @@
      "start": 52,
      "end": 60,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -202827,7 +203084,7 @@
      "start": 64,
      "end": 72,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -202991,10 +203248,16 @@
    "hash": "9e9a61f7a80b3b0b3c80394efd588d010e42be668dce20965f1d3c3b6388a6b4",
    "mentions": [
     {
+     "start": 29,
+     "end": 36,
+     "check": "41c78d8f",
+     "entry": "bpers:christus.titulus"
+    },
+    {
      "start": 57,
      "end": 65,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -203027,8 +203290,7 @@
      "start": 82,
      "end": 90,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -203987,8 +204249,7 @@
      "start": 92,
      "end": 100,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -203999,8 +204260,7 @@
      "start": 26,
      "end": 34,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -204033,9 +204293,7 @@
      "start": 55,
      "end": 63,
      "check": "135ecc54",
-     "candidates": [
-      "bpers:iesus-christus"
-     ]
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -204079,8 +204337,7 @@
      "start": 25,
      "end": 33,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     },
     {
      "start": 73,
@@ -204092,8 +204349,7 @@
      "start": 82,
      "end": 90,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -204124,8 +204380,7 @@
      "start": 88,
      "end": 96,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -204524,8 +204779,7 @@
      "start": 113,
      "end": 121,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -228174,8 +228428,7 @@
      "start": 45,
      "end": 53,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     },
     {
      "start": 75,
@@ -228297,7 +228550,7 @@
      "start": 82,
      "end": 90,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -228604,8 +228857,7 @@
      "start": 39,
      "end": 47,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     },
     {
      "start": 55,
@@ -228912,8 +229164,7 @@
      "start": 21,
      "end": 29,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -229020,7 +229271,7 @@
      "start": 137,
      "end": 145,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -229138,8 +229389,7 @@
      "start": 124,
      "end": 132,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -229150,8 +229400,7 @@
      "start": 84,
      "end": 92,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -229434,8 +229683,7 @@
      "start": 25,
      "end": 33,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -229512,8 +229760,7 @@
      "start": 34,
      "end": 42,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -229640,8 +229887,7 @@
      "start": 97,
      "end": 105,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -230590,8 +230836,7 @@
      "start": 137,
      "end": 145,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -231576,8 +231821,7 @@
      "start": 83,
      "end": 91,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -235672,7 +235916,7 @@
      "start": 71,
      "end": 79,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     },
     {
      "start": 92,
@@ -235744,9 +235988,7 @@
      "start": 46,
      "end": 54,
      "check": "135ecc54",
-     "candidates": [
-      "bpers:iesus-christus"
-     ]
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -236073,7 +236315,7 @@
      "start": 100,
      "end": 108,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -236291,8 +236533,7 @@
      "start": 0,
      "end": 8,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     },
     {
      "start": 13,
@@ -237722,7 +237963,7 @@
      "start": 96,
      "end": 104,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -237966,8 +238207,10 @@
      "start": 64,
      "end": 71,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -239107,7 +239350,7 @@
      "start": 76,
      "end": 84,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -239136,8 +239379,7 @@
      "start": 193,
      "end": 201,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -239875,7 +240117,7 @@
      "start": 46,
      "end": 53,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -240848,8 +241090,7 @@
      "start": 39,
      "end": 47,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -240889,8 +241130,7 @@
      "start": 62,
      "end": 70,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -241690,8 +241930,7 @@
      "start": 85,
      "end": 93,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -242226,8 +242465,7 @@
      "start": 32,
      "end": 39,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     },
     {
      "start": 75,
@@ -242277,7 +242515,7 @@
      "start": 54,
      "end": 62,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -242392,9 +242630,7 @@
      "start": 38,
      "end": 46,
      "check": "135ecc54",
-     "candidates": [
-      "bpers:iesus-christus"
-     ]
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -242512,9 +242748,7 @@
      "start": 52,
      "end": 60,
      "check": "135ecc54",
-     "candidates": [
-      "bpers:iesus-christus"
-     ]
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -242941,7 +243175,7 @@
      "start": 107,
      "end": 115,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -242963,8 +243197,7 @@
      "start": 30,
      "end": 37,
      "check": "d0c9ed80",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -243125,7 +243358,7 @@
      "start": 99,
      "end": 107,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -243187,7 +243420,7 @@
      "start": 63,
      "end": 71,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:christus.titulus"
     }
    ]
   },
@@ -267999,7 +268232,10 @@
      "start": 62,
      "end": 69,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -268027,7 +268263,8 @@
      "start": 40,
      "end": 47,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -268038,7 +268275,8 @@
      "start": 92,
      "end": 100,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -268049,7 +268287,8 @@
      "start": 26,
      "end": 34,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -268060,7 +268299,10 @@
      "start": 61,
      "end": 69,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -268105,7 +268347,8 @@
      "start": 120,
      "end": 128,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -268116,7 +268359,8 @@
      "start": 17,
      "end": 25,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -268127,7 +268371,8 @@
      "start": 63,
      "end": 70,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -268155,7 +268400,8 @@
      "start": 23,
      "end": 30,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -268166,7 +268412,8 @@
      "start": 31,
      "end": 38,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -268211,7 +268458,8 @@
      "start": 26,
      "end": 33,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -268250,7 +268498,10 @@
      "start": 54,
      "end": 61,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -268306,7 +268557,10 @@
      "start": 21,
      "end": 28,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -268368,7 +268622,8 @@
      "start": 89,
      "end": 96,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -268438,7 +268693,8 @@
      "start": 56,
      "end": 64,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -268461,7 +268717,8 @@
      "start": 161,
      "end": 169,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -268472,7 +268729,8 @@
      "start": 95,
      "end": 102,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -268668,7 +268926,8 @@
      "start": 59,
      "end": 66,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -268780,7 +269039,8 @@
      "start": 82,
      "end": 90,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -268791,7 +269051,8 @@
      "start": 39,
      "end": 46,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -273993,7 +274254,10 @@
      "start": 47,
      "end": 54,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -274047,7 +274311,10 @@
      "start": 17,
      "end": 25,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -274070,7 +274337,10 @@
      "start": 105,
      "end": 113,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -274081,7 +274351,8 @@
      "start": 45,
      "end": 53,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -274212,7 +274483,8 @@
      "start": 31,
      "end": 38,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -274251,7 +274523,8 @@
      "start": 121,
      "end": 129,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -274262,7 +274535,8 @@
      "start": 23,
      "end": 30,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -274273,7 +274547,8 @@
      "start": 12,
      "end": 20,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -274330,7 +274605,8 @@
      "start": 61,
      "end": 69,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -274353,7 +274629,8 @@
      "start": 135,
      "end": 142,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -274364,7 +274641,10 @@
      "start": 66,
      "end": 74,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -274431,7 +274711,8 @@
      "start": 63,
      "end": 70,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -274442,7 +274723,10 @@
      "start": 7,
      "end": 15,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -274521,7 +274805,8 @@
      "start": 41,
      "end": 49,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -274532,7 +274817,10 @@
      "start": 10,
      "end": 18,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -274549,7 +274837,8 @@
      "start": 29,
      "end": 36,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     },
     {
      "start": 64,
@@ -274657,7 +274946,10 @@
      "start": 64,
      "end": 71,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -274668,7 +274960,8 @@
      "start": 29,
      "end": 36,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -274761,8 +275054,7 @@
      "start": 85,
      "end": 92,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "entry": "bpers:iesus-christus"
     }
    ]
   },
@@ -274831,7 +275123,8 @@
      "start": 84,
      "end": 91,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -274865,7 +275158,8 @@
      "start": 122,
      "end": 129,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -274893,7 +275187,8 @@
      "start": 38,
      "end": 45,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -275267,7 +275562,8 @@
      "start": 11,
      "end": 19,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -275278,7 +275574,8 @@
      "start": 83,
      "end": 91,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -275340,7 +275637,8 @@
      "start": 86,
      "end": 94,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -275351,7 +275649,8 @@
      "start": 26,
      "end": 33,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -275362,7 +275661,8 @@
      "start": 14,
      "end": 22,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -275390,7 +275690,8 @@
      "start": 62,
      "end": 69,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -275418,7 +275719,8 @@
      "start": 9,
      "end": 17,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -275435,7 +275737,8 @@
      "start": 88,
      "end": 96,
      "check": "8d77f23e",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -275446,7 +275749,8 @@
      "start": 64,
      "end": 71,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -275491,7 +275795,8 @@
      "start": 30,
      "end": 37,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -275519,7 +275824,8 @@
      "start": 108,
      "end": 115,
      "check": "9ef25851",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -275530,7 +275836,8 @@
      "start": 18,
      "end": 25,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -275663,7 +275970,8 @@
      "start": 38,
      "end": 45,
      "check": "9cf6e11b",
-     "entry": "bpers:iesus-christus"
+     "entry": "bpers:iesus-christus",
+     "by": "jev"
     }
    ]
   },
@@ -275697,7 +276005,10 @@
      "start": 33,
      "end": 41,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus"
+     "candidates": [
+      "bpers:christus.titulus",
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },

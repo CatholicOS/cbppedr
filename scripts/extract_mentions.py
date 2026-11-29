@@ -328,6 +328,16 @@ def _crossing_row(key: str, text: str, hits: list[Hit]) -> dict | None:
                                     "ids": sorted(spans[(s, e)])} for s, e in crossing]}
 
 
+# the words that make a title form before them the person's name ("Domino Christo"); the person's own
+# one-word forms count on either side ("Christo Iesu", "Iesu Christo")
+LORD = frozenset({"Dominus", "Domino", "Dominum", "Domine"})
+
+
+def _cp(text: str, u16: int) -> int:
+    """The code-point index of a UTF-16 offset."""
+    return len(text.encode("utf-16-le")[:2 * u16].decode("utf-16-le"))
+
+
 def below_cutoff(d: dict, cutoffs: dict | None) -> bool:
     """A decision whose p does not reach its group's cutoff (or whose group has none) does not count."""
     if cutoffs is None:
@@ -364,6 +374,11 @@ class _Run:
                 elif c.get("rel") == "possibly_same_as" and c.get("target"):
                     self.conj_same.setdefault(id_, set()).add(c["target"])
                     self.conj_same.setdefault(c["target"], set()).add(id_)
+        # titles (a person of kind other, applied_to a person) whose forms the person's name shares
+        self.titles = {id_: r["target"] for id_, entry in _entries(catalogs) if entry.get("kind") == "other"
+                       for r in entry.get("relations") or [] if r.get("rel") == "applied_to"}
+        self.title_forms = {t: set(forms.get(t, [])) for t in self.titles}
+        self.name_words = {p: {f for f in forms.get(p, []) if " " not in f} for p in self.titles.values()}
         self.jev_counts = {"settled": 0, "none": 0}
         self.jev_dropped: list[dict] = []
         self.books: dict[str, set[str]] = {}
@@ -407,6 +422,7 @@ class _Run:
         mentions = resolve(text, hits, self.attested.get(unit, set()), designated,
                            self.outside(book(unit), unit), repeated, self.rivals(unmatched),
                            lambda id_: book(unit) in self.books.get(id_, ()), self.firmly_in_book(unit))
+        mentions = self.apply_titles(text, unit, mentions)
         mentions = self.apply_jev(key, mentions)
         row_crossing = _crossing_row(key, text, hits)
         if row_crossing:
@@ -414,6 +430,40 @@ class _Run:
         if mentions:
             self.units[key] = {"hash": row["hash"], "mentions": mentions}
             self.review += _review_rows(key, text, mentions)
+
+    def apply_titles(self, text: str, unit: str, mentions: list[dict]) -> list[dict]:
+        """A title's form ("Christus") is also the name of the person it is applied to. It marks the person
+        inside one of the person's longer names, the title where a review attests the title in the unit,
+        the person next to one of the person's one-word names or after a LORD word; elsewhere it is under
+        review between the two, whatever the unit attests (the person attested there may be the one the
+        title is applied to)."""
+        if not self.titles:
+            return mentions
+        out = []
+        for m in mentions:
+            words = _utf16_slice(text, m["start"], m["end"])
+            title = next((t for t, fs in self.title_forms.items() if words in fs), None)
+            if title is None:
+                out.append(m)
+                continue
+            person = self.titles[title]
+            inside = any(o.get("entry") == person and o["start"] <= m["start"] and m["end"] <= o["end"]
+                         and (o["start"], o["end"]) != (m["start"], m["end"]) for o in mentions)
+            s, e = _cp(text, m["start"]), _cp(text, m["end"])
+            before, after = re.search(r"(\w+)\s+$", text[:s]), re.match(r"\s+(\w+)", text[e:])
+            named = ((before and (before[1] in self.name_words[person] or before[1] in LORD))
+                     or (after and after[1] in self.name_words[person]))
+            new = {"start": m["start"], "end": m["end"], "check": m["check"]}
+            if inside:
+                new["entry"] = person
+            elif title in self.attested.get(unit, set()):
+                new["entry"] = title
+            elif named:
+                new["entry"] = person
+            else:
+                new["candidates"] = sorted({person, title})
+            out.append(new)
+        return out
 
     def apply_jev(self, key: str, mentions: list[dict]) -> list[dict]:
         """Jev's decisions for the unit (data/curated/jev_mentions.json): an under-review mention with a

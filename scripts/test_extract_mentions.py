@@ -576,6 +576,36 @@ class ExtractTest(unittest.TestCase):
         self.assertEqual(mentions[0]["entry"], "bpers:b")  # the same decision twice is one decision
         self.assertEqual(report["jev_dropped"], [])
 
+    def title_run(self, text, title_here=False):
+        """An invented title, Unctus, applied to an invented Marcus Unctus who is attested in the verse."""
+        forms = {"bpers:p": ["Marcus Unctus", "Marcus", "Marco", "Marcum", "Unctus", "Uncto", "Unctum"],
+                 "bpers:t": ["Unctus", "Uncto", "Unctum"]}
+        title = dict(person(*(["btu:gn.1.1"] if title_here else ["btu:ex.9.9"])), kind="other",
+                     relations=[{"rel": "applied_to", "target": "bpers:p", "evidence": ["nv:btu:ex.9.9"]}])
+        persons = {"bpers:p": person("btu:gn.1.1"), "bpers:t": title}
+        body, _ = extract(texts(gn_1_1=text), forms, catalogs(persons), frozenset(),
+                          {"bpers:p": ["Marcus", "Marco", "Marcum", "Unctus", "Uncto", "Unctum"]})
+        t = texts(gn_1_1=text)["btu:gn.1.1"]["text"]
+        return [(t[m["start"]:m["end"]], m.get("entry") or m["candidates"]) for m in body["units"]["btu:gn.1.1"]["mentions"]]
+
+    def test_title_where_the_title_is_attested(self):
+        self.assertEqual(self.title_run("Tu es Unctus", title_here=True), [("Unctus", "bpers:t")])
+        # a reviewer attested the title: it wins over an adjacent name, which stays the person's
+        self.assertEqual(self.title_run("Hic est Unctus Marcus", title_here=True),
+                         [("Unctus", "bpers:t"), ("Marcus", "bpers:p")])
+
+    def test_title_form_by_the_persons_name_is_the_person(self):
+        self.assertEqual(self.title_run("Fuit Marcus Unctus"), [("Marcus Unctus", "bpers:p"), ("Unctus", "bpers:p")])
+        self.assertEqual(self.title_run("Gratia in Uncto Marco"), [("Uncto", "bpers:p"), ("Marco", "bpers:p")])
+        self.assertEqual(self.title_run("Servite Domino Uncto"), [("Uncto", "bpers:p")])
+        self.assertEqual(self.title_run("Fuit Marcus Unctus", title_here=True),
+                         [("Marcus Unctus", "bpers:p"), ("Unctus", "bpers:p")])  # inside the name: the person
+
+    def test_bare_title_form_is_under_review_between_the_two(self):
+        # the person attested in the verse does not settle it: the title and the name share the form
+        self.assertEqual(self.title_run("Unctus mortuus est"), [("Unctus", ["bpers:p", "bpers:t"])])
+        self.assertEqual(self.title_run("Domini Unctum vidit"), [("Unctum", ["bpers:p", "bpers:t"])])  # only before
+
     def test_esther_book_is_est(self):
         persons = {"bpers:aman": person("btu:est.3.1")}
         body, _ = extract(texts(est_3_2__GREEK="Aman"), {"bpers:aman": ["Aman"]}, catalogs(persons), frozenset())
