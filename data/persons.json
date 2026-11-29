@@ -18084,8 +18084,8 @@
     "en": "Barnabas"
    },
    "description": {
-    "it": "levita di Cipro, missionario compagno di Paolo; il nome datogli dagli apostoli significa «figlio della consolazione» (At 4,36)",
-    "en": "Levite from Cyprus, missionary companion of Paul; the apostles' name for him means 'son of consolation' (Acts 4:36)"
+    "it": "levita di Cipro di nome Giuseppe, missionario compagno di Paolo; gli apostoli lo chiamarono Barnaba, «figlio della consolazione» (At 4,36)",
+    "en": "Levite from Cyprus named Joseph, missionary companion of Paul; the apostles called him Barnabas, 'son of consolation' (Acts 4:36)"
    },
    "attested": [
     "btu:act.4.36",
@@ -18113,7 +18113,9 @@
    "qid_status": "auto",
    "evidence": [
     "ndeib:BARNABA",
-    "ndeib:IOSES"
+    "ndeib:GIUSEPPE#7~2",
+    "ndeib:IOSES",
+    "nv:btu:act.4.36"
    ],
    "mentioned": [
     "btu:act.11.22",
@@ -18127,6 +18129,16 @@
     "btu:gal.2.1"
    ],
    "labels": {
+    "btu:act.4.36": {
+     "as": "name",
+     "editions": {
+      "CEI2008": "Giuseppe",
+      "DRB": "Joseph",
+      "NABRE": "Joseph",
+      "NVBSE": "Ioseph",
+      "VGCL": "Joseph"
+     }
+    },
     "btu:act.14.4": {
      "as": "designation",
      "editions": {
@@ -58255,39 +58267,6 @@
    "evidence": [
     "ndeib:GIUSEPPE#3~2"
    ]
-  },
-  "bpers:ioseph.barnabas": {
-   "type": "person",
-   "kind": "individual",
-   "names": {
-    "la": "Ioseph",
-    "it": "Giuseppe",
-    "en": "Joseph"
-   },
-   "description": {
-    "it": "levita di Cipro detto Barnaba, «figlio della consolazione» (At 4,36)",
-    "en": "Levite of Cyprus called Barnabas, 'son of consolation' (Acts 4:36)"
-   },
-   "attested": [
-    "btu:act.4.36"
-   ],
-   "relations": [
-    {
-     "rel": "same_as",
-     "target": "bpers:barnabas",
-     "evidence": [
-      "ndeib:GIUSEPPE#7~2",
-      "nv:btu:act.4.36"
-     ]
-    }
-   ],
-   "qid": null,
-   "qid_status": "unresolved",
-   "evidence": [
-    "ndeib:GIUSEPPE#7~2",
-    "nv:btu:act.4.36"
-   ],
-   "review": "uncertain"
   },
   "bpers:ioseph.barsabbas": {
    "type": "person",
