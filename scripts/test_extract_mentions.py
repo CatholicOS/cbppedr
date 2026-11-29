@@ -88,12 +88,12 @@ class ResolveTest(unittest.TestCase):
 
 class ExtractTest(unittest.TestCase):
     def run_one(self, text, forms, persons=None, places=None, stop=frozenset(), key="gn_1_1", partial=None,
-                removed=None, testaments=None):
+                removed=None, testaments=None, clause=frozenset()):
         """Without catalogs, every entry of `forms` is attested elsewhere in the same book (Genesis)."""
         if persons is None and places is None:
             persons = {id_: person("btu:gn.50.1") for id_ in forms}
         body, report = extract(texts(**{key: text}), forms, catalogs(persons, places), stop, partial, removed,
-                               testaments)
+                               testaments, clause)
         unit = next(iter(body["units"].values()), None)
         return (unit["mentions"] if unit else []), report
 
@@ -445,6 +445,30 @@ class ExtractTest(unittest.TestCase):
         # a designation alone at its start is still kept and settled
         mentions, _ = self.run_one("rex venit", {"bpers:pharao": ["rex Aegypti"], "bpers:b": ["Beta"]}, persons)
         self.assertEqual([m.get("entry") for m in mentions], ["bpers:b"])
+
+    def test_clause_word_at_a_clause_start_is_no_mention(self):
+        # a Sin-like word: the conjunction opens a clause; the place stands after a word
+        forms = {"bplace:sin": ["Sin"]}
+        places = {"bplace:sin": person("btu:ex.16.1")}
+        clause = frozenset({"sin"})
+        for text in ("Sin autem venerit, dabit.", "Si venerit, dabit; sin autem, non. Sin minus, tacebit.",
+                     "Quid facis? Sin autem fugis, peribis.", "“Sin vero nolueris”, ait."):
+            mentions, _ = self.run_one(text, forms, places=places, key="ex_21_4", clause=clause)
+            self.assertEqual(mentions, [], text)
+        mentions, _ = self.run_one("venerunt in desertum Sin cito", forms, places=places, key="ex_17_2", clause=clause)
+        self.assertEqual(len(mentions), 1)
+        # where an entry of the form is attested, the unit vouches for it even at a clause start
+        mentions, _ = self.run_one("Sin, locus deserti.", forms, places=places, key="ex_16_1", clause=clause)
+        self.assertEqual(mentions[0]["entry"], "bplace:sin")
+        # words not in the list are untouched
+        mentions, _ = self.run_one("Sin autem venerit.", forms, places=places, key="ex_21_4")
+        self.assertEqual(len(mentions), 1)
+
+    def test_clause_words_file(self):
+        from extract_mentions import load_clause_words
+        words = load_clause_words()
+        self.assertIn("sin", words)
+        self.assertTrue(all(w == w.lower() and " " not in w for w in words))
 
     def test_esther_book_is_est(self):
         persons = {"bpers:aman": person("btu:est.3.1")}

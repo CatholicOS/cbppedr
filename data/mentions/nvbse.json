@@ -12934,14 +12934,6 @@
    "hash": "b5a0133a888dae9ab9af05312964aa9326a7a15870024ded293f1511a87c4c20",
    "mentions": [
     {
-     "start": 0,
-     "end": 4,
-     "check": "f4945ab0",
-     "candidates": [
-      "bpers:heri"
-     ]
-    },
-    {
      "start": 49,
      "end": 53,
      "check": "b6e03250",
@@ -101212,19 +101204,6 @@
     }
    ]
   },
-  "btu:2sam.15.20": {
-   "hash": "65553860dcce7cbc96ad859cc9b9f75d303eccd902dc661949e626311d1f2d15",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 4,
-     "check": "f4945ab0",
-     "candidates": [
-      "bpers:heri"
-     ]
-    }
-   ]
-  },
   "btu:2sam.15.21": {
    "hash": "e8613b3057debfa72145d758c7d5f5f6ad8a33fd28e475193d5eb85bb9f5d2ca",
    "mentions": [
@@ -132034,20 +132013,6 @@
     }
    ]
   },
-  "btu:dt.12.15": {
-   "hash": "bbd99c4ffa496981f0a75e65312872f5ed7bedd434950d7ba93ba0b8bd4a4cdd",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:dt.13.11": {
    "hash": "584e773e92ee3b4929bf55cf93ff81269208f417ee57c5f379f83eb142052ac8",
    "mentions": [
@@ -132097,34 +132062,6 @@
      "check": "69b51400",
      "candidates": [
       "bplace:aegyptus"
-     ]
-    }
-   ]
-  },
-  "btu:dt.15.16": {
-   "hash": "1de072456781deec208a0219b9dc81e6ec5eb13a870530a93cf941e45f756fb7",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
-  "btu:dt.15.21": {
-   "hash": "ee3b403e1e41b067b29e51db573512fd47713774a7168db2d28000b0555df2f2",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
      ]
     }
    ]
@@ -132836,20 +132773,6 @@
     }
    ]
   },
-  "btu:dt.20.12": {
-   "hash": "4e5e0ef96711c897f682571ef8009048609af6bf268476cc086b7e6d2c7bde9a",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:dt.20.17": {
    "hash": "c17e2d7c4029e3b6ab2cabe3cac8be3f2666d8eef2460f88806c9f404364806b",
    "mentions": [
@@ -132871,20 +132794,6 @@
      "candidates": [
       "bpers:israel.populus",
       "bplace:israel.terra"
-     ]
-    }
-   ]
-  },
-  "btu:dt.21.14": {
-   "hash": "0ed7f8a096443e8ae95b672a7fa5441a46a34c534b852f5788305bf15cc14e0b",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
      ]
     }
    ]
@@ -132979,20 +132888,6 @@
     }
    ]
   },
-  "btu:dt.22.25": {
-   "hash": "9eef9613897ba62345499cb1c62181d27bc79adfe1f4851ee4264fd0ad4c757b",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:dt.23.18": {
    "hash": "b39bfc3b80e4790ae34b1a0b22df99a37da2b658abbee2057e43543786a6ba61",
    "mentions": [
@@ -133058,20 +132953,6 @@
      "end": 41,
      "check": "e5ef4ff7",
      "entry": "bpers:balaam"
-    }
-   ]
-  },
-  "btu:dt.24.12": {
-   "hash": "55a355fc5cd509990899b4d76f40fe41721f557ce780656e0f998ffb4d004713",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
     }
    ]
   },
@@ -133180,20 +133061,6 @@
     }
    ]
   },
-  "btu:dt.25.2": {
-   "hash": "be2a97c7a9f2ff906c7400a5642dc9965e044f2450868aa68d443c6ef84daaa8",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:dt.25.6": {
    "hash": "bbe7f0e472e5fb565c9c1c5f2fa7b475fbd205c31db2482835f1fe1d5b4e1479",
    "mentions": [
@@ -133211,15 +133078,6 @@
   "btu:dt.25.7": {
    "hash": "8deda32e5c76f11ed7df141d3df87c30af3bfb7ec73845d164cfd3f3e20609f2",
    "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    },
     {
      "start": 201,
      "end": 207,
@@ -133543,20 +133401,6 @@
      "candidates": [
       "bpers:israel.populus",
       "bplace:israel.terra"
-     ]
-    }
-   ]
-  },
-  "btu:dt.28.1": {
-   "hash": "358862a18aeede751de7017bc013e35323ab68c0e2bdbf6cc6c2f3da19badb52",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
      ]
     }
    ]
@@ -134480,20 +134324,6 @@
      "end": 48,
      "check": "d5792509",
      "entry": "bplace:hermon"
-    }
-   ]
-  },
-  "btu:dt.30.17": {
-   "hash": "3882c135cd4a644b46a5f5c8f52a5ce2119080b6b1f0603d447a51c712070bf5",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
     }
    ]
   },
@@ -135447,19 +135277,6 @@
      "end": 49,
      "check": "f565b9f4",
      "entry": "bpers:aser.tribus"
-    }
-   ]
-  },
-  "btu:dt.33.27": {
-   "hash": "d4e9ef4b69783caad192de4824c33a020b810a364f3168041134b5fcb16f3878",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 11,
-     "check": "e16ffbf1",
-     "candidates": [
-      "bplace:habitaculum"
-     ]
     }
    ]
   },
@@ -136657,20 +136474,6 @@
     }
    ]
   },
-  "btu:dt.8.19": {
-   "hash": "75afb3b219becf63b446bb9bf33c79de55692f82cdd6eb846bea3abcdc322a31",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:dt.8.7": {
    "hash": "b05e8e7d95a5aa6a6b2fc76c2b0342861cefb5f6939148daa1d8e57ffdb4ce51",
    "mentions": [
@@ -137161,20 +136964,6 @@
      "check": "fff8bf6b",
      "candidates": [
       "bplace:geon"
-     ]
-    }
-   ]
-  },
-  "btu:eccli.29.8": {
-   "hash": "c7d1dd9a35958eed44183831b0e0e7764e81708134150c459e351a4815c0779a",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
      ]
     }
    ]
@@ -149093,20 +148882,6 @@
     }
    ]
   },
-  "btu:ex.10.4": {
-   "hash": "cc42f0392df3160045082192f115c17d9842e39b86036812853fc829d170ef30",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:ex.10.7": {
    "hash": "a8d7ef7a680fdad238bbf5eeeb6a87c5fcaa4406a7c6c7467500368efebc5b68",
    "mentions": [
@@ -149599,20 +149374,6 @@
      "check": "c3fc8faa",
      "candidates": [
       "bplace:aegyptus"
-     ]
-    }
-   ]
-  },
-  "btu:ex.12.4": {
-   "hash": "58f1758d26a07ce7ae27ba4a4b220f5e5297dc3dce107a45ad783f591e1f174d",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
      ]
     }
    ]
@@ -152344,76 +152105,6 @@
      "candidates": [
       "bpers:israel.populus",
       "bplace:israel.terra"
-     ]
-    }
-   ]
-  },
-  "btu:ex.21.21": {
-   "hash": "bf99f0925aa9ec1a2a416e51beb48a0740b822fa1895b3eb1cf89b516d3e4945",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
-  "btu:ex.21.23": {
-   "hash": "11dc3a51a73b18aae0ff832f305f42bf1f46fb4dcea1c91c665a575d6b5a4508",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
-  "btu:ex.21.36": {
-   "hash": "14256d55c1683ff78c04b8ad1bd112ae19cb109ef71f3f05c9f30b00199a4977",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
-  "btu:ex.21.4": {
-   "hash": "9d871bbf427e3e85bb67eef921f28df8bdc04fbcf752bb71ca7ad743a34bdb70",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
-  "btu:ex.21.9": {
-   "hash": "543e8cfcea25c71a127bd1157251c8ea4e500fb150dc9304b59390633801fd7c",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
      ]
     }
    ]
@@ -157108,20 +156799,6 @@
     }
    ]
   },
-  "btu:ex.7.27": {
-   "hash": "0779f773a06af90ccf594d3b0fd5d001bdab1c728562ddfecfa1a829d7f10420",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:ex.7.3": {
    "hash": "6568921e08e75ed89e769c8cff91a290fd4ba82d7cc238613fa10c05dcd847b1",
    "mentions": [
@@ -161315,20 +160992,6 @@
      "candidates": [
       "bpers:israel.populus",
       "bplace:israel.terra"
-     ]
-    }
-   ]
-  },
-  "btu:ez.33.14": {
-   "hash": "04db7a1f920d81775e50165dc20fc93401453eb00069c0b8adb77688024a8fd7",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
      ]
     }
    ]
@@ -171111,20 +170774,6 @@
     }
    ]
   },
-  "btu:gn.24.8": {
-   "hash": "ee10edee08e0372b09fcdf65bef385ced1ab94d33ae2dadba652a8a6e0ef4837",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:gn.24.9": {
    "hash": "7ca23d09f6de929b7f8dac89c150c87097235dd3bbbdc16f2b87692b91aef3a4",
    "mentions": [
@@ -178939,20 +178588,6 @@
      "end": 64,
      "check": "4f296ef7",
      "entry": "bpers:cain.adae-filius"
-    }
-   ]
-  },
-  "btu:gn.4.7": {
-   "hash": "2f368c6edd9a013085ab3dd7494b2d473b3bd975575a03386df4245a11bf9a81",
-   "mentions": [
-    {
-     "start": 39,
-     "end": 42,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
     }
    ]
   },
@@ -193798,15 +193433,6 @@
    "hash": "06e98d865e3a579b1cd1257b2a244df9006062618a55be5048f195737e361ca3",
    "mentions": [
     {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    },
-    {
      "start": 40,
      "end": 45,
      "check": "cafef6a7",
@@ -195152,15 +194778,6 @@
   "btu:idc.9.20": {
    "hash": "07ae71d37f1fa2224e3cd24fa1a98386472e46dc356cdceb4039832419bf40fc",
    "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    },
     {
      "start": 40,
      "end": 49,
@@ -219487,19 +219104,6 @@
     }
    ]
   },
-  "btu:io.4.52": {
-   "hash": "7a825f556ba1e597de1d533e1193fc2bdda00d9910323d4196c0331f4e7d53f1",
-   "mentions": [
-    {
-     "start": 76,
-     "end": 80,
-     "check": "f4945ab0",
-     "candidates": [
-      "bpers:heri"
-     ]
-    }
-   ]
-  },
   "btu:io.4.53": {
    "hash": "f4fc9781008155c3bf5d9cebf48e6caeef8e5c3b78a891910eceebd31e98272e",
    "mentions": [
@@ -233273,15 +232877,6 @@
    "hash": "9ac2db48f2527d6d68fc58f3ea8cb58c160dc0aeb1945422e512d85c89363962",
    "mentions": [
     {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    },
-    {
      "start": 140,
      "end": 151,
      "check": "84363cef",
@@ -240937,19 +240532,6 @@
      "end": 91,
      "check": "505c85ee",
      "entry": "bpers:amos.isaiae-pater"
-    }
-   ]
-  },
-  "btu:is.38.12": {
-   "hash": "dd9c3b82e868e1b40df41a6a2de836648a29d8cc7474dc6b41003352262887bf",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 11,
-     "check": "e16ffbf1",
-     "candidates": [
-      "bplace:habitaculum"
-     ]
     }
    ]
   },
@@ -250461,20 +250043,6 @@
     }
    ]
   },
-  "btu:lv.1.14": {
-   "hash": "9c1d16e942ba4fe8cfd2c638bd06ccfef7455a3df16f4e79f3ceca20fa12a5c9",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:lv.1.2": {
    "hash": "3a0b087a868d33db0a00deb34c9aca31237b73ba628707a8b2618a51eae447a4",
    "mentions": [
@@ -250890,20 +250458,6 @@
     }
    ]
   },
-  "btu:lv.12.5": {
-   "hash": "ed045cd80ccf074c402a284481db0da4d74c3c4ef7eb2e07f41b435fd6a5a749",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:lv.13.1": {
    "hash": "2fcddc84b1adfee53d3c792207a881b6861e5e374b3a3671a0cd1efce29c8ddc",
    "mentions": [
@@ -250923,20 +250477,6 @@
     }
    ]
   },
-  "btu:lv.13.12": {
-   "hash": "448b21aff1eb2dc296166e82aa20c376b1ff98214da7f3374256231f6a8ba37c",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:lv.13.2": {
    "hash": "084f0f48bca3b44ce9f340700027e835cee426a7cdd7fd53896675be10b40090",
    "mentions": [
@@ -250945,76 +250485,6 @@
      "end": 129,
      "check": "324a17d2",
      "entry": "bpers:aaron"
-    }
-   ]
-  },
-  "btu:lv.13.31": {
-   "hash": "dbb896b9f056d2ad6572a2fb050a0affb381f14956f738ce8684141f8e099517",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
-  "btu:lv.13.35": {
-   "hash": "ec15a51084938565d4bf98b7f9aaadfae3d4106965eaadf8c99395f737338866",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
-  "btu:lv.13.4": {
-   "hash": "303eb338cb6bbf2e93172f57c0fb290d85421a874e3cc5bbe3264a3e74eed484",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
-  "btu:lv.13.42": {
-   "hash": "8cb508b302e35b0d58efbbc9a3a5e5bd79efb5bad81e3b86658e8e4101cccd3a",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
-  "btu:lv.13.56": {
-   "hash": "cb91c3fb4948ebe75ff7f7ae614d14e2494ade2100a498bb83f6f4c87ef7be99",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
     }
    ]
   },
@@ -251060,20 +250530,6 @@
      "candidates": [
       "bpers:chanaan.cham-filius",
       "bplace:chanaan"
-     ]
-    }
-   ]
-  },
-  "btu:lv.14.43": {
-   "hash": "cb8990503d47e636ba8b1bf4eccfff6efeea031ebc0ab6805dc15f3432815865",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
      ]
     }
    ]
@@ -251569,20 +251025,6 @@
     }
    ]
   },
-  "btu:lv.2.14": {
-   "hash": "2a9da4a1e4e30ddc1774be8c40cc8dfd2625b0e7df953f54e69fa3daf1bcc45e",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:lv.2.2": {
    "hash": "d3c80383fda45bf637840b9c8917847e3a71c29c251e84d730f7a310359c8d62",
    "mentions": [
@@ -251602,20 +251044,6 @@
      "end": 52,
      "check": "324a17d2",
      "entry": "bpers:aaron"
-    }
-   ]
-  },
-  "btu:lv.2.7": {
-   "hash": "24cc4367d64c9014e936b7097f48943ccfa3854d94bb3bff31e9baae20f1af41",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
     }
    ]
   },
@@ -252333,34 +251761,6 @@
     }
    ]
   },
-  "btu:lv.25.26": {
-   "hash": "160f0bd7dd0fb4a122c784ebcb67961d3d86befb3d825617acb4dfb3994b1c38",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
-  "btu:lv.25.31": {
-   "hash": "a419f272159b31fd063e7d9d67dbc5b9989fa511fb452ccd9bea1d4e8d68288e",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:lv.25.33": {
    "hash": "14d0ffa769d8bc086b351c84696afea88a5339eddc6dd6bb09825581eced44c8",
    "mentions": [
@@ -252424,20 +251824,6 @@
     }
    ]
   },
-  "btu:lv.25.49": {
-   "hash": "57489ba66d6b3534934be0cf1f0a312de7b2ca2950f70279775213a4ad7f3e6c",
-   "mentions": [
-    {
-     "start": 53,
-     "end": 56,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:lv.25.55": {
    "hash": "e2e88db903cdfaa9b6fe0d137cb84afa2f9c894e709a16406e72bf253f7b7da0",
    "mentions": [
@@ -252456,34 +251842,6 @@
      "check": "69b51400",
      "candidates": [
       "bplace:aegyptus"
-     ]
-    }
-   ]
-  },
-  "btu:lv.26.18": {
-   "hash": "f3956631fd6f9c0c983d68625045eeab1e8a0bba388c824891975a79aacfc999",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
-  "btu:lv.26.27": {
-   "hash": "1927571d4e9c02d88f05cbd0d0251d79ffdf06fb0c0fb2dccce046b8c2a492b3",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
      ]
     }
    ]
@@ -252573,34 +251931,6 @@
     }
    ]
   },
-  "btu:lv.27.15": {
-   "hash": "172c1ecfe98a910293cb9eeedd005c5e73333e79b44a5df0bf37431c62a9defb",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
-  "btu:lv.27.18": {
-   "hash": "5cc19bf402d077a1eaac23345a63ba565c70a5a220c6c85733656de343eaec9f",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:lv.27.2": {
    "hash": "30a21f27162549a65093e8682176b5d548fd6c7bf226a430bbecd1b2cb961e2a",
    "mentions": [
@@ -252611,20 +251941,6 @@
      "candidates": [
       "bpers:israel.populus",
       "bplace:israel.terra"
-     ]
-    }
-   ]
-  },
-  "btu:lv.27.20": {
-   "hash": "e3ece0cde0834d5ea844f9dad941723ce4589041252f942c11ef04ac86b8c233",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
      ]
     }
    ]
@@ -252744,20 +252060,6 @@
     }
    ]
   },
-  "btu:lv.4.32": {
-   "hash": "21595ecdd610bcaf499366892a86a8fef8c68c6d582ad2fd9b96e47f7e2389b7",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:lv.5.14": {
    "hash": "1e25d5e43faa986d29b77f01ba2c8489c21f56f109243bc43ff14857843c24b6",
    "mentions": [
@@ -252780,20 +252082,6 @@
      "check": "0037d847",
      "candidates": [
       "bpers:moyses"
-     ]
-    }
-   ]
-  },
-  "btu:lv.5.7": {
-   "hash": "c79586cf66d28706b2b71a440e02e60a31d4d2a607475bf55b8bc62303dcf53f",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
      ]
     }
    ]
@@ -258194,19 +257482,6 @@
      "check": "78a8ebdc",
      "candidates": [
       "bpers:abraham"
-     ]
-    }
-   ]
-  },
-  "btu:mich.7.9": {
-   "hash": "758a0ee188cd44dc3d6505d14cb6af4038d0d8e186b2527809c558bb8982735a",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 4,
-     "check": "0adf4cbb",
-     "candidates": [
-      "bpers:iram"
      ]
     }
    ]
@@ -275097,20 +274372,6 @@
     }
    ]
   },
-  "btu:nm.16.30": {
-   "hash": "ac89059f55e062b8350400dc2df4d5ec806e7aad70dfe3d95e1546e0837474a0",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:nm.16.32": {
    "hash": "79bc7401927cfb45ff6f29471508c79f60417367fcdc226edfebf05f599236f7",
    "mentions": [
@@ -280831,15 +280092,6 @@
    "hash": "7a35461957e8c4e8e28f4743a34ff82c60c569a32aa9d215ad3e70e97b51dec5",
    "mentions": [
     {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    },
-    {
      "start": 132,
      "end": 138,
      "check": "3552ac0c",
@@ -281936,34 +281188,6 @@
     }
    ]
   },
-  "btu:nm.30.13": {
-   "hash": "0c477f30988eedaa67433507f4ee1eecc563766383b56ab91886b315e1726fcc",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
-  "btu:nm.30.16": {
-   "hash": "55115a5643f1fc4a4b73f3772c8aa48d3e5fc004aa71b0f723515f00f08b9933",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:nm.30.17": {
    "hash": "f23c02dc28e01af7e3c3ac0dbc364f0bf09e1859c50e4da974578d63c18e2c24",
    "mentions": [
@@ -281985,34 +281209,6 @@
      "candidates": [
       "bpers:israel.populus",
       "bplace:israel.terra"
-     ]
-    }
-   ]
-  },
-  "btu:nm.30.6": {
-   "hash": "3d28543330ac3368497e7ac23491e6a378325f7985f3d33b982037fa9f048551",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
-  "btu:nm.30.9": {
-   "hash": "4d87812a1af723e3aff5a07770a824b69a68e50d6214346ab8cb3a7a23896cd3",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
      ]
     }
    ]
@@ -282676,20 +281872,6 @@
     }
    ]
   },
-  "btu:nm.32.23": {
-   "hash": "18bfbdc88d21f9dc3a11b00010a233fce4f7f303fdedf31dcdee7c20dbd2a562",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:nm.32.25": {
    "hash": "8a2049d3666fe20c12cf074f849f749f523267b764a38c672a8de40e626cd691",
    "mentions": [
@@ -282866,15 +282048,6 @@
   "btu:nm.32.30": {
    "hash": "36ac14c6997e1bad7c3e629287e8c1acf0b47968a7e047c6ea5cb452595bf2b5",
    "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    },
     {
      "start": 55,
      "end": 62,
@@ -284205,20 +283378,6 @@
      "candidates": [
       "bpers:chanaan.cham-filius",
       "bplace:chanaan"
-     ]
-    }
-   ]
-  },
-  "btu:nm.33.55": {
-   "hash": "414f81f744e32bda48bce50b5ebd71ba66757b1613b11468a6461feda6fb45b5",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
      ]
     }
    ]
@@ -285890,20 +285049,6 @@
     }
    ]
   },
-  "btu:nm.5.20": {
-   "hash": "66a5e61c3964f9fa885555433bc02dbc108d1623ebedc0f7e52c60802487870a",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
-     ]
-    }
-   ]
-  },
   "btu:nm.5.4": {
    "hash": "5be6b080ad36b415de90d9b56542b9e1ab677fc2946ef35c490f3f4c2f32d110",
    "mentions": [
@@ -285945,20 +285090,6 @@
      "candidates": [
       "bpers:israel.populus",
       "bplace:israel.terra"
-     ]
-    }
-   ]
-  },
-  "btu:nm.5.8": {
-   "hash": "921a6d2130edbfb2d7208b41b41e33a5aea599b096f234ff7744572825eeb99a",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
      ]
     }
    ]
@@ -286043,20 +285174,6 @@
      "candidates": [
       "bpers:israel.populus",
       "bplace:israel.terra"
-     ]
-    }
-   ]
-  },
-  "btu:nm.6.9": {
-   "hash": "f61ddfae4403f8a990043c69be46fafec6f11f7feaca88ce6384a8d92a166ade",
-   "mentions": [
-    {
-     "start": 0,
-     "end": 3,
-     "check": "0250af7e",
-     "candidates": [
-      "bplace:sin.aegypti",
-      "bplace:sin.prope-cades"
      ]
     }
    ]

@@ -1,0 +1,8 @@
+# Latin words that are also a name form, and that open a clause as ordinary words: at a clause start
+# (the text's start, or after a non-letter such as . ; : ? ! , or a quote) the matcher does not take
+# them for a name unless an entry of the form is attested in the unit. One lower-case word per line;
+# read by scripts/extract_mentions.py. Comments start with #.
+sin
+heri
+iram
+habitaculum
