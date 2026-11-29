@@ -279,6 +279,47 @@ class MentionedTest(unittest.TestCase):
         e = self.run_build(m, removed={self.PH: ["btu:mc.6.17"]})
         self.assertEqual(e["mentioned"], ["btu:nm.33.20"])
 
+    def test_jev_settled_mention_joins_attested_with_jev_evidence(self):
+        m = self.units(**{"btu:mc.6.17": [self.mention(entry=self.PH, by="jev")], "btu:mt.2.1": [self.mention(entry=self.PH)]})
+        jev = {"btu:mc.6.17": [{"start": 0, "end": 4, "check": "0123abcd", "choice": self.PH, "model": "jev-1.14.0"}]}
+        out = build(DECISIONS, UNITS, tree={}, mentions=m, unit_order=self.ORDER, jev=jev)
+        e = out["persons"]["entries"][self.PH]
+        self.assertIn("btu:mc.6.17", e["attested"])
+        self.assertIn("jev:jev-1.14.0", e["evidence"])
+        self.assertEqual(e["jev_attested"], ["btu:mc.6.17"])
+        self.assertEqual(e["mentioned"], ["btu:mt.2.1"])
+        # a review removal wins over Jev
+        out = build(DECISIONS, UNITS, tree={}, mentions=m, unit_order=self.ORDER, jev=jev,
+                    removed={self.PH: ["btu:mc.6.17"]})
+        self.assertNotIn("btu:mc.6.17", out["persons"]["entries"][self.PH]["attested"])
+
+    def test_jev_settle_not_attested_where_a_conjecture_is_open(self):
+        m = self.units(**{"btu:mc.6.17": [self.mention(entry=self.PH, by="jev")]})
+        conj = [{"source": self.PH, "rel": "possibly_attested_at", "unit": "btu:mc.6.17",
+                 "opinions": [{"by": "reviewer:round2", "says": "suggests", "summary": "x"}]}]
+        out = build(DECISIONS, UNITS, tree={}, mentions=m, unit_order=self.ORDER, conjectures=conj,
+                    known_units={"btu:mc.6.17", "btu:lc.3.1", "btu:mt.2.1"})
+        e = out["persons"]["entries"][self.PH]
+        self.assertNotIn("btu:mc.6.17", e["attested"])
+        self.assertNotIn("jev_attested", e)
+
+    def test_jev_settle_not_attested_where_a_possibly_same_entry_is(self):
+        mf = "bpers:philippus.mariamnes-filius"
+        conj = [{"source": mf, "rel": "possibly_same_as", "target": self.PH,
+                 "opinions": [{"by": "reviewer:round2", "says": "suggests", "summary": "x"}]}]
+        known = {"btu:mc.6.17", "btu:lc.3.1", "btu:mt.2.1"}
+        m = self.units(**{"btu:mc.6.17": [self.mention(entry=self.PH, by="jev")]})
+        out = build(DECISIONS, UNITS, tree={}, mentions=m, unit_order=self.ORDER, conjectures=conj, known_units=known,
+                    curated={mf: {"attested": ["btu:mc.6.17"]}})  # a reviewer attests the other one there
+        self.assertNotIn("btu:mc.6.17", out["persons"]["entries"][self.PH]["attested"])
+        two = self.units(**{"btu:mc.6.17": [self.mention(entry=self.PH, by="jev"),
+                                            dict(self.mention(entry=mf, by="jev"), start=20, end=29)]})
+        out = build(DECISIONS, UNITS, tree={}, mentions=two, unit_order=self.ORDER, conjectures=conj, known_units=known)
+        e = out["persons"]["entries"]
+        self.assertEqual((e[self.PH].get("jev_attested"), e[mf].get("jev_attested")), (["btu:mc.6.17"], None))
+        out = build(DECISIONS, UNITS, tree={}, mentions=m, unit_order=self.ORDER, known_units=known)  # no conjecture
+        self.assertEqual(out["persons"]["entries"][self.PH]["jev_attested"], ["btu:mc.6.17"])
+
     def test_mentions_need_a_complete_unit_order(self):
         m = self.units(**{"btu:mc.6.17": [self.mention(entry=self.PH)], "btu:mt.2.1": [self.mention(entry=self.PH)]})
         with self.assertRaisesRegex(ValueError, "unit_order"):

@@ -88,7 +88,7 @@ def build(decisions: list[dict], units: dict[str, list[str]], tree: dict | None 
           labels: dict[str, dict[str, dict]] | None = None,
           conjectures: list[dict] | None = None, sources: dict[str, dict] | None = None,
           known_units: set[str] | None = None, mentions: dict | None = None,
-          unit_order: list[str] | None = None) -> dict:
+          unit_order: list[str] | None = None, jev: dict | None = None) -> dict:
     part_units = part_units or {}
     curated = curated or {}
     tree = tree or {}
@@ -178,12 +178,31 @@ def build(decisions: list[dict], units: dict[str, list[str]], tree: dict | None 
         if unit_order is None:
             raise ValueError("mentions need unit_order, the CBTUDR order of the units")
         order = {u: i for i, u in enumerate(unit_order)}
+        models = {(k, d["start"], d["end"]): d.get("model") for k, ds in (jev or {}).items() for d in ds}
+        open_units = {(c.get("source"), c.get("unit")) for c in conjectures or [] if c.get("rel") == "possibly_attested_at"}
+        same: dict[str, set[str]] = {}  # possibly_same_as, both ways: the extractor's rule
+        for c in conjectures or []:
+            if c.get("rel") == "possibly_same_as" and c.get("source") and c.get("target"):
+                same.setdefault(c["source"], set()).add(c["target"])
+                same.setdefault(c["target"], set()).add(c["source"])
         found: dict[str, set[str]] = {}
         for key, unit in mentions.items():
             u = key.split("@")[0]
             for m in unit.get("mentions", []):
-                if m.get("entry") in by_id:
-                    found.setdefault(m["entry"], set()).add(u)
+                if m.get("entry") not in by_id:
+                    continue
+                if m.get("by") == "jev":  # settled by Jev: the verse joins attested, with Jev as evidence
+                    entry = by_id[m["entry"]]
+                    if (u not in entry["attested"] and u not in set((removed or {}).get(m["entry"]) or [])
+                            and (m["entry"], u) not in open_units  # a conjecture keeps it open: not Jev's to settle
+                            and not any(o in by_id and u in by_id[o]["attested"] for o in same.get(m["entry"], ()))):
+                        entry["attested"].append(u)
+                        entry.setdefault("jev_attested", []).append(u)
+                        ev = f"jev:{models.get((key, m['start'], m['end'])) or 'jev'}"
+                        if ev not in entry["evidence"]:
+                            entry["evidence"].append(ev)
+                    continue
+                found.setdefault(m["entry"], set()).add(u)
         for eid, units_in in found.items():
             entry = by_id[eid]
             gone = set((removed or {}).get(eid) or [])
@@ -307,8 +326,10 @@ def main() -> int:
     if gen_path.exists():
         cur = json.loads(cur_path.read_text(encoding="utf-8")) if cur_path.exists() else {"units": {}}
         mentions = merged_mentions(json.loads(gen_path.read_text(encoding="utf-8")), cur)["units"]
+    jev_path = ROOT / "data/curated/jev_mentions.json"
+    jev = json.loads(jev_path.read_text(encoding="utf-8"))["units"] if jev_path.exists() else {}
     out = build(decisions, units, tree, part_units, qids, curated, removed, labels, conjectures, sources, known_units,
-                mentions, unit_order)
+                mentions, unit_order, jev)
     report = out.pop("report")
     for t, data in out.items():
         (ROOT / "data" / f"{t}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

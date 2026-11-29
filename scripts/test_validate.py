@@ -145,6 +145,10 @@ class EvidenceTest(unittest.TestCase):
     def test_no_evidence(self):
         self.assertEqual(len(self.run_p([])), 1)
 
+    def test_jev_evidence(self):
+        self.assertEqual(self.run_p(["jev:jev-1.14.0", "nv:btu:gn.29.34"]), [])
+        self.assertEqual(len(self.run_p(["jev:Not A Model"])), 1)
+
     def test_reviewer_and_listed_publication_evidence(self):
         # a maintainer's identification: the reviewer's round and a published Catholic source
         sources = {"reviewer": {}, "pub": {}, "pub:catechismus-1997": {"title": "x", "authority": "authoritative"}}
@@ -273,6 +277,65 @@ class MentionsStrictShapeTest(MentionsTest):
         self.assertTrue(mention_docs_problems({"edition": "NVBSE", "units": []}, ok, self.IDS, self.UNITS))
 
 
+class JevMentionsTest(MentionsTest):
+    def d(self, **kw):
+        d = {"start": 0, "end": 4, "check": "0123abcd", "choice": "bpers:levi", "candidates": ["bpers:levi", "bplace:roma"],
+             "p": 0.97, "group": "person+place", "model": "jev-1.14.0", "date": "2026-11-29"}
+        d.update(kw)
+        return d
+
+    def test_jev_file(self):
+        from validate import jev_problems
+        cut = {"person+place": 0.95, "persons-several": 0.9, "places-several": 0.99, "person-one": 0.9, "place-one": 0.99}
+        ok = {"$comment": "x", "cutoffs": cut, "units": {"btu:gn.29.34": [self.d(), self.d(start=5, end=9, choice=None)]}}
+        self.assertEqual(jev_problems(ok, self.IDS, self.UNITS), [])
+        bad = {"cutoffs": cut, "units": {"btu:gn.99.1": [self.d(choice="bpers:nemo"), self.d(start=5, end=9, p=2, group="x", date="29/11", check="xyz")]}}
+        p = jev_problems(bad, self.IDS, self.UNITS)
+        self.assertEqual(len(p), 6, p)
+        self.assertTrue(jev_problems([], self.IDS, self.UNITS))
+        missing = self.d()
+        missing.pop("choice")
+        self.assertTrue(jev_problems({"cutoffs": cut, "units": {"btu:gn.29.34": [missing]}}, self.IDS, self.UNITS))
+        twice = {"cutoffs": cut, "units": {"btu:gn.29.34": [self.d(), self.d(choice=None)]}}  # one span, two answers
+        self.assertEqual(len(jev_problems(twice, self.IDS, self.UNITS)), 1)
+        for g in ([], {}):  # a problem, not a TypeError
+            self.assertTrue(jev_problems({"cutoffs": cut, "units": {"btu:gn.29.34": [self.d(group=g)]}}, self.IDS, self.UNITS))
+        low = {"cutoffs": cut, "units": {"btu:gn.29.34": [self.d(p=0.94)]}}  # below person+place's 0.95
+        self.assertEqual(len(jev_problems(low, self.IDS, self.UNITS)), 1)
+        self.assertTrue(jev_problems({"units": ok["units"]}, self.IDS, self.UNITS))  # no cutoffs
+        self.assertTrue(jev_problems(dict(ok, cutoffs={"person+place": 2}), self.IDS, self.UNITS))
+
+    def test_every_malformed_field_is_reported_not_raised(self):
+        from validate import jev_problems
+        cut = {"person+place": 0.95, "persons-several": 0.9, "places-several": 0.99, "person-one": 0.9, "place-one": 0.99}
+        bad = [[], {}, [1], {"a": 1}, True]  # unhashable, or the wrong type
+        fields = ("start", "end", "check", "candidates", "choice", "p", "group", "model", "date")
+        for field in fields:
+            for value in bad:
+                with self.subTest(field=field, value=value):
+                    doc = {"cutoffs": cut, "units": {"btu:gn.29.34": [self.d(**{field: value}), self.d(**{field: value})]}}
+                    self.assertTrue(jev_problems(doc, self.IDS, self.UNITS))
+        for value in bad:
+            with self.subTest(field="cutoffs", value=value):
+                self.assertTrue(jev_problems({"cutoffs": value, "units": {"btu:gn.29.34": [self.d()]}}, self.IDS, self.UNITS))
+                self.assertTrue(jev_problems({"cutoffs": dict(cut, **{"person+place": value}),
+                                              "units": {"btu:gn.29.34": [self.d()]}}, self.IDS, self.UNITS))
+        for key in (1, None, ("btu:gn.29.34",)):  # a unit key that is not a string
+            with self.subTest(field="unit", value=key):
+                self.assertTrue(jev_problems({"cutoffs": cut, "units": {key: [self.d()]}}, self.IDS, self.UNITS))
+        for ds in ([[]], ["x"], [None]):  # a decision that is not an object
+            with self.subTest(field="decision", value=ds):
+                self.assertTrue(jev_problems({"cutoffs": cut, "units": {"btu:gn.29.34": ds}}, self.IDS, self.UNITS))
+
+    def test_by_jev_only_on_a_settled_mention(self):
+        self.assertEqual(self.check(self.doc(self.m(by="jev"))), [])
+        self.assertTrue(self.check(self.doc(self.m(by="reviewer"))))
+        m = self.m(by="jev")
+        m.pop("entry")
+        m["candidates"] = ["bpers:levi"]
+        self.assertTrue(self.check(self.doc(m)))
+
+
 class MentionsKeyTextTest(unittest.TestCase):
     def test_text_in_any_property_name_refused(self):
         from validate import mention_text_problems
@@ -299,6 +362,16 @@ class MentionedFieldTest(unittest.TestCase):
         self.assertTrue(self.check(["btu:gn.99.99"]))
         self.assertTrue(self.check(["btu:gn.29.34"]))
         self.assertTrue(self.check(["btu:gn.1.1", "btu:gn.1.1"]))
+
+    def test_jev_attested_subset_with_evidence(self):
+        from validate import problems
+        def run(**kw):
+            e = person(**kw)
+            return problems({"persons": cat({"bpers:levi.iacob-filius": e}), "places": cat({}), "events": cat({})})
+        self.assertEqual(run(jev_attested=["btu:gn.29.34"], evidence=["ndeib:LEVI#1", "jev:jev-1.14.0"]), [])
+        self.assertTrue(run(jev_attested=["btu:gn.29.34"]))
+        self.assertTrue(run(jev_attested=["btu:gn.1.1"], evidence=["jev:jev-1.14.0"]))
+        self.assertTrue(run(jev_attested=[[]], evidence=["jev:jev-1.14.0"]))  # a problem, not a TypeError
 
     def test_malformed_mentioned_is_a_problem_not_an_error(self):
         for bad in ([["btu:gn.1.1"]], 5, "btu:gn.1.1", [1]):

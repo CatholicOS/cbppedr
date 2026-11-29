@@ -38100,8 +38100,8 @@
    "latin": "Petra",
    "it": "Petra",
    "en": "Petra",
-   "descr_it": "capitale dei Nabatei a est dell'Araba",
-   "descr_en": "Nabataean capital east of the Arabah",
+   "descr_it": "Sela, roccaforte di Edom (2 Re 14,7), forse la successiva capitale nabatea Petra",
+   "descr_en": "Sela, stronghold of Edom (2 Kgs 14:7), perhaps the later Nabataean capital Petra",
    "relations": [],
    "certain": false
   },
@@ -42244,8 +42244,8 @@
      "latin": "Petra",
      "it": "Sela",
      "en": "Sela",
-     "descr_it": "rocca edomita conquistata da Amazia",
-     "descr_en": "Edomite stronghold taken by Amaziah",
+     "descr_it": "Sela, roccaforte di Edom (2 Re 14,7), forse la successiva capitale nabatea Petra",
+     "descr_en": "Sela, stronghold of Edom (2 Kgs 14:7), perhaps the later Nabataean capital Petra",
      "relations": [],
      "certain": true
     },

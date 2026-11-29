@@ -320,13 +320,26 @@
     "btu:ier.25.20",
     "btu:soph.2.4",
     "btu:zach.9.5",
-    "btu:zach.9.7"
+    "btu:zach.9.7",
+    "btu:1mac.10.89",
+    "btu:2reg.1.16",
+    "btu:2reg.1.2",
+    "btu:2reg.1.3",
+    "btu:2reg.1.6"
    ],
    "relations": [],
    "qid": "Q1323557",
    "qid_status": "auto",
    "evidence": [
-    "ndeib:ACCARON (EKRON)"
+    "ndeib:ACCARON (EKRON)",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.10.89",
+    "btu:2reg.1.16",
+    "btu:2reg.1.2",
+    "btu:2reg.1.3",
+    "btu:2reg.1.6"
    ],
    "mentioned": [
     "btu:ios.13.3",
@@ -789,7 +802,381 @@
     "btu:2reg.23.29",
     "btu:ier.46.2",
     "btu:ez.17.15",
-    "btu:ier.37.5"
+    "btu:ier.37.5",
+    "btu:1mac.1.16",
+    "btu:1mac.1.17",
+    "btu:1mac.1.18",
+    "btu:1mac.1.19",
+    "btu:1mac.1.20",
+    "btu:1mac.10.51",
+    "btu:1mac.10.57",
+    "btu:1mac.11.1",
+    "btu:1mac.11.13",
+    "btu:1mac.11.59",
+    "btu:1mac.2.53",
+    "btu:1mac.3.32",
+    "btu:1par.13.5",
+    "btu:1par.17.21",
+    "btu:1sam.10.18",
+    "btu:1sam.12.6",
+    "btu:1sam.12.8",
+    "btu:1sam.15.2",
+    "btu:1sam.15.6",
+    "btu:1sam.15.7",
+    "btu:1sam.2.27",
+    "btu:1sam.27.8",
+    "btu:1sam.4.8",
+    "btu:1sam.8.8",
+    "btu:2mac.1.1",
+    "btu:2mac.1.10",
+    "btu:2mac.4.21",
+    "btu:2mac.5.1",
+    "btu:2mac.5.11",
+    "btu:2mac.5.8",
+    "btu:2mac.9.29",
+    "btu:2reg.24.7",
+    "btu:2sam.7.23",
+    "btu:2sam.7.6",
+    "btu:act.13.17",
+    "btu:act.2.10",
+    "btu:act.7.10",
+    "btu:act.7.11",
+    "btu:act.7.12",
+    "btu:act.7.15",
+    "btu:act.7.17",
+    "btu:act.7.18",
+    "btu:act.7.34",
+    "btu:act.7.36",
+    "btu:act.7.39",
+    "btu:act.7.40",
+    "btu:act.7.9",
+    "btu:ag.2.5",
+    "btu:am.2.10",
+    "btu:am.3.1",
+    "btu:am.3.9",
+    "btu:am.4.10",
+    "btu:am.8.8",
+    "btu:am.9.5",
+    "btu:am.9.7",
+    "btu:apc.11.8",
+    "btu:bar.1.19",
+    "btu:bar.1.20",
+    "btu:bar.2.11",
+    "btu:dn.11.42",
+    "btu:dn.11.43",
+    "btu:dn.11.8",
+    "btu:dn.9.15",
+    "btu:dt.1.27",
+    "btu:dt.1.30",
+    "btu:dt.10.19",
+    "btu:dt.10.22",
+    "btu:dt.11.10",
+    "btu:dt.11.3",
+    "btu:dt.13.11",
+    "btu:dt.13.6",
+    "btu:dt.15.15",
+    "btu:dt.16.1",
+    "btu:dt.16.12",
+    "btu:dt.16.3",
+    "btu:dt.16.6",
+    "btu:dt.17.16",
+    "btu:dt.20.1",
+    "btu:dt.23.5",
+    "btu:dt.24.18",
+    "btu:dt.24.22",
+    "btu:dt.24.9",
+    "btu:dt.25.17",
+    "btu:dt.26.5",
+    "btu:dt.26.8",
+    "btu:dt.28.60",
+    "btu:dt.28.68",
+    "btu:dt.29.1",
+    "btu:dt.29.15",
+    "btu:dt.29.24",
+    "btu:dt.34.11",
+    "btu:dt.4.20",
+    "btu:dt.4.34",
+    "btu:dt.4.37",
+    "btu:dt.4.45",
+    "btu:dt.4.46",
+    "btu:dt.5.15",
+    "btu:dt.5.6",
+    "btu:dt.6.12",
+    "btu:dt.6.21",
+    "btu:dt.6.22",
+    "btu:dt.7.15",
+    "btu:dt.7.8",
+    "btu:dt.8.14",
+    "btu:dt.9.12",
+    "btu:dt.9.26",
+    "btu:dt.9.7",
+    "btu:est.4.17k",
+    "btu:ex.1.1",
+    "btu:ex.1.15",
+    "btu:ex.1.5",
+    "btu:ex.1.8",
+    "btu:ex.10.12",
+    "btu:ex.10.13",
+    "btu:ex.10.14",
+    "btu:ex.10.15",
+    "btu:ex.10.19",
+    "btu:ex.10.21",
+    "btu:ex.10.22",
+    "btu:ex.10.7",
+    "btu:ex.11.1",
+    "btu:ex.11.4",
+    "btu:ex.11.6",
+    "btu:ex.11.9",
+    "btu:ex.12.1",
+    "btu:ex.12.12",
+    "btu:ex.12.13",
+    "btu:ex.12.17",
+    "btu:ex.12.27",
+    "btu:ex.12.29",
+    "btu:ex.12.30",
+    "btu:ex.12.39",
+    "btu:ex.12.40",
+    "btu:ex.12.41",
+    "btu:ex.12.42",
+    "btu:ex.12.51",
+    "btu:ex.13.14",
+    "btu:ex.13.15",
+    "btu:ex.13.16",
+    "btu:ex.13.17",
+    "btu:ex.13.18",
+    "btu:ex.13.3",
+    "btu:ex.13.8",
+    "btu:ex.13.9",
+    "btu:ex.14.11",
+    "btu:ex.14.7",
+    "btu:ex.15.26",
+    "btu:ex.16.1",
+    "btu:ex.16.3",
+    "btu:ex.16.32",
+    "btu:ex.16.6",
+    "btu:ex.17.3",
+    "btu:ex.18.1",
+    "btu:ex.19.1",
+    "btu:ex.2.23",
+    "btu:ex.20.2",
+    "btu:ex.22.20",
+    "btu:ex.23.15",
+    "btu:ex.23.9",
+    "btu:ex.29.46",
+    "btu:ex.3.10",
+    "btu:ex.3.11",
+    "btu:ex.3.12",
+    "btu:ex.3.16",
+    "btu:ex.3.17",
+    "btu:ex.3.18",
+    "btu:ex.3.20",
+    "btu:ex.3.7",
+    "btu:ex.32.1",
+    "btu:ex.32.11",
+    "btu:ex.32.23",
+    "btu:ex.32.4",
+    "btu:ex.32.7",
+    "btu:ex.32.8",
+    "btu:ex.33.1",
+    "btu:ex.34.18",
+    "btu:ex.4.18",
+    "btu:ex.4.19",
+    "btu:ex.4.20",
+    "btu:ex.4.21",
+    "btu:ex.5.12",
+    "btu:ex.5.4",
+    "btu:ex.6.11",
+    "btu:ex.6.13",
+    "btu:ex.6.26",
+    "btu:ex.6.27",
+    "btu:ex.6.28",
+    "btu:ex.6.29",
+    "btu:ex.7.19",
+    "btu:ex.7.21",
+    "btu:ex.7.3",
+    "btu:ex.7.4",
+    "btu:ex.7.5",
+    "btu:ex.8.1",
+    "btu:ex.8.12",
+    "btu:ex.8.13",
+    "btu:ex.8.2",
+    "btu:ex.8.20",
+    "btu:ex.8.3",
+    "btu:ex.9.11",
+    "btu:ex.9.18",
+    "btu:ex.9.22",
+    "btu:ex.9.23",
+    "btu:ex.9.24",
+    "btu:ex.9.25",
+    "btu:ex.9.9",
+    "btu:gn.12.10",
+    "btu:gn.12.11",
+    "btu:gn.12.14",
+    "btu:gn.13.1",
+    "btu:gn.13.10",
+    "btu:gn.21.21",
+    "btu:gn.25.18",
+    "btu:gn.26.2",
+    "btu:gn.37.25",
+    "btu:gn.37.28",
+    "btu:gn.37.36",
+    "btu:gn.39.1",
+    "btu:gn.40.1",
+    "btu:gn.41.19",
+    "btu:gn.41.29",
+    "btu:gn.41.33",
+    "btu:gn.41.36",
+    "btu:gn.41.41",
+    "btu:gn.41.43",
+    "btu:gn.41.44",
+    "btu:gn.41.45",
+    "btu:gn.41.46",
+    "btu:gn.41.47",
+    "btu:gn.41.53",
+    "btu:gn.41.54",
+    "btu:gn.41.57",
+    "btu:gn.42.1",
+    "btu:gn.42.2",
+    "btu:gn.42.3",
+    "btu:gn.42.5",
+    "btu:gn.42.6",
+    "btu:gn.43.15",
+    "btu:gn.43.2",
+    "btu:gn.45.13",
+    "btu:gn.45.18",
+    "btu:gn.45.19",
+    "btu:gn.45.20",
+    "btu:gn.45.23",
+    "btu:gn.45.25",
+    "btu:gn.45.26",
+    "btu:gn.45.4",
+    "btu:gn.45.5",
+    "btu:gn.45.8",
+    "btu:gn.45.9",
+    "btu:gn.46.26",
+    "btu:gn.46.27",
+    "btu:gn.46.3",
+    "btu:gn.46.6",
+    "btu:gn.46.8",
+    "btu:gn.47.11",
+    "btu:gn.47.13",
+    "btu:gn.47.20",
+    "btu:gn.47.21",
+    "btu:gn.47.26",
+    "btu:gn.47.27",
+    "btu:gn.47.28",
+    "btu:gn.47.29",
+    "btu:gn.47.6",
+    "btu:gn.48.5",
+    "btu:gn.50.14",
+    "btu:gn.50.22",
+    "btu:gn.50.26",
+    "btu:gn.50.7",
+    "btu:heb.11.27",
+    "btu:heb.3.16",
+    "btu:heb.8.9",
+    "btu:idc.11.13",
+    "btu:idc.11.16",
+    "btu:idc.19.30",
+    "btu:idc.2.1",
+    "btu:idc.2.12",
+    "btu:idc.6.13",
+    "btu:idc.6.8",
+    "btu:ids.1.5",
+    "btu:idt.1.10",
+    "btu:idt.1.12",
+    "btu:idt.5.10",
+    "btu:idt.6.5",
+    "btu:il.4.19",
+    "btu:ios.13.3",
+    "btu:ios.2.10",
+    "btu:ios.24.14",
+    "btu:ios.24.17",
+    "btu:ios.24.32",
+    "btu:ios.24.4",
+    "btu:ios.24.5",
+    "btu:ios.24.6",
+    "btu:ios.24.7",
+    "btu:ios.5.4",
+    "btu:ios.9.9",
+    "btu:lv.11.45",
+    "btu:lv.18.3",
+    "btu:lv.19.34",
+    "btu:lv.19.36",
+    "btu:lv.22.33",
+    "btu:lv.23.43",
+    "btu:lv.25.38",
+    "btu:lv.25.42",
+    "btu:lv.25.55",
+    "btu:lv.26.45",
+    "btu:mich.6.4",
+    "btu:mich.7.15",
+    "btu:mt.2.13",
+    "btu:mt.2.14",
+    "btu:mt.2.15",
+    "btu:mt.2.19",
+    "btu:nah.3.9",
+    "btu:ne.9.17",
+    "btu:ne.9.18",
+    "btu:ne.9.9",
+    "btu:nm.1.1",
+    "btu:nm.11.18",
+    "btu:nm.11.20",
+    "btu:nm.11.5",
+    "btu:nm.13.22",
+    "btu:nm.14.19",
+    "btu:nm.14.2",
+    "btu:nm.14.22",
+    "btu:nm.14.3",
+    "btu:nm.14.4",
+    "btu:nm.15.41",
+    "btu:nm.20.15",
+    "btu:nm.20.16",
+    "btu:nm.20.5",
+    "btu:nm.21.5",
+    "btu:nm.22.11",
+    "btu:nm.22.5",
+    "btu:nm.23.22",
+    "btu:nm.24.8",
+    "btu:nm.26.4",
+    "btu:nm.26.59",
+    "btu:nm.3.13",
+    "btu:nm.32.11",
+    "btu:nm.33.1",
+    "btu:nm.33.38",
+    "btu:nm.8.17",
+    "btu:nm.9.1",
+    "btu:os.11.1",
+    "btu:os.11.11",
+    "btu:os.11.5",
+    "btu:os.12.10",
+    "btu:os.12.14",
+    "btu:os.12.2",
+    "btu:os.13.4",
+    "btu:os.2.17",
+    "btu:os.7.11",
+    "btu:os.8.13",
+    "btu:os.9.3",
+    "btu:os.9.6",
+    "btu:prv.7.16",
+    "btu:ps.105.23",
+    "btu:ps.106.21",
+    "btu:ps.106.7",
+    "btu:ps.114.1",
+    "btu:ps.135.8",
+    "btu:ps.135.9",
+    "btu:ps.136.10",
+    "btu:ps.68.32",
+    "btu:ps.78.12",
+    "btu:ps.78.43",
+    "btu:ps.78.51",
+    "btu:ps.80.9",
+    "btu:ps.81.11",
+    "btu:ps.81.6",
+    "btu:tb.8.3",
+    "btu:zach.10.10",
+    "btu:zach.10.11",
+    "btu:zach.14.19"
    ],
    "relations": [],
    "qid": null,
@@ -799,7 +1186,384 @@
     "ndeib:EGITTO#2",
     "ndeib:EGITTO#3",
     "ndeib:EGITTO#1",
-    "ndeib:EGITTO#1~2"
+    "ndeib:EGITTO#1~2",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.1.16",
+    "btu:1mac.1.17",
+    "btu:1mac.1.18",
+    "btu:1mac.1.19",
+    "btu:1mac.1.20",
+    "btu:1mac.10.51",
+    "btu:1mac.10.57",
+    "btu:1mac.11.1",
+    "btu:1mac.11.13",
+    "btu:1mac.11.59",
+    "btu:1mac.2.53",
+    "btu:1mac.3.32",
+    "btu:1par.13.5",
+    "btu:1par.17.21",
+    "btu:1sam.10.18",
+    "btu:1sam.12.6",
+    "btu:1sam.12.8",
+    "btu:1sam.15.2",
+    "btu:1sam.15.6",
+    "btu:1sam.15.7",
+    "btu:1sam.2.27",
+    "btu:1sam.27.8",
+    "btu:1sam.4.8",
+    "btu:1sam.8.8",
+    "btu:2mac.1.1",
+    "btu:2mac.1.10",
+    "btu:2mac.4.21",
+    "btu:2mac.5.1",
+    "btu:2mac.5.11",
+    "btu:2mac.5.8",
+    "btu:2mac.9.29",
+    "btu:2reg.24.7",
+    "btu:2sam.7.23",
+    "btu:2sam.7.6",
+    "btu:act.13.17",
+    "btu:act.2.10",
+    "btu:act.7.10",
+    "btu:act.7.11",
+    "btu:act.7.12",
+    "btu:act.7.15",
+    "btu:act.7.17",
+    "btu:act.7.18",
+    "btu:act.7.34",
+    "btu:act.7.36",
+    "btu:act.7.39",
+    "btu:act.7.40",
+    "btu:act.7.9",
+    "btu:ag.2.5",
+    "btu:am.2.10",
+    "btu:am.3.1",
+    "btu:am.3.9",
+    "btu:am.4.10",
+    "btu:am.8.8",
+    "btu:am.9.5",
+    "btu:am.9.7",
+    "btu:apc.11.8",
+    "btu:bar.1.19",
+    "btu:bar.1.20",
+    "btu:bar.2.11",
+    "btu:dn.11.42",
+    "btu:dn.11.43",
+    "btu:dn.11.8",
+    "btu:dn.9.15",
+    "btu:dt.1.27",
+    "btu:dt.1.30",
+    "btu:dt.10.19",
+    "btu:dt.10.22",
+    "btu:dt.11.10",
+    "btu:dt.11.3",
+    "btu:dt.13.11",
+    "btu:dt.13.6",
+    "btu:dt.15.15",
+    "btu:dt.16.1",
+    "btu:dt.16.12",
+    "btu:dt.16.3",
+    "btu:dt.16.6",
+    "btu:dt.17.16",
+    "btu:dt.20.1",
+    "btu:dt.23.5",
+    "btu:dt.24.18",
+    "btu:dt.24.22",
+    "btu:dt.24.9",
+    "btu:dt.25.17",
+    "btu:dt.26.5",
+    "btu:dt.26.8",
+    "btu:dt.28.60",
+    "btu:dt.28.68",
+    "btu:dt.29.1",
+    "btu:dt.29.15",
+    "btu:dt.29.24",
+    "btu:dt.34.11",
+    "btu:dt.4.20",
+    "btu:dt.4.34",
+    "btu:dt.4.37",
+    "btu:dt.4.45",
+    "btu:dt.4.46",
+    "btu:dt.5.15",
+    "btu:dt.5.6",
+    "btu:dt.6.12",
+    "btu:dt.6.21",
+    "btu:dt.6.22",
+    "btu:dt.7.15",
+    "btu:dt.7.8",
+    "btu:dt.8.14",
+    "btu:dt.9.12",
+    "btu:dt.9.26",
+    "btu:dt.9.7",
+    "btu:est.4.17k",
+    "btu:ex.1.1",
+    "btu:ex.1.15",
+    "btu:ex.1.5",
+    "btu:ex.1.8",
+    "btu:ex.10.12",
+    "btu:ex.10.13",
+    "btu:ex.10.14",
+    "btu:ex.10.15",
+    "btu:ex.10.19",
+    "btu:ex.10.21",
+    "btu:ex.10.22",
+    "btu:ex.10.7",
+    "btu:ex.11.1",
+    "btu:ex.11.4",
+    "btu:ex.11.6",
+    "btu:ex.11.9",
+    "btu:ex.12.1",
+    "btu:ex.12.12",
+    "btu:ex.12.13",
+    "btu:ex.12.17",
+    "btu:ex.12.27",
+    "btu:ex.12.29",
+    "btu:ex.12.30",
+    "btu:ex.12.39",
+    "btu:ex.12.40",
+    "btu:ex.12.41",
+    "btu:ex.12.42",
+    "btu:ex.12.51",
+    "btu:ex.13.14",
+    "btu:ex.13.15",
+    "btu:ex.13.16",
+    "btu:ex.13.17",
+    "btu:ex.13.18",
+    "btu:ex.13.3",
+    "btu:ex.13.8",
+    "btu:ex.13.9",
+    "btu:ex.14.11",
+    "btu:ex.14.7",
+    "btu:ex.15.26",
+    "btu:ex.16.1",
+    "btu:ex.16.3",
+    "btu:ex.16.32",
+    "btu:ex.16.6",
+    "btu:ex.17.3",
+    "btu:ex.18.1",
+    "btu:ex.19.1",
+    "btu:ex.2.23",
+    "btu:ex.20.2",
+    "btu:ex.22.20",
+    "btu:ex.23.15",
+    "btu:ex.23.9",
+    "btu:ex.29.46",
+    "btu:ex.3.10",
+    "btu:ex.3.11",
+    "btu:ex.3.12",
+    "btu:ex.3.16",
+    "btu:ex.3.17",
+    "btu:ex.3.18",
+    "btu:ex.3.20",
+    "btu:ex.3.7",
+    "btu:ex.32.1",
+    "btu:ex.32.11",
+    "btu:ex.32.23",
+    "btu:ex.32.4",
+    "btu:ex.32.7",
+    "btu:ex.32.8",
+    "btu:ex.33.1",
+    "btu:ex.34.18",
+    "btu:ex.4.18",
+    "btu:ex.4.19",
+    "btu:ex.4.20",
+    "btu:ex.4.21",
+    "btu:ex.5.12",
+    "btu:ex.5.4",
+    "btu:ex.6.11",
+    "btu:ex.6.13",
+    "btu:ex.6.26",
+    "btu:ex.6.27",
+    "btu:ex.6.28",
+    "btu:ex.6.29",
+    "btu:ex.7.19",
+    "btu:ex.7.21",
+    "btu:ex.7.3",
+    "btu:ex.7.4",
+    "btu:ex.7.5",
+    "btu:ex.8.1",
+    "btu:ex.8.12",
+    "btu:ex.8.13",
+    "btu:ex.8.2",
+    "btu:ex.8.20",
+    "btu:ex.8.3",
+    "btu:ex.9.11",
+    "btu:ex.9.18",
+    "btu:ex.9.22",
+    "btu:ex.9.23",
+    "btu:ex.9.24",
+    "btu:ex.9.25",
+    "btu:ex.9.9",
+    "btu:gn.12.10",
+    "btu:gn.12.11",
+    "btu:gn.12.14",
+    "btu:gn.13.1",
+    "btu:gn.13.10",
+    "btu:gn.21.21",
+    "btu:gn.25.18",
+    "btu:gn.26.2",
+    "btu:gn.37.25",
+    "btu:gn.37.28",
+    "btu:gn.37.36",
+    "btu:gn.39.1",
+    "btu:gn.40.1",
+    "btu:gn.41.19",
+    "btu:gn.41.29",
+    "btu:gn.41.33",
+    "btu:gn.41.36",
+    "btu:gn.41.41",
+    "btu:gn.41.43",
+    "btu:gn.41.44",
+    "btu:gn.41.45",
+    "btu:gn.41.46",
+    "btu:gn.41.47",
+    "btu:gn.41.53",
+    "btu:gn.41.54",
+    "btu:gn.41.57",
+    "btu:gn.42.1",
+    "btu:gn.42.2",
+    "btu:gn.42.3",
+    "btu:gn.42.5",
+    "btu:gn.42.6",
+    "btu:gn.43.15",
+    "btu:gn.43.2",
+    "btu:gn.45.13",
+    "btu:gn.45.18",
+    "btu:gn.45.19",
+    "btu:gn.45.20",
+    "btu:gn.45.23",
+    "btu:gn.45.25",
+    "btu:gn.45.26",
+    "btu:gn.45.4",
+    "btu:gn.45.5",
+    "btu:gn.45.8",
+    "btu:gn.45.9",
+    "btu:gn.46.26",
+    "btu:gn.46.27",
+    "btu:gn.46.3",
+    "btu:gn.46.6",
+    "btu:gn.46.8",
+    "btu:gn.47.11",
+    "btu:gn.47.13",
+    "btu:gn.47.20",
+    "btu:gn.47.21",
+    "btu:gn.47.26",
+    "btu:gn.47.27",
+    "btu:gn.47.28",
+    "btu:gn.47.29",
+    "btu:gn.47.6",
+    "btu:gn.48.5",
+    "btu:gn.50.14",
+    "btu:gn.50.22",
+    "btu:gn.50.26",
+    "btu:gn.50.7",
+    "btu:heb.11.27",
+    "btu:heb.3.16",
+    "btu:heb.8.9",
+    "btu:idc.11.13",
+    "btu:idc.11.16",
+    "btu:idc.19.30",
+    "btu:idc.2.1",
+    "btu:idc.2.12",
+    "btu:idc.6.13",
+    "btu:idc.6.8",
+    "btu:ids.1.5",
+    "btu:idt.1.10",
+    "btu:idt.1.12",
+    "btu:idt.5.10",
+    "btu:idt.6.5",
+    "btu:il.4.19",
+    "btu:ios.13.3",
+    "btu:ios.2.10",
+    "btu:ios.24.14",
+    "btu:ios.24.17",
+    "btu:ios.24.32",
+    "btu:ios.24.4",
+    "btu:ios.24.5",
+    "btu:ios.24.6",
+    "btu:ios.24.7",
+    "btu:ios.5.4",
+    "btu:ios.9.9",
+    "btu:lv.11.45",
+    "btu:lv.18.3",
+    "btu:lv.19.34",
+    "btu:lv.19.36",
+    "btu:lv.22.33",
+    "btu:lv.23.43",
+    "btu:lv.25.38",
+    "btu:lv.25.42",
+    "btu:lv.25.55",
+    "btu:lv.26.45",
+    "btu:mich.6.4",
+    "btu:mich.7.15",
+    "btu:mt.2.13",
+    "btu:mt.2.14",
+    "btu:mt.2.15",
+    "btu:mt.2.19",
+    "btu:nah.3.9",
+    "btu:ne.9.17",
+    "btu:ne.9.18",
+    "btu:ne.9.9",
+    "btu:nm.1.1",
+    "btu:nm.11.18",
+    "btu:nm.11.20",
+    "btu:nm.11.5",
+    "btu:nm.13.22",
+    "btu:nm.14.19",
+    "btu:nm.14.2",
+    "btu:nm.14.22",
+    "btu:nm.14.3",
+    "btu:nm.14.4",
+    "btu:nm.15.41",
+    "btu:nm.20.15",
+    "btu:nm.20.16",
+    "btu:nm.20.5",
+    "btu:nm.21.5",
+    "btu:nm.22.11",
+    "btu:nm.22.5",
+    "btu:nm.23.22",
+    "btu:nm.24.8",
+    "btu:nm.26.4",
+    "btu:nm.26.59",
+    "btu:nm.3.13",
+    "btu:nm.32.11",
+    "btu:nm.33.1",
+    "btu:nm.33.38",
+    "btu:nm.8.17",
+    "btu:nm.9.1",
+    "btu:os.11.1",
+    "btu:os.11.11",
+    "btu:os.11.5",
+    "btu:os.12.10",
+    "btu:os.12.14",
+    "btu:os.12.2",
+    "btu:os.13.4",
+    "btu:os.2.17",
+    "btu:os.7.11",
+    "btu:os.8.13",
+    "btu:os.9.3",
+    "btu:os.9.6",
+    "btu:prv.7.16",
+    "btu:ps.105.23",
+    "btu:ps.106.21",
+    "btu:ps.106.7",
+    "btu:ps.114.1",
+    "btu:ps.135.8",
+    "btu:ps.135.9",
+    "btu:ps.136.10",
+    "btu:ps.68.32",
+    "btu:ps.78.12",
+    "btu:ps.78.43",
+    "btu:ps.78.51",
+    "btu:ps.80.9",
+    "btu:ps.81.11",
+    "btu:ps.81.6",
+    "btu:tb.8.3",
+    "btu:zach.10.10",
+    "btu:zach.10.11",
+    "btu:zach.14.19"
    ],
    "mentioned": [
     "btu:1reg.3.1",
@@ -1192,13 +1956,18 @@
     "btu:1par.6.54",
     "btu:1par.8.13",
     "btu:2par.11.10",
-    "btu:2par.28.18"
+    "btu:2par.28.18",
+    "btu:ios.21.24"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:AIALON"
+    "ndeib:AIALON",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:ios.21.24"
    ]
   },
   "bplace:aialon.zabulon": {
@@ -1620,7 +2389,33 @@
     "btu:2sam.12.26",
     "btu:2sam.12.31",
     "btu:1par.20.1",
-    "btu:1par.20.3"
+    "btu:1par.20.3",
+    "btu:1mac.5.6",
+    "btu:1par.18.11",
+    "btu:1par.19.2",
+    "btu:1par.19.3",
+    "btu:1par.19.6",
+    "btu:1sam.12.12",
+    "btu:2sam.10.1",
+    "btu:2sam.10.2",
+    "btu:2sam.10.3",
+    "btu:2sam.10.6",
+    "btu:2sam.17.27",
+    "btu:2sam.8.12",
+    "btu:dn.11.41",
+    "btu:ez.21.25",
+    "btu:ez.21.33",
+    "btu:ez.25.5",
+    "btu:idt.5.2",
+    "btu:idt.6.5",
+    "btu:ier.25.21",
+    "btu:ier.40.11",
+    "btu:ier.41.10",
+    "btu:ier.41.15",
+    "btu:ier.49.2",
+    "btu:ier.49.6",
+    "btu:ier.9.25",
+    "btu:ps.83.8"
    ],
    "relations": [
     {
@@ -1634,7 +2429,36 @@
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:AMMON, AMMONITI"
+    "ndeib:AMMON, AMMONITI",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.5.6",
+    "btu:1par.18.11",
+    "btu:1par.19.2",
+    "btu:1par.19.3",
+    "btu:1par.19.6",
+    "btu:1sam.12.12",
+    "btu:2sam.10.1",
+    "btu:2sam.10.2",
+    "btu:2sam.10.3",
+    "btu:2sam.10.6",
+    "btu:2sam.17.27",
+    "btu:2sam.8.12",
+    "btu:dn.11.41",
+    "btu:ez.21.25",
+    "btu:ez.21.33",
+    "btu:ez.25.5",
+    "btu:idt.5.2",
+    "btu:idt.6.5",
+    "btu:ier.25.21",
+    "btu:ier.40.11",
+    "btu:ier.41.10",
+    "btu:ier.41.15",
+    "btu:ier.49.2",
+    "btu:ier.49.6",
+    "btu:ier.9.25",
+    "btu:ps.83.8"
    ],
    "mentioned": [
     "btu:dt.3.16",
@@ -1712,13 +2536,20 @@
     "en": "city whose gods did not save it from Assyria"
    },
    "attested": [
-    "btu:2reg.18.34"
+    "btu:2reg.18.34",
+    "btu:2reg.19.13",
+    "btu:is.37.13"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:ENOCH#0"
+    "ndeib:ENOCH#0",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2reg.19.13",
+    "btu:is.37.13"
    ]
   },
   "bplace:anab": {
@@ -1811,13 +2642,28 @@
     "btu:1par.27.12",
     "btu:1par.12.3",
     "btu:is.10.30",
-    "btu:ne.11.32"
+    "btu:ne.11.32",
+    "btu:1par.6.45",
+    "btu:esd.2.23",
+    "btu:ier.32.7",
+    "btu:ier.32.8",
+    "btu:ier.32.9",
+    "btu:ne.7.27"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:ANATOT"
+    "ndeib:ANATOT",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.6.45",
+    "btu:esd.2.23",
+    "btu:ier.32.7",
+    "btu:ier.32.8",
+    "btu:ier.32.9",
+    "btu:ne.7.27"
    ],
    "mentioned": [
     "btu:ier.11.23"
@@ -1905,13 +2751,50 @@
     "btu:act.13.1",
     "btu:act.11.20",
     "btu:act.15.22",
-    "btu:act.15.23"
+    "btu:act.15.23",
+    "btu:1mac.10.68",
+    "btu:1mac.11.13",
+    "btu:1mac.11.56",
+    "btu:1mac.3.37",
+    "btu:1mac.4.35",
+    "btu:1mac.6.63",
+    "btu:2mac.11.36",
+    "btu:2mac.13.23",
+    "btu:2mac.13.26",
+    "btu:2mac.14.27",
+    "btu:2mac.4.33",
+    "btu:2mac.5.21",
+    "btu:2mac.8.35",
+    "btu:act.11.22",
+    "btu:act.15.30",
+    "btu:act.15.35",
+    "btu:gal.2.11"
    ],
    "relations": [],
    "qid": "Q200441",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:ANTIOCHIA (SIRIA)"
+    "ndeib:ANTIOCHIA (SIRIA)",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.10.68",
+    "btu:1mac.11.13",
+    "btu:1mac.11.56",
+    "btu:1mac.3.37",
+    "btu:1mac.4.35",
+    "btu:1mac.6.63",
+    "btu:2mac.11.36",
+    "btu:2mac.13.23",
+    "btu:2mac.13.26",
+    "btu:2mac.14.27",
+    "btu:2mac.4.33",
+    "btu:2mac.5.21",
+    "btu:2mac.8.35",
+    "btu:act.11.22",
+    "btu:act.15.30",
+    "btu:act.15.35",
+    "btu:gal.2.11"
    ]
   },
   "bplace:antipatris": {
@@ -2367,13 +3250,20 @@
     "btu:dt.2.8",
     "btu:ios.3.16",
     "btu:2reg.14.25",
-    "btu:dt.4.49"
+    "btu:dt.4.49",
+    "btu:ez.47.8",
+    "btu:ier.39.4"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:ARABA#2"
+    "ndeib:ARABA#2",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:ez.47.8",
+    "btu:ier.39.4"
    ],
    "mentioned": [
     "btu:dt.1.7",
@@ -2413,14 +3303,21 @@
     "btu:2mac.5.8",
     "btu:gal.1.17",
     "btu:gal.4.25",
-    "btu:ier.25.24"
+    "btu:ier.25.24",
+    "btu:1reg.10.15",
+    "btu:idt.2.25"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
     "ndeib:ARABIA#1",
-    "nv:btu:ier.25.24"
+    "nv:btu:ier.25.24",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1reg.10.15",
+    "btu:idt.2.25"
    ],
    "mentioned": [
     "btu:1mac.11.16"
@@ -2546,13 +3443,18 @@
     "btu:gn.8.4",
     "btu:2reg.19.37",
     "btu:is.37.38",
-    "btu:ier.51.27"
+    "btu:ier.51.27",
+    "btu:tb.1.21"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:ARARAT"
+    "ndeib:ARARAT",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:tb.1.21"
    ]
   },
   "bplace:area-nachon": {
@@ -3169,13 +4071,20 @@
     "btu:ier.47.5",
     "btu:ier.47.7",
     "btu:soph.2.4",
-    "btu:soph.2.7"
+    "btu:soph.2.7",
+    "btu:1sam.6.17",
+    "btu:zach.9.5"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:ASCALON"
+    "ndeib:ASCALON",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1sam.6.17",
+    "btu:zach.9.5"
    ]
   },
   "bplace:ascensus-hares": {
@@ -3380,7 +4289,8 @@
     "btu:2cor.1.8",
     "btu:2tim.1.15",
     "btu:1pe.1.1",
-    "btu:apc.1.4"
+    "btu:apc.1.4",
+    "btu:2mac.10.24"
    ],
    "relations": [],
    "qid": "Q210718",
@@ -3389,7 +4299,11 @@
     "ndeib:ASIA",
     "nv:btu:act.19.10",
     "nv:btu:act.19.26",
-    "nv:btu:act.20.16"
+    "nv:btu:act.20.16",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2mac.10.24"
    ]
   },
   "bplace:asiongaber": {
@@ -3481,13 +4395,18 @@
     "en": "town in the far south of Judah, site unknown"
    },
    "attested": [
-    "btu:ios.15.23"
+    "btu:ios.15.23",
+    "btu:ios.15.25"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:CAZOR"
+    "ndeib:CAZOR",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:ios.15.25"
    ]
   },
   "bplace:asor.nephthali": {
@@ -3512,13 +4431,18 @@
     "btu:idc.4.2",
     "btu:1sam.12.9",
     "btu:1reg.9.15",
-    "btu:2reg.15.29"
+    "btu:2reg.15.29",
+    "btu:1mac.11.67"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:CAZOR"
+    "ndeib:CAZOR",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.11.67"
    ],
    "mentioned": [
     "btu:idc.4.17"
@@ -3679,7 +4603,16 @@
     "btu:ez.23.9",
     "btu:ez.23.12",
     "btu:ez.23.23",
-    "btu:gn.10.11"
+    "btu:gn.10.11",
+    "btu:esd.4.2",
+    "btu:idt.6.1",
+    "btu:ier.2.36",
+    "btu:mich.5.5",
+    "btu:mich.7.12",
+    "btu:ne.9.32",
+    "btu:soph.2.13",
+    "btu:zach.10.10",
+    "btu:zach.10.11"
    ],
    "relations": [
     {
@@ -3696,7 +4629,19 @@
     "ndeib:ASSIRIA#0",
     "ndeib:ASSIRIA#1",
     "ndeib:ASSIRIA#2",
-    "nv:btu:gn.10.11"
+    "nv:btu:gn.10.11",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:esd.4.2",
+    "btu:idt.6.1",
+    "btu:ier.2.36",
+    "btu:mich.5.5",
+    "btu:mich.7.12",
+    "btu:ne.9.32",
+    "btu:soph.2.13",
+    "btu:zach.10.10",
+    "btu:zach.10.11"
    ],
    "mentioned": [
     "btu:gn.25.18",
@@ -4295,14 +5240,25 @@
     "btu:ne.13.23",
     "btu:1mac.5.68",
     "btu:1mac.10.84",
-    "btu:1sam.5.6"
+    "btu:1sam.5.6",
+    "btu:act.8.40",
+    "btu:am.1.8",
+    "btu:idt.2.28",
+    "btu:is.20.1"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
     "ndeib:ASDOD",
-    "nv:btu:1sam.5.6"
+    "nv:btu:1sam.5.6",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:act.8.40",
+    "btu:am.1.8",
+    "btu:idt.2.28",
+    "btu:is.20.1"
    ],
    "mentioned": [
     "btu:ios.15.47",
@@ -4331,7 +5287,9 @@
     "en": "another name of Kiriath-jearim"
    },
    "attested": [
-    "btu:ios.15.9"
+    "btu:ios.15.9",
+    "btu:1par.13.6",
+    "btu:2sam.6.2"
    ],
    "relations": [
     {
@@ -4346,7 +5304,12 @@
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:BAALA"
+    "ndeib:BAALA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.13.6",
+    "btu:2sam.6.2"
    ]
   },
   "bplace:baala.mons": {
@@ -4646,13 +5609,18 @@
     "btu:ez.25.9",
     "btu:nm.32.3",
     "btu:ios.13.17",
-    "btu:ier.48.23"
+    "btu:ier.48.23",
+    "btu:1par.5.8"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:BAAL-MEON"
+    "ndeib:BAAL-MEON",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.5.8"
    ],
    "labels": {
     "btu:ier.48.23": {
@@ -4947,13 +5915,24 @@
     "btu:2reg.25.13",
     "btu:2reg.25.20",
     "btu:2reg.25.21",
-    "btu:2reg.25.27"
+    "btu:2reg.25.27",
+    "btu:1mac.6.4",
+    "btu:bar.1.4",
+    "btu:bar.6.0",
+    "btu:bar.6.1"
    ],
    "relations": [],
    "qid": "Q47690",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:BABILONIA (REGIONE)#0"
+    "ndeib:BABILONIA (REGIONE)#0",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.6.4",
+    "btu:bar.1.4",
+    "btu:bar.6.0",
+    "btu:bar.6.1"
    ],
    "labels": {
     "btu:dn.1.2": {
@@ -4983,13 +5962,18 @@
    "attested": [
     "btu:2sam.3.16",
     "btu:2sam.16.5",
-    "btu:2sam.17.18"
+    "btu:2sam.17.18",
+    "btu:1reg.2.8"
    ],
    "relations": [],
    "qid": "Q2904499",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:BACURIM"
+    "ndeib:BACURIM",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1reg.2.8"
    ],
    "mentioned": [
     "btu:2sam.19.17",
@@ -5122,14 +6106,79 @@
     "btu:dt.3.1",
     "btu:dt.3.3",
     "btu:1reg.4.13",
-    "btu:ez.27.6"
+    "btu:ez.27.6",
+    "btu:1par.5.11",
+    "btu:1par.5.12",
+    "btu:1par.5.16",
+    "btu:1par.5.23",
+    "btu:1par.6.47",
+    "btu:1par.6.56",
+    "btu:2reg.10.33",
+    "btu:ios.12.4",
+    "btu:ios.12.5",
+    "btu:ios.13.11",
+    "btu:ios.13.12",
+    "btu:ios.13.30",
+    "btu:ios.13.31",
+    "btu:ios.17.1",
+    "btu:ios.17.5",
+    "btu:ios.20.8",
+    "btu:ios.21.27",
+    "btu:ios.21.6",
+    "btu:ios.22.7",
+    "btu:ios.9.10",
+    "btu:mich.7.14",
+    "btu:nah.1.4",
+    "btu:ne.9.22",
+    "btu:nm.21.33",
+    "btu:nm.32.33",
+    "btu:ps.135.11",
+    "btu:ps.136.20",
+    "btu:ps.22.13",
+    "btu:ps.68.16",
+    "btu:ps.68.23",
+    "btu:zach.11.2"
    ],
    "relations": [],
    "qid": "Q612952",
    "qid_status": "adjudicated",
    "evidence": [
     "ndeib:BASAN",
-    "nv:btu:ez.27.6"
+    "nv:btu:ez.27.6",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.5.11",
+    "btu:1par.5.12",
+    "btu:1par.5.16",
+    "btu:1par.5.23",
+    "btu:1par.6.47",
+    "btu:1par.6.56",
+    "btu:2reg.10.33",
+    "btu:ios.12.4",
+    "btu:ios.12.5",
+    "btu:ios.13.11",
+    "btu:ios.13.12",
+    "btu:ios.13.30",
+    "btu:ios.13.31",
+    "btu:ios.17.1",
+    "btu:ios.17.5",
+    "btu:ios.20.8",
+    "btu:ios.21.27",
+    "btu:ios.21.6",
+    "btu:ios.22.7",
+    "btu:ios.9.10",
+    "btu:mich.7.14",
+    "btu:nah.1.4",
+    "btu:ne.9.22",
+    "btu:nm.21.33",
+    "btu:nm.32.33",
+    "btu:ps.135.11",
+    "btu:ps.136.20",
+    "btu:ps.22.13",
+    "btu:ps.68.16",
+    "btu:ps.68.23",
+    "btu:zach.11.2"
    ],
    "mentioned": [
     "btu:dt.3.4",
@@ -5304,7 +6353,8 @@
     "en": "old name of Zoar, by the Dead Sea"
    },
    "attested": [
-    "btu:gn.14.2"
+    "btu:gn.14.2",
+    "btu:gn.14.8"
    ],
    "relations": [
     {
@@ -5319,7 +6369,11 @@
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:BELA#4"
+    "ndeib:BELA#4",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:gn.14.8"
    ]
   },
   "bplace:benebarach": {
@@ -5382,13 +6436,36 @@
    },
    "attested": [
     "btu:ios.18.28",
-    "btu:ez.48.22"
+    "btu:ez.48.22",
+    "btu:1sam.10.2",
+    "btu:2par.11.10",
+    "btu:2par.11.23",
+    "btu:2sam.21.14",
+    "btu:ier.1.1",
+    "btu:ier.17.26",
+    "btu:ier.32.44",
+    "btu:ier.32.8",
+    "btu:ier.33.13",
+    "btu:ier.37.12"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:BENIAMINO"
+    "ndeib:BENIAMINO",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1sam.10.2",
+    "btu:2par.11.10",
+    "btu:2par.11.23",
+    "btu:2sam.21.14",
+    "btu:ier.1.1",
+    "btu:ier.17.26",
+    "btu:ier.32.44",
+    "btu:ier.32.8",
+    "btu:ier.33.13",
+    "btu:ier.37.12"
    ],
    "mentioned": [
     "btu:ios.18.11",
@@ -5410,12 +6487,18 @@
     "it": "luogo dove fuggì Iotam per timore di Abimelech",
     "en": "place where Jotham fled from Abimelech"
    },
-   "attested": [],
+   "attested": [
+    "btu:idc.9.21"
+   ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:BEER#2"
+    "ndeib:BEER#2",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:idc.9.21"
    ]
   },
   "bplace:beroea.macedoniae": {
@@ -5560,13 +6643,48 @@
     "btu:idc.20.1",
     "btu:am.5.5",
     "btu:am.8.14",
-    "btu:ne.11.27"
+    "btu:ne.11.27",
+    "btu:1par.21.2",
+    "btu:1par.4.28",
+    "btu:1reg.19.3",
+    "btu:1reg.5.5",
+    "btu:1sam.3.20",
+    "btu:1sam.8.2",
+    "btu:2par.19.4",
+    "btu:2par.24.1",
+    "btu:2par.30.5",
+    "btu:2reg.12.2",
+    "btu:2reg.23.8",
+    "btu:2sam.17.11",
+    "btu:2sam.24.15",
+    "btu:2sam.24.2",
+    "btu:2sam.24.7",
+    "btu:2sam.3.10"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:BERSABEA"
+    "ndeib:BERSABEA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.21.2",
+    "btu:1par.4.28",
+    "btu:1reg.19.3",
+    "btu:1reg.5.5",
+    "btu:1sam.3.20",
+    "btu:1sam.8.2",
+    "btu:2par.19.4",
+    "btu:2par.24.1",
+    "btu:2par.30.5",
+    "btu:2reg.12.2",
+    "btu:2reg.23.8",
+    "btu:2sam.17.11",
+    "btu:2sam.24.15",
+    "btu:2sam.24.2",
+    "btu:2sam.24.7",
+    "btu:2sam.3.10"
    ],
    "mentioned": [
     "btu:gn.21.32",
@@ -6225,7 +7343,9 @@
     "btu:2reg.17.28",
     "btu:ne.11.31",
     "btu:zach.7.2",
-    "btu:1mac.9.50"
+    "btu:1mac.9.50",
+    "btu:esd.2.28",
+    "btu:tb.2.6"
    ],
    "relations": [
     {
@@ -6241,7 +7361,12 @@
    "qid": "Q3876767",
    "qid_status": "auto",
    "evidence": [
-    "ndeib:BETEL"
+    "ndeib:BETEL",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:esd.2.28",
+    "btu:tb.2.6"
    ],
    "mentioned": [
     "btu:gn.35.16",
@@ -6614,13 +7739,20 @@
     "btu:mt.2.1",
     "btu:2sam.23.15",
     "btu:mt.2.16",
-    "btu:gn.35.16"
+    "btu:gn.35.16",
+    "btu:idc.19.18",
+    "btu:idc.19.2"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:BETLEMME"
+    "ndeib:BETLEMME",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:idc.19.18",
+    "btu:idc.19.2"
    ],
    "mentioned": [
     "btu:rt.1.1",
@@ -7005,13 +8137,18 @@
     "btu:1par.6.44",
     "btu:2reg.14.13",
     "btu:2par.25.23",
-    "btu:2par.28.18"
+    "btu:2par.28.18",
+    "btu:1sam.6.9"
    ],
    "relations": [],
    "qid": "Q127700149",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:BET-SEMES#1"
+    "ndeib:BET-SEMES#1",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1sam.6.9"
    ],
    "conjectures": [
     {
@@ -7097,13 +8234,22 @@
     "btu:1sam.31.12",
     "btu:2sam.21.12",
     "btu:1reg.4.12",
-    "btu:1par.7.29"
+    "btu:1par.7.29",
+    "btu:1mac.12.40",
+    "btu:1mac.12.41",
+    "btu:1mac.5.52"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:BET-SEAN"
+    "ndeib:BET-SEAN",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.12.40",
+    "btu:1mac.12.41",
+    "btu:1mac.5.52"
    ]
   },
   "bplace:bethsatha": {
@@ -7724,13 +8870,20 @@
    "attested": [
     "btu:dt.4.43",
     "btu:ios.21.36",
-    "btu:1par.6.63"
+    "btu:1par.6.63",
+    "btu:1mac.5.36",
+    "btu:ios.20.8"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:BESER"
+    "ndeib:BESER",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.5.36",
+    "btu:ios.20.8"
    ]
   },
   "bplace:bosora.hauran": {
@@ -7868,14 +9021,19 @@
    "attested": [
     "btu:dt.2.26",
     "btu:ios.13.18",
-    "btu:ios.21.37"
+    "btu:ios.21.37",
+    "btu:1par.6.64"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
     "nv:btu:ios.13.18",
-    "nv:btu:ios.21.37"
+    "nv:btu:ios.21.37",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.6.64"
    ]
   },
   "bplace:cades.ad-orontem": {
@@ -7933,16 +9091,21 @@
     "btu:idc.11.16",
     "btu:idc.11.17",
     "btu:nm.34.4",
-    "btu:ios.15.3"
+    "btu:ios.15.3",
+    "btu:idt.5.14"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
     "ndeib:KADES#1",
-    "ndeib:KADES#2"
+    "ndeib:KADES#2",
+    "jev:jev-1.14.0"
    ],
    "review": "uncertain",
+   "jev_attested": [
+    "btu:idt.5.14"
+   ],
    "mentioned": [
     "btu:nm.20.22",
     "btu:nm.32.8",
@@ -8267,13 +9430,22 @@
     "btu:mt.4.13",
     "btu:mt.8.5",
     "btu:lc.7.1",
-    "btu:io.6.59"
+    "btu:io.6.59",
+    "btu:mc.1.21",
+    "btu:mc.2.1",
+    "btu:mc.9.33"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:CAFARNAO"
+    "ndeib:CAFARNAO",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:mc.1.21",
+    "btu:mc.2.1",
+    "btu:mc.9.33"
    ],
    "mentioned": [
     "btu:mt.11.23",
@@ -8557,13 +9729,20 @@
     "btu:ier.48.1",
     "btu:ier.48.23",
     "btu:ez.25.9",
-    "btu:1par.6.61"
+    "btu:1par.6.61",
+    "btu:2par.1.4",
+    "btu:idc.18.12"
    ],
    "relations": [],
    "qid": "Q3303084",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:KIRIAT-IARIM"
+    "ndeib:KIRIAT-IARIM",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2par.1.4",
+    "btu:idc.18.12"
    ],
    "mentioned": [
     "btu:ios.18.15",
@@ -8747,13 +9926,20 @@
     "btu:1reg.18.42",
     "btu:1reg.18.44",
     "btu:2reg.2.25",
-    "btu:2reg.4.25"
+    "btu:2reg.4.25",
+    "btu:is.33.9",
+    "btu:is.35.2"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:CARMELO"
+    "ndeib:CARMELO",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:is.33.9",
+    "btu:is.35.2"
    ],
    "mentioned": [
     "btu:ier.50.19"
@@ -9632,7 +10818,74 @@
     "btu:ios.11.3",
     "btu:nm.34.2",
     "btu:idc.4.2",
-    "btu:idc.4.23"
+    "btu:idc.4.23",
+    "btu:1par.16.18",
+    "btu:act.13.19",
+    "btu:act.7.11",
+    "btu:bar.3.22",
+    "btu:dt.32.49",
+    "btu:ex.15.15",
+    "btu:ex.16.35",
+    "btu:ex.6.4",
+    "btu:ez.16.3",
+    "btu:ez.17.4",
+    "btu:gn.11.31",
+    "btu:gn.12.5",
+    "btu:gn.13.12",
+    "btu:gn.16.3",
+    "btu:gn.17.8",
+    "btu:gn.23.19",
+    "btu:gn.23.2",
+    "btu:gn.31.18",
+    "btu:gn.33.18",
+    "btu:gn.35.6",
+    "btu:gn.36.5",
+    "btu:gn.36.6",
+    "btu:gn.37.1",
+    "btu:gn.42.13",
+    "btu:gn.42.29",
+    "btu:gn.42.32",
+    "btu:gn.42.5",
+    "btu:gn.42.7",
+    "btu:gn.44.8",
+    "btu:gn.45.17",
+    "btu:gn.45.25",
+    "btu:gn.46.12",
+    "btu:gn.46.31",
+    "btu:gn.46.6",
+    "btu:gn.47.1",
+    "btu:gn.47.13",
+    "btu:gn.47.4",
+    "btu:gn.48.3",
+    "btu:gn.48.7",
+    "btu:gn.49.30",
+    "btu:gn.50.13",
+    "btu:gn.50.5",
+    "btu:idc.21.12",
+    "btu:idt.5.10",
+    "btu:idt.5.9",
+    "btu:ios.13.4",
+    "btu:ios.14.1",
+    "btu:ios.21.2",
+    "btu:ios.22.10",
+    "btu:ios.22.11",
+    "btu:ios.22.32",
+    "btu:ios.22.9",
+    "btu:ios.24.3",
+    "btu:lv.14.34",
+    "btu:lv.18.3",
+    "btu:lv.25.38",
+    "btu:nm.26.19",
+    "btu:nm.32.30",
+    "btu:nm.32.32",
+    "btu:nm.33.40",
+    "btu:nm.33.51",
+    "btu:nm.35.10",
+    "btu:nm.35.14",
+    "btu:ps.105.11",
+    "btu:ps.106.38",
+    "btu:ps.135.11",
+    "btu:soph.2.5"
    ],
    "relations": [],
    "qid": null,
@@ -9640,7 +10893,77 @@
    "evidence": [
     "ndeib:CANAAN, CANANEO#0",
     "ndeib:CANAAN, CANANEO#1",
-    "ndeib:CANAAN, CANANEO#2"
+    "ndeib:CANAAN, CANANEO#2",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.16.18",
+    "btu:act.13.19",
+    "btu:act.7.11",
+    "btu:bar.3.22",
+    "btu:dt.32.49",
+    "btu:ex.15.15",
+    "btu:ex.16.35",
+    "btu:ex.6.4",
+    "btu:ez.16.3",
+    "btu:ez.17.4",
+    "btu:gn.11.31",
+    "btu:gn.12.5",
+    "btu:gn.13.12",
+    "btu:gn.16.3",
+    "btu:gn.17.8",
+    "btu:gn.23.19",
+    "btu:gn.23.2",
+    "btu:gn.31.18",
+    "btu:gn.33.18",
+    "btu:gn.35.6",
+    "btu:gn.36.5",
+    "btu:gn.36.6",
+    "btu:gn.37.1",
+    "btu:gn.42.13",
+    "btu:gn.42.29",
+    "btu:gn.42.32",
+    "btu:gn.42.5",
+    "btu:gn.42.7",
+    "btu:gn.44.8",
+    "btu:gn.45.17",
+    "btu:gn.45.25",
+    "btu:gn.46.12",
+    "btu:gn.46.31",
+    "btu:gn.46.6",
+    "btu:gn.47.1",
+    "btu:gn.47.13",
+    "btu:gn.47.4",
+    "btu:gn.48.3",
+    "btu:gn.48.7",
+    "btu:gn.49.30",
+    "btu:gn.50.13",
+    "btu:gn.50.5",
+    "btu:idc.21.12",
+    "btu:idt.5.10",
+    "btu:idt.5.9",
+    "btu:ios.13.4",
+    "btu:ios.14.1",
+    "btu:ios.21.2",
+    "btu:ios.22.10",
+    "btu:ios.22.11",
+    "btu:ios.22.32",
+    "btu:ios.22.9",
+    "btu:ios.24.3",
+    "btu:lv.14.34",
+    "btu:lv.18.3",
+    "btu:lv.25.38",
+    "btu:nm.26.19",
+    "btu:nm.32.30",
+    "btu:nm.32.32",
+    "btu:nm.33.40",
+    "btu:nm.33.51",
+    "btu:nm.35.10",
+    "btu:nm.35.14",
+    "btu:ps.105.11",
+    "btu:ps.106.38",
+    "btu:ps.135.11",
+    "btu:soph.2.5"
    ],
    "mentioned": [
     "btu:nm.13.2",
@@ -9693,14 +11016,27 @@
     "btu:2reg.19.12",
     "btu:is.37.12",
     "btu:ez.27.23",
-    "btu:gn.11.32"
+    "btu:gn.11.32",
+    "btu:gn.12.4",
+    "btu:gn.12.5",
+    "btu:gn.27.43",
+    "btu:gn.28.10",
+    "btu:tb.11.1"
    ],
    "relations": [],
    "qid": "Q3660711",
    "qid_status": "adjudicated",
    "evidence": [
     "ndeib:CARRAN",
-    "nv:btu:gn.11.32"
+    "nv:btu:gn.11.32",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:gn.12.4",
+    "btu:gn.12.5",
+    "btu:gn.27.43",
+    "btu:gn.28.10",
+    "btu:tb.11.1"
    ],
    "mentioned": [
     "btu:act.7.4"
@@ -10073,14 +11409,29 @@
     "btu:gal.1.21",
     "btu:act.15.23",
     "btu:act.15.41",
-    "btu:act.6.9"
+    "btu:act.6.9",
+    "btu:1mac.11.14",
+    "btu:2mac.4.36",
+    "btu:idt.1.12",
+    "btu:idt.1.7",
+    "btu:idt.2.21",
+    "btu:idt.2.25"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
     "ndeib:CILICIA",
-    "nv:btu:act.6.9"
+    "nv:btu:act.6.9",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.11.14",
+    "btu:2mac.4.36",
+    "btu:idt.1.12",
+    "btu:idt.1.7",
+    "btu:idt.2.21",
+    "btu:idt.2.25"
    ],
    "mentioned": [
     "btu:act.23.34",
@@ -10179,13 +11530,22 @@
    "attested": [
     "btu:ios.19.11",
     "btu:ps.83.10",
-    "btu:1reg.18.40"
+    "btu:1reg.18.40",
+    "btu:idc.4.13",
+    "btu:idc.4.7",
+    "btu:idc.5.21"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:KISON"
+    "ndeib:KISON",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:idc.4.13",
+    "btu:idc.4.7",
+    "btu:idc.5.21"
    ],
    "labels": {
     "btu:ios.19.11": {
@@ -10258,13 +11618,18 @@
     "en": "coastal city of Asia Minor Paul's ship barely reached"
    },
    "attested": [
-    "btu:act.27.7"
+    "btu:act.27.7",
+    "btu:1mac.15.23"
    ],
    "relations": [],
    "qid": "Q690575",
    "qid_status": "adjudicated",
    "evidence": [
-    "nv:btu:act.27.7"
+    "nv:btu:act.27.7",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.15.23"
    ]
   },
   "bplace:coa": {
@@ -10352,13 +11717,18 @@
     "btu:act.18.8",
     "btu:2cor.1.23",
     "btu:2cor.1.24",
-    "btu:2tim.4.20"
+    "btu:2tim.4.20",
+    "btu:1cor.1.2"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:CORINTO"
+    "ndeib:CORINTO",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1cor.1.2"
    ],
    "mentioned": [
     "btu:act.18.1",
@@ -10483,13 +11853,20 @@
     "btu:act.13.6",
     "btu:act.15.39",
     "btu:act.21.3",
-    "btu:act.27.4"
+    "btu:act.27.4",
+    "btu:1mac.15.23",
+    "btu:2mac.10.13"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:CIPRO"
+    "ndeib:CIPRO",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.15.23",
+    "btu:2mac.10.13"
    ],
    "labels": {
     "btu:act.13.6": {
@@ -10542,13 +11919,18 @@
     "en": "Levitical town of Issachar near the Zebulun border"
    },
    "attested": [
-    "btu:ios.19.12"
+    "btu:ios.19.12",
+    "btu:1par.6.57"
    ],
    "relations": [],
    "qid": "Q20502682",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:DABERAT"
+    "ndeib:DABERAT",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.6.57"
    ],
    "mentioned": [
     "btu:ios.21.28"
@@ -10572,13 +11954,18 @@
     "btu:ios.15.15",
     "btu:idc.1.11",
     "btu:ios.21.15",
-    "btu:ios.15.49"
+    "btu:ios.15.49",
+    "btu:ios.10.39"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:DEBIR#1"
+    "ndeib:DEBIR#1",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:ios.10.39"
    ]
   },
   "bplace:dabir.terminus-iudae": {
@@ -10702,7 +12089,13 @@
     "btu:gal.1.17",
     "btu:act.9.10",
     "btu:act.9.19",
-    "btu:2cor.11.32"
+    "btu:2cor.11.32",
+    "btu:idt.1.7",
+    "btu:idt.15.5",
+    "btu:idt.2.27",
+    "btu:ier.49.23",
+    "btu:ier.49.24",
+    "btu:ier.49.27"
    ],
    "relations": [],
    "qid": null,
@@ -10710,7 +12103,16 @@
    "evidence": [
     "ndeib:DAMASCO#1",
     "ndeib:DAMASCO#2",
-    "ndeib:DAMASCO#3"
+    "ndeib:DAMASCO#3",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:idt.1.7",
+    "btu:idt.15.5",
+    "btu:idt.2.27",
+    "btu:ier.49.23",
+    "btu:ier.49.24",
+    "btu:ier.49.27"
    ],
    "mentioned": [
     "btu:2sam.8.6",
@@ -10804,14 +12206,29 @@
     "btu:ios.19.47",
     "btu:idc.20.1",
     "btu:1reg.12.29",
-    "btu:ier.8.16"
+    "btu:ier.8.16",
+    "btu:1reg.15.20",
+    "btu:1sam.3.20",
+    "btu:2par.16.4",
+    "btu:2reg.10.29",
+    "btu:gn.14.14",
+    "btu:tb.1.5"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
     "ndeib:DAN#3",
-    "nv:btu:ier.8.16"
+    "nv:btu:ier.8.16",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1reg.15.20",
+    "btu:1sam.3.20",
+    "btu:2par.16.4",
+    "btu:2reg.10.29",
+    "btu:gn.14.14",
+    "btu:tb.1.5"
    ],
    "mentioned": [
     "btu:1reg.12.30"
@@ -11423,13 +12840,24 @@
    "attested": [
     "btu:idt.1.1",
     "btu:idt.1.2",
-    "btu:esd.6.2"
+    "btu:esd.6.2",
+    "btu:2mac.9.3",
+    "btu:tb.5.6",
+    "btu:tb.6.10",
+    "btu:tb.7.1"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:ECBATANA"
+    "ndeib:ECBATANA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2mac.9.3",
+    "btu:tb.5.6",
+    "btu:tb.6.10",
+    "btu:tb.7.1"
    ],
    "mentioned": [
     "btu:idt.1.14"
@@ -11505,13 +12933,18 @@
     "btu:is.51.3",
     "btu:gn.2.10",
     "btu:gn.2.9",
-    "btu:gn.3.3"
+    "btu:gn.3.3",
+    "btu:ez.31.18"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:EDEN, GIARDINO"
+    "ndeib:EDEN, GIARDINO",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:ez.31.18"
    ],
    "mentioned": [
     "btu:gn.3.24",
@@ -11592,7 +13025,16 @@
     "btu:1par.18.13",
     "btu:1reg.22.48",
     "btu:1reg.11.14",
-    "btu:2par.20.2"
+    "btu:2par.20.2",
+    "btu:2par.8.17",
+    "btu:gn.36.17",
+    "btu:gn.36.21",
+    "btu:idc.11.18",
+    "btu:idc.5.4",
+    "btu:is.34.6",
+    "btu:nm.20.23",
+    "btu:nm.33.37",
+    "btu:nm.34.3"
    ],
    "relations": [],
    "qid": null,
@@ -11601,7 +13043,19 @@
     "ndeib:EDOM, EDOMITI",
     "reviewer:round3",
     "nv:btu:1reg.11.14",
-    "nv:btu:2par.20.2"
+    "nv:btu:2par.20.2",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2par.8.17",
+    "btu:gn.36.17",
+    "btu:gn.36.21",
+    "btu:idc.11.18",
+    "btu:idc.5.4",
+    "btu:is.34.6",
+    "btu:nm.20.23",
+    "btu:nm.33.37",
+    "btu:nm.34.3"
    ],
    "labels": {
     "btu:gn.36.6": {
@@ -11772,7 +13226,9 @@
     "btu:ier.49.37",
     "btu:ier.49.38",
     "btu:ier.49.39",
-    "btu:ier.25.25"
+    "btu:ier.25.25",
+    "btu:gn.14.1",
+    "btu:gn.14.9"
    ],
    "relations": [
     {
@@ -11787,7 +13243,12 @@
    "qid_status": "unresolved",
    "evidence": [
     "ndeib:ELAM, ELAMITI",
-    "nv:btu:ier.25.25"
+    "nv:btu:ier.25.25",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:gn.14.1",
+    "btu:gn.14.9"
    ]
   },
   "bplace:elam.basan": {
@@ -12187,7 +13648,18 @@
     "btu:ios.13.5",
     "btu:am.6.14",
     "btu:gn.10.18",
-    "btu:1par.1.16"
+    "btu:1par.1.16",
+    "btu:1reg.8.65",
+    "btu:ez.47.16",
+    "btu:ez.47.17",
+    "btu:ez.47.20",
+    "btu:ez.48.1",
+    "btu:idc.3.3",
+    "btu:ier.39.5",
+    "btu:ier.49.23",
+    "btu:ier.52.27",
+    "btu:ier.52.9",
+    "btu:zach.9.2"
    ],
    "relations": [],
    "qid": null,
@@ -12195,7 +13667,21 @@
    "evidence": [
     "ndeib:CAMAT",
     "nv:btu:gn.10.18",
-    "nv:btu:2sam.8.9"
+    "nv:btu:2sam.8.9",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1reg.8.65",
+    "btu:ez.47.16",
+    "btu:ez.47.17",
+    "btu:ez.47.20",
+    "btu:ez.48.1",
+    "btu:idc.3.3",
+    "btu:ier.39.5",
+    "btu:ier.49.23",
+    "btu:ier.52.27",
+    "btu:ier.52.9",
+    "btu:zach.9.2"
    ],
    "mentioned": [
     "btu:nm.13.21",
@@ -12614,13 +14100,26 @@
     "btu:act.18.21",
     "btu:1cor.16.8",
     "btu:1cor.15.32",
-    "btu:1tim.1.3"
+    "btu:1tim.1.3",
+    "btu:2tim.1.18",
+    "btu:2tim.4.12",
+    "btu:apc.1.11",
+    "btu:apc.2.1",
+    "btu:eph.1.1"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:EFESO"
+    "ndeib:EFESO",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2tim.1.18",
+    "btu:2tim.4.12",
+    "btu:apc.1.11",
+    "btu:apc.2.1",
+    "btu:eph.1.1"
    ],
    "mentioned": [
     "btu:act.18.24",
@@ -12720,7 +14219,26 @@
     "btu:2par.34.6",
     "btu:2par.34.9",
     "btu:ez.48.5",
-    "btu:2par.30.10"
+    "btu:2par.30.10",
+    "btu:1sam.1.1",
+    "btu:1sam.14.22",
+    "btu:1sam.9.3",
+    "btu:2par.13.4",
+    "btu:2par.19.4",
+    "btu:2reg.5.22",
+    "btu:2sam.20.21",
+    "btu:abd.1.19",
+    "btu:idc.10.1",
+    "btu:idc.17.1",
+    "btu:idc.17.8",
+    "btu:idc.18.13",
+    "btu:idc.19.1",
+    "btu:idc.19.18",
+    "btu:idc.3.27",
+    "btu:ier.50.19",
+    "btu:ios.19.50",
+    "btu:ios.24.30",
+    "btu:ios.24.33"
    ],
    "relations": [],
    "qid": null,
@@ -12728,7 +14246,29 @@
    "evidence": [
     "ndeib:EFRAIM, EFRAIMITI",
     "reviewer:round3",
-    "nv:btu:2par.30.10"
+    "nv:btu:2par.30.10",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1sam.1.1",
+    "btu:1sam.14.22",
+    "btu:1sam.9.3",
+    "btu:2par.13.4",
+    "btu:2par.19.4",
+    "btu:2reg.5.22",
+    "btu:2sam.20.21",
+    "btu:abd.1.19",
+    "btu:idc.10.1",
+    "btu:idc.17.1",
+    "btu:idc.17.8",
+    "btu:idc.18.13",
+    "btu:idc.19.1",
+    "btu:idc.19.18",
+    "btu:idc.3.27",
+    "btu:ier.50.19",
+    "btu:ios.19.50",
+    "btu:ios.24.30",
+    "btu:ios.24.33"
    ]
   },
   "bplace:ephratha": {
@@ -12750,13 +14290,18 @@
     "btu:rt.1.2",
     "btu:1sam.17.12",
     "btu:ps.132.6",
-    "btu:mich.5.1"
+    "btu:mich.5.1",
+    "btu:ios.15.59"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:EFRATA"
+    "ndeib:EFRATA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:ios.15.59"
    ]
   },
   "bplace:ephron.bethel": {
@@ -13273,13 +14818,58 @@
     "btu:gn.2.14",
     "btu:gn.15.18",
     "btu:apc.9.14",
-    "btu:apc.16.12"
+    "btu:apc.16.12",
+    "btu:1mac.3.32",
+    "btu:1mac.3.37",
+    "btu:1par.18.3",
+    "btu:1par.5.9",
+    "btu:2par.35.20",
+    "btu:2par.9.26",
+    "btu:2reg.23.29",
+    "btu:2reg.24.7",
+    "btu:2sam.8.3",
+    "btu:eccli.24.36",
+    "btu:idt.1.6",
+    "btu:idt.2.24",
+    "btu:ier.13.4",
+    "btu:ier.13.5",
+    "btu:ier.13.6",
+    "btu:ier.13.7",
+    "btu:ier.46.10",
+    "btu:ier.46.2",
+    "btu:ier.46.6",
+    "btu:ier.51.63",
+    "btu:ios.1.4"
    ],
    "relations": [],
    "qid": "Q34589",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:EUFRATE"
+    "ndeib:EUFRATE",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.3.32",
+    "btu:1mac.3.37",
+    "btu:1par.18.3",
+    "btu:1par.5.9",
+    "btu:2par.35.20",
+    "btu:2par.9.26",
+    "btu:2reg.23.29",
+    "btu:2reg.24.7",
+    "btu:2sam.8.3",
+    "btu:eccli.24.36",
+    "btu:idt.1.6",
+    "btu:idt.2.24",
+    "btu:ier.13.4",
+    "btu:ier.13.5",
+    "btu:ier.13.6",
+    "btu:ier.13.7",
+    "btu:ier.46.10",
+    "btu:ier.46.2",
+    "btu:ier.46.6",
+    "btu:ier.51.63",
+    "btu:ios.1.4"
    ],
    "mentioned": [
     "btu:dt.1.7"
@@ -13575,13 +15165,18 @@
     "btu:1par.6.45",
     "btu:2reg.23.8",
     "btu:ne.11.31",
-    "btu:ne.12.29"
+    "btu:ne.12.29",
+    "btu:zach.14.10"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:GHEBA"
+    "ndeib:GHEBA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:zach.14.10"
    ]
   },
   "bplace:gabaa.iuda": {
@@ -13625,13 +15220,36 @@
     "btu:os.9.9",
     "btu:os.10.9",
     "btu:1sam.10.26",
-    "btu:1sam.11.4"
+    "btu:1sam.11.4",
+    "btu:1sam.13.15",
+    "btu:1sam.14.16",
+    "btu:1sam.14.2",
+    "btu:1sam.15.34",
+    "btu:1sam.22.6",
+    "btu:1sam.23.19",
+    "btu:1sam.26.1",
+    "btu:idc.19.13",
+    "btu:idc.19.14",
+    "btu:idc.19.16"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:GHIBEA"
+    "ndeib:GHIBEA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1sam.13.15",
+    "btu:1sam.14.16",
+    "btu:1sam.14.2",
+    "btu:1sam.15.34",
+    "btu:1sam.22.6",
+    "btu:1sam.23.19",
+    "btu:1sam.26.1",
+    "btu:idc.19.13",
+    "btu:idc.19.14",
+    "btu:idc.19.16"
    ],
    "mentioned": [
     "btu:idc.20.4",
@@ -13984,14 +15602,151 @@
     "btu:gn.31.23",
     "btu:gn.31.25",
     "btu:gn.31.48",
-    "btu:1par.2.22"
+    "btu:1par.2.22",
+    "btu:1mac.5.55",
+    "btu:1mac.5.9",
+    "btu:1par.10.11",
+    "btu:1par.26.31",
+    "btu:1par.27.21",
+    "btu:1par.5.10",
+    "btu:1par.6.65",
+    "btu:1reg.17.1",
+    "btu:1reg.22.12",
+    "btu:1reg.22.15",
+    "btu:1reg.22.20",
+    "btu:1reg.22.29",
+    "btu:1reg.22.3",
+    "btu:1reg.22.4",
+    "btu:1reg.22.6",
+    "btu:1reg.4.13",
+    "btu:1reg.4.19",
+    "btu:1sam.11.1",
+    "btu:1sam.11.9",
+    "btu:1sam.31.11",
+    "btu:2par.18.11",
+    "btu:2par.18.14",
+    "btu:2par.18.19",
+    "btu:2par.18.2",
+    "btu:2par.18.28",
+    "btu:2par.18.3",
+    "btu:2par.18.5",
+    "btu:2par.22.5",
+    "btu:2reg.8.28",
+    "btu:2reg.9.1",
+    "btu:2reg.9.14",
+    "btu:2reg.9.4",
+    "btu:2sam.17.26",
+    "btu:2sam.2.4",
+    "btu:2sam.2.5",
+    "btu:2sam.2.9",
+    "btu:2sam.21.12",
+    "btu:2sam.24.6",
+    "btu:abd.1.19",
+    "btu:am.1.13",
+    "btu:am.1.3",
+    "btu:ez.47.18",
+    "btu:idc.10.17",
+    "btu:idc.10.4",
+    "btu:idc.10.8",
+    "btu:idc.12.7",
+    "btu:idc.20.1",
+    "btu:idc.21.10",
+    "btu:idc.21.12",
+    "btu:idc.21.14",
+    "btu:idc.21.8",
+    "btu:idc.5.17",
+    "btu:idt.1.8",
+    "btu:idt.15.5",
+    "btu:ios.13.25",
+    "btu:ios.17.6",
+    "btu:ios.20.8",
+    "btu:ios.21.38",
+    "btu:ios.22.13",
+    "btu:ios.22.15",
+    "btu:ios.22.32",
+    "btu:ios.22.9",
+    "btu:mich.7.14",
+    "btu:os.12.12",
+    "btu:os.6.8",
+    "btu:ps.108.9",
+    "btu:ps.60.9"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
     "ndeib:GALAAD#4",
-    "nv:btu:1par.2.22"
+    "nv:btu:1par.2.22",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.5.55",
+    "btu:1mac.5.9",
+    "btu:1par.10.11",
+    "btu:1par.26.31",
+    "btu:1par.27.21",
+    "btu:1par.5.10",
+    "btu:1par.6.65",
+    "btu:1reg.17.1",
+    "btu:1reg.22.12",
+    "btu:1reg.22.15",
+    "btu:1reg.22.20",
+    "btu:1reg.22.29",
+    "btu:1reg.22.3",
+    "btu:1reg.22.4",
+    "btu:1reg.22.6",
+    "btu:1reg.4.13",
+    "btu:1reg.4.19",
+    "btu:1sam.11.1",
+    "btu:1sam.11.9",
+    "btu:1sam.31.11",
+    "btu:2par.18.11",
+    "btu:2par.18.14",
+    "btu:2par.18.19",
+    "btu:2par.18.2",
+    "btu:2par.18.28",
+    "btu:2par.18.3",
+    "btu:2par.18.5",
+    "btu:2par.22.5",
+    "btu:2reg.8.28",
+    "btu:2reg.9.1",
+    "btu:2reg.9.14",
+    "btu:2reg.9.4",
+    "btu:2sam.17.26",
+    "btu:2sam.2.4",
+    "btu:2sam.2.5",
+    "btu:2sam.2.9",
+    "btu:2sam.21.12",
+    "btu:2sam.24.6",
+    "btu:abd.1.19",
+    "btu:am.1.13",
+    "btu:am.1.3",
+    "btu:ez.47.18",
+    "btu:idc.10.17",
+    "btu:idc.10.4",
+    "btu:idc.10.8",
+    "btu:idc.12.7",
+    "btu:idc.20.1",
+    "btu:idc.21.10",
+    "btu:idc.21.12",
+    "btu:idc.21.14",
+    "btu:idc.21.8",
+    "btu:idc.5.17",
+    "btu:idt.1.8",
+    "btu:idt.15.5",
+    "btu:ios.13.25",
+    "btu:ios.17.6",
+    "btu:ios.20.8",
+    "btu:ios.21.38",
+    "btu:ios.22.13",
+    "btu:ios.22.15",
+    "btu:ios.22.32",
+    "btu:ios.22.9",
+    "btu:mich.7.14",
+    "btu:os.12.12",
+    "btu:os.6.8",
+    "btu:ps.108.9",
+    "btu:ps.60.9"
    ],
    "mentioned": [
     "btu:dt.4.43",
@@ -14015,13 +15770,18 @@
     "btu:act.16.6",
     "btu:act.18.23",
     "btu:2tim.4.10",
-    "btu:1pe.1.1"
+    "btu:1pe.1.1",
+    "btu:1cor.16.1"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:GALAZIA"
+    "ndeib:GALAZIA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1cor.16.1"
    ]
   },
   "bplace:galgala.gentium": {
@@ -14474,7 +16234,9 @@
     "btu:dt.11.29",
     "btu:idc.9.7",
     "btu:io.4.20",
-    "btu:dt.27.12"
+    "btu:dt.27.12",
+    "btu:2mac.5.23",
+    "btu:2mac.6.2"
    ],
    "relations": [],
    "qid": "Q1288751",
@@ -14482,7 +16244,12 @@
    "evidence": [
     "ndeib:GARIZIM",
     "nv:btu:dt.27.12",
-    "nv:btu:dt.11.29"
+    "nv:btu:dt.11.29",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2mac.5.23",
+    "btu:2mac.6.2"
    ],
    "labels": {
     "btu:io.4.20": {
@@ -14545,13 +16312,32 @@
     "btu:idc.16.21",
     "btu:1sam.6.17",
     "btu:ier.47.1",
-    "btu:act.8.26"
+    "btu:act.8.26",
+    "btu:1mac.11.61",
+    "btu:1reg.5.4",
+    "btu:2reg.18.8",
+    "btu:am.1.6",
+    "btu:am.1.7",
+    "btu:idt.2.28",
+    "btu:soph.2.4",
+    "btu:zach.9.5"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:GAZA"
+    "ndeib:GAZA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.11.61",
+    "btu:1reg.5.4",
+    "btu:2reg.18.8",
+    "btu:am.1.6",
+    "btu:am.1.7",
+    "btu:idt.2.28",
+    "btu:soph.2.4",
+    "btu:zach.9.5"
    ],
    "mentioned": [
     "btu:idc.6.4",
@@ -14589,13 +16375,24 @@
     "btu:2sam.5.25",
     "btu:1reg.9.15",
     "btu:1reg.9.16",
-    "btu:1reg.9.17"
+    "btu:1reg.9.17",
+    "btu:1par.14.16",
+    "btu:1par.20.4",
+    "btu:1par.6.52",
+    "btu:1par.7.28"
    ],
    "relations": [],
    "qid": "Q1466687",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:GHEZER"
+    "ndeib:GHEZER",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.14.16",
+    "btu:1par.20.4",
+    "btu:1par.6.52",
+    "btu:1par.7.28"
    ],
    "mentioned": [
     "btu:ios.16.3"
@@ -14962,13 +16759,18 @@
     "en": "one of the four rivers of Eden"
    },
    "attested": [
-    "btu:gn.2.13"
+    "btu:gn.2.13",
+    "btu:eccli.24.37"
    ],
    "relations": [],
    "qid": "Q1247896",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:GHICON"
+    "ndeib:GHICON",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:eccli.24.37"
    ]
   },
   "bplace:gerara": {
@@ -15047,7 +16849,8 @@
     "btu:gn.47.4",
     "btu:gn.50.8",
     "btu:ex.8.18",
-    "btu:ex.9.26"
+    "btu:ex.9.26",
+    "btu:idt.1.9"
    ],
    "relations": [
     {
@@ -15061,7 +16864,11 @@
    "qid": "Q1261081",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:GOSEN"
+    "ndeib:GOSEN",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:idt.1.9"
    ],
    "mentioned": [
     "btu:gn.45.10",
@@ -15147,13 +16954,20 @@
     "btu:1reg.2.39",
     "btu:2par.11.8",
     "btu:2reg.12.18",
-    "btu:2par.26.6"
+    "btu:2par.26.6",
+    "btu:am.6.2",
+    "btu:mich.1.10"
    ],
    "relations": [],
    "qid": "Q1348441",
    "qid_status": "auto",
    "evidence": [
-    "ndeib:GAT"
+    "ndeib:GAT",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:am.6.2",
+    "btu:mich.1.10"
    ],
    "mentioned": [
     "btu:1sam.6.17",
@@ -15443,7 +17257,8 @@
    },
    "attested": [
     "btu:dt.4.43",
-    "btu:ios.21.27"
+    "btu:ios.21.27",
+    "btu:1par.6.56"
    ],
    "relations": [
     {
@@ -15457,7 +17272,11 @@
    "qid": "Q2400848",
    "qid_status": "auto",
    "evidence": [
-    "ndeib:GOLAN"
+    "ndeib:GOLAN",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.6.56"
    ],
    "mentioned": [
     "btu:ios.20.8"
@@ -15547,13 +17366,28 @@
     "btu:am.4.11",
     "btu:soph.2.9",
     "btu:dt.29.22",
-    "btu:gn.10.19"
+    "btu:gn.10.19",
+    "btu:2pe.2.6",
+    "btu:ids.1.7",
+    "btu:ier.23.14",
+    "btu:ier.49.18",
+    "btu:ier.50.40",
+    "btu:rom.9.29"
    ],
    "relations": [],
    "qid": "Q1069011",
    "qid_status": "auto",
    "evidence": [
-    "ndeib:SODOMA E GOMORRA"
+    "ndeib:SODOMA E GOMORRA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2pe.2.6",
+    "btu:ids.1.7",
+    "btu:ier.23.14",
+    "btu:ier.49.18",
+    "btu:ier.50.40",
+    "btu:rom.9.29"
    ],
    "mentioned": [
     "btu:gn.13.10",
@@ -15630,13 +17464,18 @@
     "btu:2reg.17.6",
     "btu:2reg.18.11",
     "btu:2reg.19.12",
-    "btu:is.37.12"
+    "btu:is.37.12",
+    "btu:1par.5.26"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:GOZAN"
+    "ndeib:GOZAN",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.5.26"
    ]
   },
   "bplace:graecia": {
@@ -15665,13 +17504,18 @@
     "btu:io.12.20",
     "btu:act.14.1",
     "btu:act.17.4",
-    "btu:act.18.4"
+    "btu:act.18.4",
+    "btu:1mac.1.1"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:GRECIA"
+    "ndeib:GRECIA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.1.1"
    ],
    "mentioned": [
     "btu:dn.11.2"
@@ -16497,7 +18341,36 @@
     "btu:2par.11.10",
     "btu:1mac.5.65",
     "btu:ios.14.14",
-    "btu:gn.37.14"
+    "btu:gn.37.14",
+    "btu:1par.11.1",
+    "btu:1par.11.3",
+    "btu:1par.12.24",
+    "btu:1par.12.39",
+    "btu:1par.29.27",
+    "btu:1par.3.1",
+    "btu:1par.3.4",
+    "btu:1par.6.42",
+    "btu:1reg.2.11",
+    "btu:1sam.30.31",
+    "btu:2sam.2.1",
+    "btu:2sam.2.11",
+    "btu:2sam.2.3",
+    "btu:2sam.2.32",
+    "btu:2sam.3.19",
+    "btu:2sam.3.2",
+    "btu:2sam.3.20",
+    "btu:2sam.3.22",
+    "btu:2sam.3.27",
+    "btu:2sam.3.32",
+    "btu:2sam.3.5",
+    "btu:2sam.4.1",
+    "btu:2sam.4.12",
+    "btu:2sam.4.8",
+    "btu:gn.13.18",
+    "btu:gn.23.19",
+    "btu:gn.23.2",
+    "btu:gn.35.27",
+    "btu:idc.16.3"
    ],
    "relations": [],
    "qid": null,
@@ -16506,7 +18379,39 @@
     "ndeib:EBRON",
     "nv:btu:ios.14.14",
     "nv:btu:gn.37.14",
-    "nv:btu:gn.35.27"
+    "nv:btu:gn.35.27",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.11.1",
+    "btu:1par.11.3",
+    "btu:1par.12.24",
+    "btu:1par.12.39",
+    "btu:1par.29.27",
+    "btu:1par.3.1",
+    "btu:1par.3.4",
+    "btu:1par.6.42",
+    "btu:1reg.2.11",
+    "btu:1sam.30.31",
+    "btu:2sam.2.1",
+    "btu:2sam.2.11",
+    "btu:2sam.2.3",
+    "btu:2sam.2.32",
+    "btu:2sam.3.19",
+    "btu:2sam.3.2",
+    "btu:2sam.3.20",
+    "btu:2sam.3.22",
+    "btu:2sam.3.27",
+    "btu:2sam.3.32",
+    "btu:2sam.3.5",
+    "btu:2sam.4.1",
+    "btu:2sam.4.12",
+    "btu:2sam.4.8",
+    "btu:gn.13.18",
+    "btu:gn.23.19",
+    "btu:gn.23.2",
+    "btu:gn.35.27",
+    "btu:idc.16.3"
    ],
    "mentioned": [
     "btu:ios.10.36",
@@ -16844,13 +18749,40 @@
     "btu:ios.21.39",
     "btu:is.15.4",
     "btu:ier.48.2",
-    "btu:ct.7.5"
+    "btu:ct.7.5",
+    "btu:1par.6.66",
+    "btu:dt.1.4",
+    "btu:dt.2.24",
+    "btu:dt.2.26",
+    "btu:dt.2.30",
+    "btu:dt.29.6",
+    "btu:dt.3.2",
+    "btu:dt.3.6",
+    "btu:dt.4.46",
+    "btu:idc.11.19",
+    "btu:idc.11.26",
+    "btu:ne.9.22"
    ],
    "relations": [],
    "qid": "Q1615584",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:CHESBON"
+    "ndeib:CHESBON",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.6.66",
+    "btu:dt.1.4",
+    "btu:dt.2.24",
+    "btu:dt.2.26",
+    "btu:dt.2.30",
+    "btu:dt.29.6",
+    "btu:dt.3.2",
+    "btu:dt.3.6",
+    "btu:dt.4.46",
+    "btu:idc.11.19",
+    "btu:idc.11.26",
+    "btu:ne.9.22"
    ],
    "mentioned": [
     "btu:nm.21.25",
@@ -17217,13 +19149,20 @@
     "btu:ios.15.30",
     "btu:ios.19.4",
     "btu:nm.14.45",
-    "btu:dt.1.44"
+    "btu:dt.1.44",
+    "btu:1par.4.30",
+    "btu:1sam.30.30"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:CORMA"
+    "ndeib:CORMA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.4.30",
+    "btu:1sam.30.30"
    ]
   },
   "bplace:hortus-oza": {
@@ -17388,13 +19327,24 @@
    },
    "attested": [
     "btu:dt.3.16",
-    "btu:gn.32.23"
+    "btu:gn.32.23",
+    "btu:idc.11.13",
+    "btu:idc.11.22",
+    "btu:ios.12.2",
+    "btu:nm.21.24"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:IABBOK"
+    "ndeib:IABBOK",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:idc.11.13",
+    "btu:idc.11.22",
+    "btu:ios.12.2",
+    "btu:nm.21.24"
    ],
    "mentioned": [
     "btu:dt.2.37"
@@ -17798,13 +19748,18 @@
     "btu:ios.21.36",
     "btu:is.15.4",
     "btu:ier.48.21",
-    "btu:ier.48.34"
+    "btu:ier.48.34",
+    "btu:1par.6.63"
    ],
    "relations": [],
    "qid": "Q12407873",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:IAAZ, IAAS"
+    "ndeib:IAAZ, IAAS",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.6.63"
    ]
   },
   "bplace:iasol": {
@@ -17848,13 +19803,20 @@
     "btu:is.16.8",
     "btu:is.16.9",
     "btu:ier.48.32",
-    "btu:1mac.5.8"
+    "btu:1mac.5.8",
+    "btu:ios.13.25",
+    "btu:ios.21.39"
    ],
    "relations": [],
    "qid": "Q6168081",
    "qid_status": "auto",
    "evidence": [
-    "ndeib:IAZER"
+    "ndeib:IAZER",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:ios.13.25",
+    "btu:ios.21.39"
    ],
    "mentioned": [
     "btu:nm.32.1",
@@ -17914,13 +19876,48 @@
    "attested": [
     "btu:1mac.4.29",
     "btu:2mac.12.32",
-    "btu:mc.3.8"
+    "btu:mc.3.8",
+    "btu:1reg.11.15",
+    "btu:1reg.11.16",
+    "btu:1reg.9.26",
+    "btu:2reg.3.8",
+    "btu:2sam.8.14",
+    "btu:ez.25.13",
+    "btu:ez.25.14",
+    "btu:ez.32.29",
+    "btu:ez.35.15",
+    "btu:ez.36.5",
+    "btu:il.4.19",
+    "btu:nm.24.18",
+    "btu:ps.108.10",
+    "btu:ps.108.11",
+    "btu:ps.60.10",
+    "btu:ps.60.11"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:IDUMEA"
+    "ndeib:IDUMEA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1reg.11.15",
+    "btu:1reg.11.16",
+    "btu:1reg.9.26",
+    "btu:2reg.3.8",
+    "btu:2sam.8.14",
+    "btu:ez.25.13",
+    "btu:ez.25.14",
+    "btu:ez.32.29",
+    "btu:ez.35.15",
+    "btu:ez.36.5",
+    "btu:il.4.19",
+    "btu:nm.24.18",
+    "btu:ps.108.10",
+    "btu:ps.108.11",
+    "btu:ps.60.10",
+    "btu:ps.60.11"
    ],
    "mentioned": [
     "btu:1mac.4.15",
@@ -18020,13 +20017,18 @@
     "btu:ios.15.11",
     "btu:2par.26.6",
     "btu:2mac.12.9",
-    "btu:2mac.12.8"
+    "btu:2mac.12.8",
+    "btu:1mac.4.15"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:IABNEEL, IABNE"
+    "ndeib:IABNEEL, IABNE",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.4.15"
    ],
    "labels": {
     "btu:2mac.12.9": {
@@ -18287,13 +20289,32 @@
     "btu:lc.18.35",
     "btu:mc.10.46",
     "btu:mt.20.29",
-    "btu:lc.10.30"
+    "btu:lc.10.30",
+    "btu:1par.19.5",
+    "btu:1par.6.63",
+    "btu:2mac.12.15",
+    "btu:eccli.24.18",
+    "btu:heb.11.30",
+    "btu:idt.4.4",
+    "btu:ier.39.5",
+    "btu:ier.52.8"
    ],
    "relations": [],
    "qid": "Q5687",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:GERICO"
+    "ndeib:GERICO",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.19.5",
+    "btu:1par.6.63",
+    "btu:2mac.12.15",
+    "btu:eccli.24.18",
+    "btu:heb.11.30",
+    "btu:idt.4.4",
+    "btu:ier.39.5",
+    "btu:ier.52.8"
    ],
    "mentioned": [
     "btu:nm.31.12",
@@ -18374,13 +20395,18 @@
    "attested": [
     "btu:ios.10.3",
     "btu:ios.15.35",
-    "btu:ne.11.29"
+    "btu:ne.11.29",
+    "btu:ios.12.11"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:IARMUT#1"
+    "ndeib:IARMUT#1",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:ios.12.11"
    ],
    "mentioned": [
     "btu:ios.10.5",
@@ -18593,13 +20619,138 @@
     "btu:apc.21.15",
     "btu:apc.21.16",
     "btu:apc.21.19",
-    "btu:is.54.11"
+    "btu:is.54.11",
+    "btu:1sam.17.54",
+    "btu:abd.1.11",
+    "btu:abd.1.20",
+    "btu:am.1.2",
+    "btu:am.2.5",
+    "btu:bar.1.15",
+    "btu:bar.1.2",
+    "btu:bar.1.7",
+    "btu:bar.1.9",
+    "btu:bar.2.2",
+    "btu:bar.2.22",
+    "btu:bar.4.30",
+    "btu:bar.4.36",
+    "btu:bar.4.8",
+    "btu:bar.5.1",
+    "btu:bar.5.5",
+    "btu:ct.1.5",
+    "btu:ct.2.7",
+    "btu:ct.3.10",
+    "btu:ct.3.5",
+    "btu:ct.5.16",
+    "btu:ct.5.8",
+    "btu:ct.6.4",
+    "btu:ct.8.4",
+    "btu:eccle.1.1",
+    "btu:eccle.1.12",
+    "btu:eccle.1.16",
+    "btu:eccle.2.7",
+    "btu:eccle.2.9",
+    "btu:est.2.6",
+    "btu:idt.1.9",
+    "btu:idt.10.8",
+    "btu:idt.11.13",
+    "btu:idt.11.14",
+    "btu:idt.11.19",
+    "btu:idt.13.4",
+    "btu:idt.15.5",
+    "btu:idt.15.8",
+    "btu:idt.15.9",
+    "btu:idt.16.18",
+    "btu:idt.16.20",
+    "btu:idt.4.11",
+    "btu:idt.4.13",
+    "btu:idt.4.2",
+    "btu:idt.4.6",
+    "btu:idt.4.8",
+    "btu:idt.5.19",
+    "btu:idt.9.1",
+    "btu:lam.1.17",
+    "btu:lam.1.7",
+    "btu:lam.1.8",
+    "btu:lam.2.10",
+    "btu:lam.2.13",
+    "btu:lam.2.15",
+    "btu:lam.4.12",
+    "btu:mal.2.11",
+    "btu:mal.3.4",
+    "btu:soph.1.12",
+    "btu:soph.1.4",
+    "btu:soph.3.14",
+    "btu:soph.3.16"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:GERUSALEMME"
+    "ndeib:GERUSALEMME",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1sam.17.54",
+    "btu:abd.1.11",
+    "btu:abd.1.20",
+    "btu:am.1.2",
+    "btu:am.2.5",
+    "btu:bar.1.15",
+    "btu:bar.1.2",
+    "btu:bar.1.7",
+    "btu:bar.1.9",
+    "btu:bar.2.2",
+    "btu:bar.2.22",
+    "btu:bar.4.30",
+    "btu:bar.4.36",
+    "btu:bar.4.8",
+    "btu:bar.5.1",
+    "btu:bar.5.5",
+    "btu:ct.1.5",
+    "btu:ct.2.7",
+    "btu:ct.3.10",
+    "btu:ct.3.5",
+    "btu:ct.5.16",
+    "btu:ct.5.8",
+    "btu:ct.6.4",
+    "btu:ct.8.4",
+    "btu:eccle.1.1",
+    "btu:eccle.1.12",
+    "btu:eccle.1.16",
+    "btu:eccle.2.7",
+    "btu:eccle.2.9",
+    "btu:est.2.6",
+    "btu:idt.1.9",
+    "btu:idt.10.8",
+    "btu:idt.11.13",
+    "btu:idt.11.14",
+    "btu:idt.11.19",
+    "btu:idt.13.4",
+    "btu:idt.15.5",
+    "btu:idt.15.8",
+    "btu:idt.15.9",
+    "btu:idt.16.18",
+    "btu:idt.16.20",
+    "btu:idt.4.11",
+    "btu:idt.4.13",
+    "btu:idt.4.2",
+    "btu:idt.4.6",
+    "btu:idt.4.8",
+    "btu:idt.5.19",
+    "btu:idt.9.1",
+    "btu:lam.1.17",
+    "btu:lam.1.7",
+    "btu:lam.1.8",
+    "btu:lam.2.10",
+    "btu:lam.2.13",
+    "btu:lam.2.15",
+    "btu:lam.4.12",
+    "btu:mal.2.11",
+    "btu:mal.3.4",
+    "btu:soph.1.12",
+    "btu:soph.1.4",
+    "btu:soph.3.14",
+    "btu:soph.3.16"
    ],
    "mentioned": [
     "btu:ios.10.1",
@@ -20111,7 +22262,15 @@
     "btu:2reg.10.7",
     "btu:2reg.10.8",
     "btu:2reg.10.11",
-    "btu:os.1.4"
+    "btu:os.1.4",
+    "btu:1reg.18.45",
+    "btu:1reg.18.46",
+    "btu:1sam.29.11",
+    "btu:2par.22.6",
+    "btu:2sam.2.9",
+    "btu:2sam.4.4",
+    "btu:idc.6.33",
+    "btu:ios.17.16"
    ],
    "relations": [],
    "qid": null,
@@ -20119,7 +22278,18 @@
    "evidence": [
     "ndeib:IZREEL",
     "reviewer:round3",
-    "nv:btu:os.1.4"
+    "nv:btu:os.1.4",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1reg.18.45",
+    "btu:1reg.18.46",
+    "btu:1sam.29.11",
+    "btu:2par.22.6",
+    "btu:2sam.2.9",
+    "btu:2sam.4.4",
+    "btu:idc.6.33",
+    "btu:ios.17.16"
    ],
    "mentioned": [
     "btu:1reg.21.23",
@@ -20299,13 +22469,174 @@
     "btu:2sam.17.22",
     "btu:ps.114.3",
     "btu:ps.114.5",
-    "btu:ios.13.27"
+    "btu:ios.13.27",
+    "btu:1mac.5.24",
+    "btu:1mac.5.52",
+    "btu:1mac.9.34",
+    "btu:1mac.9.42",
+    "btu:1mac.9.43",
+    "btu:1mac.9.45",
+    "btu:1mac.9.48",
+    "btu:1par.12.16",
+    "btu:1par.19.17",
+    "btu:1par.26.30",
+    "btu:1par.6.63",
+    "btu:1sam.13.7",
+    "btu:1sam.31.7",
+    "btu:2reg.10.33",
+    "btu:2reg.2.13",
+    "btu:2reg.2.6",
+    "btu:2reg.2.7",
+    "btu:2reg.5.10",
+    "btu:2reg.5.14",
+    "btu:2reg.6.2",
+    "btu:2reg.6.4",
+    "btu:2reg.7.15",
+    "btu:dt.1.5",
+    "btu:dt.11.30",
+    "btu:dt.11.31",
+    "btu:dt.12.10",
+    "btu:dt.2.29",
+    "btu:dt.27.12",
+    "btu:dt.27.2",
+    "btu:dt.27.3",
+    "btu:dt.27.4",
+    "btu:dt.3.17",
+    "btu:dt.3.25",
+    "btu:dt.3.27",
+    "btu:dt.3.8",
+    "btu:dt.30.18",
+    "btu:dt.31.13",
+    "btu:dt.31.2",
+    "btu:dt.32.47",
+    "btu:dt.4.21",
+    "btu:dt.4.22",
+    "btu:dt.4.26",
+    "btu:dt.4.41",
+    "btu:dt.4.46",
+    "btu:dt.4.47",
+    "btu:dt.4.49",
+    "btu:dt.9.1",
+    "btu:eccli.24.36",
+    "btu:ez.47.18",
+    "btu:idt.5.15",
+    "btu:io.1.28",
+    "btu:io.10.40",
+    "btu:io.3.26",
+    "btu:lc.3.3",
+    "btu:lc.4.1",
+    "btu:mc.1.5",
+    "btu:mc.1.9",
+    "btu:mc.10.1",
+    "btu:mc.3.8",
+    "btu:mt.3.13",
+    "btu:mt.3.5",
+    "btu:mt.3.6",
+    "btu:mt.4.15",
+    "btu:nm.13.29",
+    "btu:nm.22.1",
+    "btu:nm.26.3",
+    "btu:nm.26.63",
+    "btu:nm.31.12",
+    "btu:nm.32.19",
+    "btu:nm.32.21",
+    "btu:nm.32.29",
+    "btu:nm.32.5",
+    "btu:nm.33.48",
+    "btu:nm.33.51",
+    "btu:nm.34.12",
+    "btu:nm.34.15",
+    "btu:nm.35.1",
+    "btu:nm.35.10",
+    "btu:nm.36.13"
    ],
    "relations": [],
    "qid": "Q40059",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:GIORDANO"
+    "ndeib:GIORDANO",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.5.24",
+    "btu:1mac.5.52",
+    "btu:1mac.9.34",
+    "btu:1mac.9.42",
+    "btu:1mac.9.43",
+    "btu:1mac.9.45",
+    "btu:1mac.9.48",
+    "btu:1par.12.16",
+    "btu:1par.19.17",
+    "btu:1par.26.30",
+    "btu:1par.6.63",
+    "btu:1sam.13.7",
+    "btu:1sam.31.7",
+    "btu:2reg.10.33",
+    "btu:2reg.2.13",
+    "btu:2reg.2.6",
+    "btu:2reg.2.7",
+    "btu:2reg.5.10",
+    "btu:2reg.5.14",
+    "btu:2reg.6.2",
+    "btu:2reg.6.4",
+    "btu:2reg.7.15",
+    "btu:dt.1.5",
+    "btu:dt.11.30",
+    "btu:dt.11.31",
+    "btu:dt.12.10",
+    "btu:dt.2.29",
+    "btu:dt.27.12",
+    "btu:dt.27.2",
+    "btu:dt.27.3",
+    "btu:dt.27.4",
+    "btu:dt.3.17",
+    "btu:dt.3.25",
+    "btu:dt.3.27",
+    "btu:dt.3.8",
+    "btu:dt.30.18",
+    "btu:dt.31.13",
+    "btu:dt.31.2",
+    "btu:dt.32.47",
+    "btu:dt.4.21",
+    "btu:dt.4.22",
+    "btu:dt.4.26",
+    "btu:dt.4.41",
+    "btu:dt.4.46",
+    "btu:dt.4.47",
+    "btu:dt.4.49",
+    "btu:dt.9.1",
+    "btu:eccli.24.36",
+    "btu:ez.47.18",
+    "btu:idt.5.15",
+    "btu:io.1.28",
+    "btu:io.10.40",
+    "btu:io.3.26",
+    "btu:lc.3.3",
+    "btu:lc.4.1",
+    "btu:mc.1.5",
+    "btu:mc.1.9",
+    "btu:mc.10.1",
+    "btu:mc.3.8",
+    "btu:mt.3.13",
+    "btu:mt.3.5",
+    "btu:mt.3.6",
+    "btu:mt.4.15",
+    "btu:nm.13.29",
+    "btu:nm.22.1",
+    "btu:nm.26.3",
+    "btu:nm.26.63",
+    "btu:nm.31.12",
+    "btu:nm.32.19",
+    "btu:nm.32.21",
+    "btu:nm.32.29",
+    "btu:nm.32.5",
+    "btu:nm.33.48",
+    "btu:nm.33.51",
+    "btu:nm.34.12",
+    "btu:nm.34.15",
+    "btu:nm.35.1",
+    "btu:nm.35.10",
+    "btu:nm.36.13"
    ],
    "mentioned": [
     "btu:gn.13.11",
@@ -20411,15 +22742,142 @@
     "en": "land and kingdom of the people of Israel"
    },
    "attested": [
-    "btu:2reg.13.14"
+    "btu:2reg.13.14",
+    "btu:1mac.2.46",
+    "btu:1mac.9.23",
+    "btu:1par.21.12",
+    "btu:1par.22.2",
+    "btu:1reg.1.3",
+    "btu:1sam.11.3",
+    "btu:1sam.11.7",
+    "btu:1sam.13.19",
+    "btu:1sam.27.1",
+    "btu:1sam.7.13",
+    "btu:2par.2.16",
+    "btu:2par.30.25",
+    "btu:2par.34.7",
+    "btu:2reg.5.2",
+    "btu:2reg.5.4",
+    "btu:2reg.6.23",
+    "btu:ez.11.10",
+    "btu:ez.11.11",
+    "btu:ez.11.17",
+    "btu:ez.12.19",
+    "btu:ez.13.9",
+    "btu:ez.17.23",
+    "btu:ez.19.9",
+    "btu:ez.20.38",
+    "btu:ez.20.40",
+    "btu:ez.20.42",
+    "btu:ez.21.7",
+    "btu:ez.21.8",
+    "btu:ez.25.3",
+    "btu:ez.25.6",
+    "btu:ez.33.24",
+    "btu:ez.33.28",
+    "btu:ez.34.13",
+    "btu:ez.34.14",
+    "btu:ez.35.12",
+    "btu:ez.36.6",
+    "btu:ez.36.8",
+    "btu:ez.37.12",
+    "btu:ez.37.22",
+    "btu:ez.38.18",
+    "btu:ez.38.19",
+    "btu:ez.38.8",
+    "btu:ez.39.11",
+    "btu:ez.39.17",
+    "btu:ez.39.2",
+    "btu:ez.39.4",
+    "btu:ez.40.2",
+    "btu:ez.44.28",
+    "btu:ez.47.18",
+    "btu:ez.6.2",
+    "btu:ez.7.2",
+    "btu:idc.20.6",
+    "btu:ios.11.16",
+    "btu:ios.11.21",
+    "btu:lv.20.2",
+    "btu:mal.1.5",
+    "btu:mt.10.23",
+    "btu:mt.2.20",
+    "btu:mt.2.21",
+    "btu:tb.1.4",
+    "btu:tb.14.4",
+    "btu:tb.14.5"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:ISRAELE#2"
+    "ndeib:ISRAELE#2",
+    "jev:jev-1.14.0"
    ],
-   "review": "uncertain"
+   "review": "uncertain",
+   "jev_attested": [
+    "btu:1mac.2.46",
+    "btu:1mac.9.23",
+    "btu:1par.21.12",
+    "btu:1par.22.2",
+    "btu:1reg.1.3",
+    "btu:1sam.11.3",
+    "btu:1sam.11.7",
+    "btu:1sam.13.19",
+    "btu:1sam.27.1",
+    "btu:1sam.7.13",
+    "btu:2par.2.16",
+    "btu:2par.30.25",
+    "btu:2par.34.7",
+    "btu:2reg.5.2",
+    "btu:2reg.5.4",
+    "btu:2reg.6.23",
+    "btu:ez.11.10",
+    "btu:ez.11.11",
+    "btu:ez.11.17",
+    "btu:ez.12.19",
+    "btu:ez.13.9",
+    "btu:ez.17.23",
+    "btu:ez.19.9",
+    "btu:ez.20.38",
+    "btu:ez.20.40",
+    "btu:ez.20.42",
+    "btu:ez.21.7",
+    "btu:ez.21.8",
+    "btu:ez.25.3",
+    "btu:ez.25.6",
+    "btu:ez.33.24",
+    "btu:ez.33.28",
+    "btu:ez.34.13",
+    "btu:ez.34.14",
+    "btu:ez.35.12",
+    "btu:ez.36.6",
+    "btu:ez.36.8",
+    "btu:ez.37.12",
+    "btu:ez.37.22",
+    "btu:ez.38.18",
+    "btu:ez.38.19",
+    "btu:ez.38.8",
+    "btu:ez.39.11",
+    "btu:ez.39.17",
+    "btu:ez.39.2",
+    "btu:ez.39.4",
+    "btu:ez.40.2",
+    "btu:ez.44.28",
+    "btu:ez.47.18",
+    "btu:ez.6.2",
+    "btu:ez.7.2",
+    "btu:idc.20.6",
+    "btu:ios.11.16",
+    "btu:ios.11.21",
+    "btu:lv.20.2",
+    "btu:mal.1.5",
+    "btu:mt.10.23",
+    "btu:mt.2.20",
+    "btu:mt.2.21",
+    "btu:tb.1.4",
+    "btu:tb.14.4",
+    "btu:tb.14.5"
+   ]
   },
   "bplace:issachar": {
    "type": "place",
@@ -20572,13 +23030,124 @@
     "btu:esd.1.2",
     "btu:esd.1.3",
     "btu:ag.1.1",
-    "btu:ag.2.21"
+    "btu:ag.2.21",
+    "btu:1mac.1.29",
+    "btu:1mac.1.44",
+    "btu:1mac.1.51",
+    "btu:1mac.1.54",
+    "btu:1mac.10.30",
+    "btu:1mac.10.33",
+    "btu:1mac.10.37",
+    "btu:1mac.12.4",
+    "btu:1mac.12.46",
+    "btu:1mac.12.52",
+    "btu:1mac.13.1",
+    "btu:1mac.13.12",
+    "btu:1mac.3.39",
+    "btu:1mac.3.8",
+    "btu:1mac.5.45",
+    "btu:1mac.5.53",
+    "btu:1mac.5.68",
+    "btu:1mac.6.5",
+    "btu:1mac.7.10",
+    "btu:1mac.7.22",
+    "btu:1mac.7.50",
+    "btu:1mac.9.57",
+    "btu:1mac.9.72",
+    "btu:1par.13.6",
+    "btu:1par.6.40",
+    "btu:1reg.15.17",
+    "btu:1reg.19.3",
+    "btu:1reg.22.41",
+    "btu:2reg.14.11",
+    "btu:2reg.14.18",
+    "btu:2reg.16.1",
+    "btu:2reg.18.13",
+    "btu:2reg.23.24",
+    "btu:2reg.3.7",
+    "btu:2reg.9.29",
+    "btu:am.7.12",
+    "btu:bar.1.8",
+    "btu:dn.5.13",
+    "btu:dt.34.2",
+    "btu:esd.10.7",
+    "btu:esd.2.1",
+    "btu:esd.9.9",
+    "btu:is.19.17",
+    "btu:is.26.1",
+    "btu:lam.5.11",
+    "btu:lc.1.39",
+    "btu:mt.2.6",
+    "btu:ne.1.2",
+    "btu:ne.11.20",
+    "btu:ne.11.3",
+    "btu:ne.5.14",
+    "btu:ps.63.1",
+    "btu:rt.1.1",
+    "btu:rt.1.7"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:GIUDA (AT)"
+    "ndeib:GIUDA (AT)",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.1.29",
+    "btu:1mac.1.44",
+    "btu:1mac.1.51",
+    "btu:1mac.1.54",
+    "btu:1mac.10.30",
+    "btu:1mac.10.33",
+    "btu:1mac.10.37",
+    "btu:1mac.12.4",
+    "btu:1mac.12.46",
+    "btu:1mac.12.52",
+    "btu:1mac.13.1",
+    "btu:1mac.13.12",
+    "btu:1mac.3.39",
+    "btu:1mac.3.8",
+    "btu:1mac.5.45",
+    "btu:1mac.5.53",
+    "btu:1mac.5.68",
+    "btu:1mac.6.5",
+    "btu:1mac.7.10",
+    "btu:1mac.7.22",
+    "btu:1mac.7.50",
+    "btu:1mac.9.57",
+    "btu:1mac.9.72",
+    "btu:1par.13.6",
+    "btu:1par.6.40",
+    "btu:1reg.15.17",
+    "btu:1reg.19.3",
+    "btu:1reg.22.41",
+    "btu:2reg.14.11",
+    "btu:2reg.14.18",
+    "btu:2reg.16.1",
+    "btu:2reg.18.13",
+    "btu:2reg.23.24",
+    "btu:2reg.3.7",
+    "btu:2reg.9.29",
+    "btu:am.7.12",
+    "btu:bar.1.8",
+    "btu:dn.5.13",
+    "btu:dt.34.2",
+    "btu:esd.10.7",
+    "btu:esd.2.1",
+    "btu:esd.9.9",
+    "btu:is.19.17",
+    "btu:is.26.1",
+    "btu:lam.5.11",
+    "btu:lc.1.39",
+    "btu:mt.2.6",
+    "btu:ne.1.2",
+    "btu:ne.11.20",
+    "btu:ne.11.3",
+    "btu:ne.5.14",
+    "btu:ps.63.1",
+    "btu:rt.1.1",
+    "btu:rt.1.7"
    ],
    "mentioned": [
     "btu:2par.9.11",
@@ -20795,13 +23364,66 @@
     "btu:2cor.1.16",
     "btu:rom.15.31",
     "btu:act.2.9",
-    "btu:2reg.14.28"
+    "btu:2reg.14.28",
+    "btu:2mac.1.1",
+    "btu:2mac.1.10",
+    "btu:2mac.10.24",
+    "btu:2mac.11.5",
+    "btu:2mac.13.1",
+    "btu:2mac.13.13",
+    "btu:2mac.14.12",
+    "btu:2mac.15.22",
+    "btu:2mac.5.11",
+    "btu:2par.2.6",
+    "btu:2par.36.23",
+    "btu:dn.14.33",
+    "btu:idt.1.12",
+    "btu:idt.11.19",
+    "btu:idt.4.1",
+    "btu:idt.4.13",
+    "btu:idt.4.3",
+    "btu:idt.8.21",
+    "btu:ier.40.11",
+    "btu:ne.2.5",
+    "btu:ne.2.7",
+    "btu:ne.6.18",
+    "btu:ne.6.7",
+    "btu:ne.7.6",
+    "btu:tb.1.18"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:GIUDEA"
+    "ndeib:GIUDEA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2mac.1.1",
+    "btu:2mac.1.10",
+    "btu:2mac.10.24",
+    "btu:2mac.11.5",
+    "btu:2mac.13.1",
+    "btu:2mac.13.13",
+    "btu:2mac.14.12",
+    "btu:2mac.15.22",
+    "btu:2mac.5.11",
+    "btu:2par.2.6",
+    "btu:2par.36.23",
+    "btu:dn.14.33",
+    "btu:idt.1.12",
+    "btu:idt.11.19",
+    "btu:idt.4.1",
+    "btu:idt.4.13",
+    "btu:idt.4.3",
+    "btu:idt.8.21",
+    "btu:ier.40.11",
+    "btu:ne.2.5",
+    "btu:ne.2.7",
+    "btu:ne.6.18",
+    "btu:ne.6.7",
+    "btu:ne.7.6",
+    "btu:tb.1.18"
    ],
    "mentioned": [
     "btu:esd.5.1",
@@ -21271,14 +23893,75 @@
     "btu:ct.4.15",
     "btu:is.2.13",
     "btu:ez.17.3",
-    "btu:idc.3.3"
+    "btu:idc.3.3",
+    "btu:1reg.10.21",
+    "btu:1reg.5.13",
+    "btu:1reg.5.20",
+    "btu:1reg.5.23",
+    "btu:1reg.5.28",
+    "btu:1reg.9.19",
+    "btu:2par.2.15",
+    "btu:2par.2.7",
+    "btu:2par.25.18",
+    "btu:2par.8.6",
+    "btu:2par.9.20",
+    "btu:dt.1.7",
+    "btu:dt.11.24",
+    "btu:dt.3.25",
+    "btu:eccli.24.17",
+    "btu:eccli.50.13",
+    "btu:esd.3.7",
+    "btu:hab.2.17",
+    "btu:idt.1.7",
+    "btu:nah.1.4",
+    "btu:os.14.6",
+    "btu:os.14.7",
+    "btu:os.14.8",
+    "btu:ps.104.16",
+    "btu:ps.29.5",
+    "btu:ps.72.16",
+    "btu:ps.92.13",
+    "btu:zach.10.10",
+    "btu:zach.11.1"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
     "ndeib:LIBANO",
-    "nv:btu:idc.3.3"
+    "nv:btu:idc.3.3",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1reg.10.21",
+    "btu:1reg.5.13",
+    "btu:1reg.5.20",
+    "btu:1reg.5.23",
+    "btu:1reg.5.28",
+    "btu:1reg.9.19",
+    "btu:2par.2.15",
+    "btu:2par.2.7",
+    "btu:2par.25.18",
+    "btu:2par.8.6",
+    "btu:2par.9.20",
+    "btu:dt.1.7",
+    "btu:dt.11.24",
+    "btu:dt.3.25",
+    "btu:eccli.24.17",
+    "btu:eccli.50.13",
+    "btu:esd.3.7",
+    "btu:hab.2.17",
+    "btu:idt.1.7",
+    "btu:nah.1.4",
+    "btu:os.14.6",
+    "btu:os.14.7",
+    "btu:os.14.8",
+    "btu:ps.104.16",
+    "btu:ps.29.5",
+    "btu:ps.72.16",
+    "btu:ps.92.13",
+    "btu:zach.10.10",
+    "btu:zach.11.1"
    ],
    "mentioned": [
     "btu:ios.1.4",
@@ -21347,13 +24030,24 @@
     "btu:ios.21.13",
     "btu:2reg.8.22",
     "btu:2reg.19.8",
-    "btu:2reg.24.18"
+    "btu:2reg.24.18",
+    "btu:1par.6.42",
+    "btu:2par.21.10",
+    "btu:ier.52.1",
+    "btu:is.37.8"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:LIBNA#1"
+    "ndeib:LIBNA#1",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.6.42",
+    "btu:2par.21.10",
+    "btu:ier.52.1",
+    "btu:is.37.8"
    ],
    "mentioned": [
     "btu:ios.10.30",
@@ -21508,13 +24202,18 @@
     "en": "coastal region of southern Asia Minor"
    },
    "attested": [
-    "btu:act.27.5"
+    "btu:act.27.5",
+    "btu:1mac.15.23"
    ],
    "relations": [],
    "qid": "Q18927",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:LICIA"
+    "ndeib:LICIA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.15.23"
    ]
   },
   "bplace:lydda": {
@@ -21558,12 +24257,18 @@
     "it": "regione dell'Asia Minore occidentale con Sardi e Tiatira",
     "en": "region of western Asia Minor with Sardis and Thyatira"
    },
-   "attested": [],
+   "attested": [
+    "btu:1mac.8.8"
+   ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:LIDIA (REGIONE)"
+    "ndeib:LIDIA (REGIONE)",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.8.8"
    ]
   },
   "bplace:lystra": {
@@ -21627,13 +24332,18 @@
    "attested": [
     "btu:ios.13.13",
     "btu:2sam.10.6",
-    "btu:1par.19.6"
+    "btu:1par.19.6",
+    "btu:2sam.10.8"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:MAACA#1"
+    "ndeib:MAACA#1",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2sam.10.8"
    ]
   },
   "bplace:maceda": {
@@ -21910,13 +24620,22 @@
     "en": "land of the Midianites southeast of Canaan"
    },
    "attested": [
-    "btu:ex.2.15"
+    "btu:ex.2.15",
+    "btu:1reg.11.18",
+    "btu:act.7.29",
+    "btu:ex.4.19"
    ],
    "relations": [],
    "qid": "Q851761",
    "qid_status": "auto",
    "evidence": [
-    "ndeib:MADIAN, MADIANITI"
+    "ndeib:MADIAN, MADIANITI",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1reg.11.18",
+    "btu:act.7.29",
+    "btu:ex.4.19"
    ],
    "mentioned": [
     "btu:ex.2.16"
@@ -22421,13 +25140,18 @@
     "btu:gn.13.18",
     "btu:gn.14.13",
     "btu:gn.18.1",
-    "btu:gn.35.27"
+    "btu:gn.35.27",
+    "btu:gn.25.9"
    ],
    "relations": [],
    "qid": "Q2143048",
    "qid_status": "auto",
    "evidence": [
-    "ndeib:MAMRE (E#0"
+    "ndeib:MAMRE (E#0",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:gn.25.9"
    ]
   },
   "bplace:manahath": {
@@ -22740,13 +25464,44 @@
     "btu:nm.21.4",
     "btu:idc.11.16",
     "btu:1reg.9.26",
-    "btu:ier.49.21"
+    "btu:ier.49.21",
+    "btu:1mac.4.9",
+    "btu:2par.8.17",
+    "btu:heb.11.29",
+    "btu:ios.2.10",
+    "btu:ios.24.6",
+    "btu:ios.4.24",
+    "btu:ne.9.9",
+    "btu:ps.106.22",
+    "btu:ps.106.7",
+    "btu:ps.106.9",
+    "btu:ps.136.13",
+    "btu:ps.136.15",
+    "btu:sap.10.18",
+    "btu:sap.19.7"
    ],
    "relations": [],
    "qid": "Q23406",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:MAR ROSSO"
+    "ndeib:MAR ROSSO",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.4.9",
+    "btu:2par.8.17",
+    "btu:heb.11.29",
+    "btu:ios.2.10",
+    "btu:ios.24.6",
+    "btu:ios.4.24",
+    "btu:ne.9.9",
+    "btu:ps.106.22",
+    "btu:ps.106.7",
+    "btu:ps.106.9",
+    "btu:ps.136.13",
+    "btu:ps.136.15",
+    "btu:sap.10.18",
+    "btu:sap.19.7"
    ],
    "mentioned": [
     "btu:ex.15.4",
@@ -22903,13 +25658,18 @@
     "btu:2par.14.8",
     "btu:2par.20.37",
     "btu:1mac.5.66",
-    "btu:2mac.12.35"
+    "btu:2mac.12.35",
+    "btu:mich.1.15"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:MARESA"
+    "ndeib:MARESA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:mich.1.15"
    ],
    "mentioned": [
     "btu:2par.14.9"
@@ -23079,15 +25839,26 @@
     "btu:ier.40.8",
     "btu:ier.40.10",
     "btu:ier.40.12",
-    "btu:1mac.3.46"
+    "btu:1mac.3.46",
+    "btu:1sam.7.11",
+    "btu:1sam.7.12",
+    "btu:1sam.7.6",
+    "btu:1sam.7.7"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:MIZPA, MIZPE, MASFA"
+    "ndeib:MIZPA, MIZPE, MASFA",
+    "jev:jev-1.14.0"
    ],
    "review": "uncertain",
+   "jev_attested": [
+    "btu:1sam.7.11",
+    "btu:1sam.7.12",
+    "btu:1sam.7.6",
+    "btu:1sam.7.7"
+   ],
    "mentioned": [
     "btu:ier.40.13",
     "btu:ier.40.15",
@@ -23283,7 +26054,8 @@
     "btu:nm.20.13",
     "btu:ex.17.7",
     "btu:dt.6.16",
-    "btu:dt.9.22"
+    "btu:dt.9.22",
+    "btu:ps.95.9"
    ],
    "relations": [],
    "qid": "Q6819182",
@@ -23292,7 +26064,11 @@
     "ndeib:MASSA E MERIBA",
     "ndeib:MERIBA",
     "nv:btu:ex.17.7",
-    "nv:btu:dt.6.16"
+    "nv:btu:dt.6.16",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:ps.95.9"
    ],
    "labels": {
     "btu:nm.20.13": {
@@ -23441,13 +26217,58 @@
    "attested": [
     "btu:2reg.17.6",
     "btu:ier.25.25",
-    "btu:esd.6.2"
+    "btu:esd.6.2",
+    "btu:1mac.14.1",
+    "btu:1mac.6.56",
+    "btu:1mac.8.8",
+    "btu:is.21.2",
+    "btu:tb.1.14",
+    "btu:tb.1.15",
+    "btu:tb.14.12",
+    "btu:tb.14.13",
+    "btu:tb.14.15",
+    "btu:tb.14.4",
+    "btu:tb.3.7",
+    "btu:tb.4.1",
+    "btu:tb.4.20",
+    "btu:tb.5.10",
+    "btu:tb.5.2",
+    "btu:tb.5.4",
+    "btu:tb.5.5",
+    "btu:tb.5.6",
+    "btu:tb.6.10",
+    "btu:tb.6.6",
+    "btu:tb.9.5"
    ],
    "relations": [],
    "qid": "Q3853673",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:MEDI, MEDIA"
+    "ndeib:MEDI, MEDIA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.14.1",
+    "btu:1mac.6.56",
+    "btu:1mac.8.8",
+    "btu:is.21.2",
+    "btu:tb.1.14",
+    "btu:tb.1.15",
+    "btu:tb.14.12",
+    "btu:tb.14.13",
+    "btu:tb.14.15",
+    "btu:tb.14.4",
+    "btu:tb.3.7",
+    "btu:tb.4.1",
+    "btu:tb.4.20",
+    "btu:tb.5.10",
+    "btu:tb.5.2",
+    "btu:tb.5.4",
+    "btu:tb.5.5",
+    "btu:tb.5.6",
+    "btu:tb.6.10",
+    "btu:tb.6.6",
+    "btu:tb.9.5"
    ]
   },
   "bplace:megbis": {
@@ -23853,13 +26674,30 @@
     "btu:idc.3.10",
     "btu:1par.19.6",
     "btu:act.7.2",
-    "btu:act.2.9"
+    "btu:act.2.9",
+    "btu:idt.2.24",
+    "btu:idt.5.7",
+    "btu:idt.5.8",
+    "btu:idt.8.26",
+    "btu:ios.24.14",
+    "btu:ios.24.15",
+    "btu:ios.24.3"
    ],
    "relations": [],
    "qid": "Q11767",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:MESOPOTAMIA"
+    "ndeib:MESOPOTAMIA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:idt.2.24",
+    "btu:idt.5.7",
+    "btu:idt.5.8",
+    "btu:idt.8.26",
+    "btu:ios.24.14",
+    "btu:ios.24.15",
+    "btu:ios.24.3"
    ]
   },
   "bplace:messa": {
@@ -24012,7 +26850,48 @@
     "btu:am.2.2",
     "btu:soph.2.8",
     "btu:soph.2.9",
-    "btu:1sam.22.3"
+    "btu:1sam.22.3",
+    "btu:1par.1.46",
+    "btu:1par.4.22",
+    "btu:1par.8.8",
+    "btu:dt.1.5",
+    "btu:dt.2.18",
+    "btu:dt.2.8",
+    "btu:dt.28.69",
+    "btu:dt.32.49",
+    "btu:dt.34.1",
+    "btu:dt.34.5",
+    "btu:dt.34.6",
+    "btu:dt.34.8",
+    "btu:gn.36.35",
+    "btu:idc.11.15",
+    "btu:idc.11.18",
+    "btu:ier.40.11",
+    "btu:ier.48.1",
+    "btu:ier.48.15",
+    "btu:ier.48.16",
+    "btu:ier.48.18",
+    "btu:ier.48.2",
+    "btu:ier.48.20",
+    "btu:ier.48.24",
+    "btu:ier.48.33",
+    "btu:ier.48.38",
+    "btu:ier.48.40",
+    "btu:ier.48.47",
+    "btu:ios.13.32",
+    "btu:nm.21.11",
+    "btu:nm.21.13",
+    "btu:nm.21.20",
+    "btu:nm.22.4",
+    "btu:nm.26.3",
+    "btu:nm.26.63",
+    "btu:nm.31.12",
+    "btu:nm.33.48",
+    "btu:nm.33.49",
+    "btu:nm.35.1",
+    "btu:nm.36.13",
+    "btu:ps.108.10",
+    "btu:ps.60.10"
    ],
    "relations": [],
    "qid": null,
@@ -24020,7 +26899,51 @@
    "evidence": [
     "ndeib:MOAB",
     "reviewer:round3",
-    "nv:btu:1sam.22.3"
+    "nv:btu:1sam.22.3",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.1.46",
+    "btu:1par.4.22",
+    "btu:1par.8.8",
+    "btu:dt.1.5",
+    "btu:dt.2.18",
+    "btu:dt.2.8",
+    "btu:dt.28.69",
+    "btu:dt.32.49",
+    "btu:dt.34.1",
+    "btu:dt.34.5",
+    "btu:dt.34.6",
+    "btu:dt.34.8",
+    "btu:gn.36.35",
+    "btu:idc.11.15",
+    "btu:idc.11.18",
+    "btu:ier.40.11",
+    "btu:ier.48.1",
+    "btu:ier.48.15",
+    "btu:ier.48.16",
+    "btu:ier.48.18",
+    "btu:ier.48.2",
+    "btu:ier.48.20",
+    "btu:ier.48.24",
+    "btu:ier.48.33",
+    "btu:ier.48.38",
+    "btu:ier.48.40",
+    "btu:ier.48.47",
+    "btu:ios.13.32",
+    "btu:nm.21.11",
+    "btu:nm.21.13",
+    "btu:nm.21.20",
+    "btu:nm.22.4",
+    "btu:nm.26.3",
+    "btu:nm.26.63",
+    "btu:nm.31.12",
+    "btu:nm.33.48",
+    "btu:nm.33.49",
+    "btu:nm.35.1",
+    "btu:nm.36.13",
+    "btu:ps.108.10",
+    "btu:ps.60.10"
    ],
    "mentioned": [
     "btu:is.11.14",
@@ -24087,7 +27010,8 @@
    "attested": [
     "btu:ios.15.26",
     "btu:ios.19.2",
-    "btu:ne.11.26"
+    "btu:ne.11.26",
+    "btu:1par.4.28"
    ],
    "relations": [
     {
@@ -24101,7 +27025,11 @@
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:MOLADA"
+    "ndeib:MOLADA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.4.28"
    ]
   },
   "bplace:mons-calvus": {
@@ -24281,13 +27209,19 @@
     "it": "catena montuosa tra il Mar Morto e la Sefela",
     "en": "mountain range between the Dead Sea and the Shephelah"
    },
-   "attested": [],
+   "attested": [
+    "btu:ios.21.11"
+   ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
     "ndeib:GIUDA (MONTI#1",
-    "ndeib:GIUDA (MONTI#2"
+    "ndeib:GIUDA (MONTI#2",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:ios.21.11"
    ]
   },
   "bplace:mons-oliveti": {
@@ -24892,13 +27826,44 @@
     "btu:nm.13.17",
     "btu:ier.13.19",
     "btu:ier.33.13",
-    "btu:gn.24.62"
+    "btu:gn.24.62",
+    "btu:2par.28.18",
+    "btu:2sam.24.7",
+    "btu:dt.1.7",
+    "btu:dt.34.3",
+    "btu:ez.21.2",
+    "btu:ez.21.3",
+    "btu:idc.1.9",
+    "btu:ios.10.40",
+    "btu:ios.11.16",
+    "btu:ios.12.8",
+    "btu:ios.15.1",
+    "btu:ios.15.19",
+    "btu:ios.15.21",
+    "btu:is.30.6"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:NEGHEB"
+    "ndeib:NEGHEB",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2par.28.18",
+    "btu:2sam.24.7",
+    "btu:dt.1.7",
+    "btu:dt.34.3",
+    "btu:ez.21.2",
+    "btu:ez.21.3",
+    "btu:idc.1.9",
+    "btu:ios.10.40",
+    "btu:ios.11.16",
+    "btu:ios.12.8",
+    "btu:ios.15.1",
+    "btu:ios.15.19",
+    "btu:ios.15.21",
+    "btu:is.30.6"
    ],
    "mentioned": [
     "btu:gn.12.9",
@@ -25212,7 +28177,8 @@
     "btu:2reg.15.29",
     "btu:is.8.23",
     "btu:1reg.4.15",
-    "btu:mt.4.15"
+    "btu:mt.4.15",
+    "btu:2par.16.4"
    ],
    "relations": [
     {
@@ -25226,7 +28192,11 @@
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:NEFTALI"
+    "ndeib:NEFTALI",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2par.16.4"
    ],
    "mentioned": [
     "btu:ios.21.6",
@@ -25318,13 +28288,18 @@
     "btu:ne.7.26",
     "btu:ne.12.28",
     "btu:2sam.23.28",
-    "btu:esd.2.22"
+    "btu:esd.2.22",
+    "btu:ier.40.8"
    ],
    "relations": [],
    "qid": "Q6999828",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:NETOFA"
+    "ndeib:NETOFA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:ier.40.8"
    ]
   },
   "bplace:nicopolis": {
@@ -25378,14 +28353,19 @@
     "btu:gn.41.18",
     "btu:2reg.19.24",
     "btu:is.37.25",
-    "btu:ier.2.18"
+    "btu:ier.2.18",
+    "btu:eccli.24.37"
    ],
    "relations": [],
    "qid": "Q3392",
    "qid_status": "adjudicated",
    "evidence": [
     "ndeib:NILO",
-    "nv:btu:ier.2.18"
+    "nv:btu:ier.2.18",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:eccli.24.37"
    ],
    "mentioned": [
     "btu:ier.46.7",
@@ -25444,13 +28424,34 @@
     "btu:ion.3.4",
     "btu:ion.3.6",
     "btu:lc.11.30",
-    "btu:mt.12.41"
+    "btu:mt.12.41",
+    "btu:idt.1.1",
+    "btu:idt.2.21",
+    "btu:tb.11.16",
+    "btu:tb.11.17",
+    "btu:tb.14.1",
+    "btu:tb.14.15",
+    "btu:tb.14.9",
+    "btu:tb.2.2",
+    "btu:tb.7.3"
    ],
    "relations": [],
    "qid": "Q5680",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:NINIVE"
+    "ndeib:NINIVE",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:idt.1.1",
+    "btu:idt.2.21",
+    "btu:tb.11.16",
+    "btu:tb.11.17",
+    "btu:tb.14.1",
+    "btu:tb.14.15",
+    "btu:tb.14.9",
+    "btu:tb.2.2",
+    "btu:tb.7.3"
    ],
    "mentioned": [
     "btu:ion.3.7",
@@ -25725,14 +28726,23 @@
     "btu:2par.11.7",
     "btu:mich.1.15",
     "btu:ne.11.30",
-    "btu:1sam.22.1"
+    "btu:1sam.22.1",
+    "btu:1par.11.15",
+    "btu:2mac.12.38",
+    "btu:2sam.23.13"
    ],
    "relations": [],
    "qid": "Q2914860",
    "qid_status": "auto",
    "evidence": [
     "ndeib:ADULLAM",
-    "nv:btu:1sam.22.1"
+    "nv:btu:1sam.22.1",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.11.15",
+    "btu:2mac.12.38",
+    "btu:2sam.23.13"
    ],
    "mentioned": [
     "btu:ios.15.35"
@@ -25879,13 +28889,22 @@
     "btu:1par.29.4",
     "btu:1reg.10.11",
     "btu:2par.9.10",
-    "btu:1reg.22.49"
+    "btu:1reg.22.49",
+    "btu:1reg.9.28",
+    "btu:eccli.7.20",
+    "btu:tb.13.17"
    ],
    "relations": [],
    "qid": "Q914073",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:OFIR"
+    "ndeib:OFIR",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1reg.9.28",
+    "btu:eccli.7.20",
+    "btu:tb.13.17"
    ]
   },
   "bplace:ophni": {
@@ -26227,13 +29246,18 @@
    "attested": [
     "btu:act.13.13",
     "btu:act.14.24",
-    "btu:act.15.38"
+    "btu:act.15.38",
+    "btu:1mac.15.23"
    ],
    "relations": [],
    "qid": "Q585250",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:PANFILIA"
+    "ndeib:PANFILIA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.15.23"
    ],
    "mentioned": [
     "btu:act.2.10",
@@ -26483,8 +29507,8 @@
     "en": "Petra"
    },
    "description": {
-    "it": "capitale dei Nabatei a est dell'Araba",
-    "en": "Nabataean capital east of the Arabah"
+    "it": "Sela, roccaforte di Edom (2 Re 14,7), forse la successiva capitale nabatea Petra",
+    "en": "Sela, stronghold of Edom (2 Kgs 14:7), perhaps the later Nabataean capital Petra"
    },
    "attested": [
     "btu:2reg.14.7",
@@ -26492,8 +29516,8 @@
     "btu:is.42.11"
    ],
    "relations": [],
-   "qid": "Q5788",
-   "qid_status": "adjudicated",
+   "qid": null,
+   "qid_status": "reviewed",
    "evidence": [
     "ndeib:PETRA",
     "ndeib:SELA",
@@ -26607,13 +29631,20 @@
    },
    "attested": [
     "btu:idc.8.8",
-    "btu:1reg.12.25"
+    "btu:1reg.12.25",
+    "btu:gn.32.31",
+    "btu:gn.32.32"
    ],
    "relations": [],
    "qid": "Q733822",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:PENUEL"
+    "ndeib:PENUEL",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:gn.32.31",
+    "btu:gn.32.32"
    ],
    "mentioned": [
     "btu:idc.8.17"
@@ -26660,16 +29691,21 @@
     "btu:nm.12.16",
     "btu:nm.13.3",
     "btu:nm.13.26",
-    "btu:1sam.25.1"
+    "btu:1sam.25.1",
+    "btu:1reg.11.18"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
     "ndeib:PARAN#1",
-    "ndeib:PARAN#2"
+    "ndeib:PARAN#2",
+    "jev:jev-1.14.0"
    ],
-   "review": "uncertain"
+   "review": "uncertain",
+   "jev_attested": [
+    "btu:1reg.11.18"
+   ]
   },
   "bplace:pharan.mons": {
    "type": "place",
@@ -27511,7 +30547,8 @@
    },
    "attested": [
     "btu:ne.3.28",
-    "btu:ier.31.40"
+    "btu:ier.31.40",
+    "btu:2par.23.15"
    ],
    "relations": [
     {
@@ -27526,7 +30563,11 @@
    "qid_status": "auto",
    "evidence": [
     "nv:btu:ne.3.28",
-    "nv:btu:ier.31.40"
+    "nv:btu:ier.31.40",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2par.23.15"
    ]
   },
   "bplace:porta-fictilium": {
@@ -28328,7 +31369,8 @@
     "btu:am.1.14",
     "btu:dt.3.11",
     "btu:ier.49.2",
-    "btu:2sam.11.1"
+    "btu:2sam.11.1",
+    "btu:ios.13.25"
    ],
    "relations": [],
    "qid": null,
@@ -28338,9 +31380,13 @@
     "ndeib:RABBI, RABBUNI#2",
     "nv:btu:dt.3.11",
     "nv:btu:2sam.12.26",
-    "nv:btu:ier.49.2"
+    "nv:btu:ier.49.2",
+    "jev:jev-1.14.0"
    ],
    "review": "uncertain",
+   "jev_attested": [
+    "btu:ios.13.25"
+   ],
    "mentioned": [
     "btu:2sam.17.27"
    ],
@@ -28577,13 +31623,18 @@
     "btu:ex.1.11",
     "btu:ex.12.37",
     "btu:nm.33.3",
-    "btu:gn.47.11"
+    "btu:gn.47.11",
+    "btu:idt.1.9"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:RAMSES"
+    "ndeib:RAMSES",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:idt.1.9"
    ]
   },
   "bplace:ramoth-galaad": {
@@ -28701,13 +31752,26 @@
     "btu:2reg.23.33",
     "btu:2reg.25.6",
     "btu:2reg.25.20",
-    "btu:ez.6.14"
+    "btu:ez.6.14",
+    "btu:ier.39.5",
+    "btu:ier.39.6",
+    "btu:ier.52.10",
+    "btu:ier.52.27",
+    "btu:ier.52.9"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:RIBLA#1"
+    "ndeib:RIBLA#1",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:ier.39.5",
+    "btu:ier.39.6",
+    "btu:ier.52.10",
+    "btu:ier.52.27",
+    "btu:ier.52.9"
    ],
    "mentioned": [
     "btu:2reg.25.21"
@@ -28958,13 +32022,18 @@
     "btu:ios.19.7",
     "btu:1par.4.32",
     "btu:ios.15.32",
-    "btu:ne.11.29"
+    "btu:ne.11.29",
+    "btu:zach.14.10"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:RIMMON#3"
+    "ndeib:RIMMON#3",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:zach.14.10"
    ]
   },
   "bplace:remmon.zabulon": {
@@ -29265,13 +32334,18 @@
     "en": "city by the river, home of Shaul king of Edom"
    },
    "attested": [
-    "btu:gn.36.37"
+    "btu:gn.36.37",
+    "btu:1par.1.48"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:RECOBOT"
+    "ndeib:RECOBOT",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.1.48"
    ]
   },
   "bplace:rohobothir": {
@@ -29475,14 +32549,19 @@
    },
    "attested": [
     "btu:ios.15.36",
-    "btu:1sam.17.52"
+    "btu:1sam.17.52",
+    "btu:1par.4.31"
    ],
    "relations": [],
    "qid": "Q7459954",
    "qid_status": "adjudicated",
    "evidence": [
     "nv:btu:ios.15.36",
-    "nv:btu:1sam.17.52"
+    "nv:btu:1sam.17.52",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.4.31"
    ]
   },
   "bplace:saba.sabaeorum": {
@@ -30044,13 +33123,86 @@
     "btu:act.8.5",
     "btu:act.8.8",
     "btu:act.8.9",
-    "btu:act.8.14"
+    "btu:act.8.14",
+    "btu:1mac.10.38",
+    "btu:1mac.3.10",
+    "btu:2mac.15.1",
+    "btu:2par.18.2",
+    "btu:2par.18.9",
+    "btu:2par.25.13",
+    "btu:2par.25.24",
+    "btu:2par.28.15",
+    "btu:2par.28.8",
+    "btu:2par.28.9",
+    "btu:am.3.12",
+    "btu:am.3.9",
+    "btu:am.4.1",
+    "btu:am.6.1",
+    "btu:am.8.14",
+    "btu:esd.4.10",
+    "btu:esd.4.17",
+    "btu:ez.16.46",
+    "btu:ez.16.51",
+    "btu:ez.16.53",
+    "btu:ez.16.55",
+    "btu:idt.1.9",
+    "btu:idt.4.4",
+    "btu:ier.31.5",
+    "btu:is.10.10",
+    "btu:is.10.11",
+    "btu:is.10.9",
+    "btu:is.36.19",
+    "btu:is.7.9",
+    "btu:os.10.5",
+    "btu:os.10.7",
+    "btu:os.14.1",
+    "btu:os.8.5",
+    "btu:os.8.6",
+    "btu:tb.14.4"
    ],
    "relations": [],
    "qid": "Q1757438",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:SAMARIA"
+    "ndeib:SAMARIA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.10.38",
+    "btu:1mac.3.10",
+    "btu:2mac.15.1",
+    "btu:2par.18.2",
+    "btu:2par.18.9",
+    "btu:2par.25.13",
+    "btu:2par.25.24",
+    "btu:2par.28.15",
+    "btu:2par.28.8",
+    "btu:2par.28.9",
+    "btu:am.3.12",
+    "btu:am.3.9",
+    "btu:am.4.1",
+    "btu:am.6.1",
+    "btu:am.8.14",
+    "btu:esd.4.10",
+    "btu:esd.4.17",
+    "btu:ez.16.46",
+    "btu:ez.16.51",
+    "btu:ez.16.53",
+    "btu:ez.16.55",
+    "btu:idt.1.9",
+    "btu:idt.4.4",
+    "btu:ier.31.5",
+    "btu:is.10.10",
+    "btu:is.10.11",
+    "btu:is.10.9",
+    "btu:is.36.19",
+    "btu:is.7.9",
+    "btu:os.10.5",
+    "btu:os.10.7",
+    "btu:os.14.1",
+    "btu:os.8.5",
+    "btu:os.8.6",
+    "btu:tb.14.4"
    ],
    "mentioned": [
     "btu:1reg.13.32",
@@ -30232,13 +33384,18 @@
     "en": "Aegean island opposite Ephesus"
    },
    "attested": [
-    "btu:act.20.15"
+    "btu:act.20.15",
+    "btu:1mac.15.23"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:SAMO"
+    "ndeib:SAMO",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.15.23"
    ]
   },
   "bplace:sanan": {
@@ -30537,14 +33694,19 @@
    "attested": [
     "btu:1reg.17.9",
     "btu:lc.4.26",
-    "btu:1reg.17.10"
+    "btu:1reg.17.10",
+    "btu:abd.1.20"
    ],
    "relations": [],
    "qid": "Q616837",
    "qid_status": "adjudicated",
    "evidence": [
     "ndeib:SAREPTA",
-    "nv:btu:1reg.17.10"
+    "nv:btu:1reg.17.10",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:abd.1.20"
    ]
   },
   "bplace:sarid": {
@@ -30609,14 +33771,19 @@
     "btu:is.35.2",
     "btu:ct.2.1",
     "btu:is.65.10",
-    "btu:1par.27.29"
+    "btu:1par.27.29",
+    "btu:is.33.9"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
     "ndeib:SARON#0",
-    "nv:btu:1par.27.29"
+    "nv:btu:1par.27.29",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:is.33.9"
    ]
   },
   "bplace:saron.transiordanis": {
@@ -30762,13 +33929,18 @@
     "btu:gn.10.19",
     "btu:gn.14.2",
     "btu:gn.14.8",
-    "btu:dt.29.22"
+    "btu:dt.29.22",
+    "btu:os.11.8"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:ZEBEDEO"
+    "ndeib:ZEBEDEO",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:os.11.8"
    ]
   },
   "bplace:seboim.vallis": {
@@ -30895,13 +34067,18 @@
     "btu:gn.19.22",
     "btu:gn.19.23",
     "btu:gn.19.30",
-    "btu:ier.48.34"
+    "btu:ier.48.34",
+    "btu:is.15.5"
    ],
    "relations": [],
    "qid": "Q218016",
    "qid_status": "auto",
    "evidence": [
-    "ndeib:ZOAR"
+    "ndeib:ZOAR",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:is.15.5"
    ],
    "mentioned": [
     "btu:gn.13.10",
@@ -31373,13 +34550,20 @@
     "btu:gn.14.1",
     "btu:gn.14.9",
     "btu:is.11.11",
-    "btu:dn.1.2"
+    "btu:dn.1.2",
+    "btu:ios.7.21",
+    "btu:zach.5.11"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:SENNAAR"
+    "ndeib:SENNAAR",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:ios.7.21",
+    "btu:zach.5.11"
    ]
   },
   "bplace:sensenna": {
@@ -31858,13 +35042,46 @@
     "btu:2par.10.1",
     "btu:1reg.12.25",
     "btu:ier.41.5",
-    "btu:eccli.50.28"
+    "btu:eccli.50.28",
+    "btu:1par.6.52",
+    "btu:gn.34.26",
+    "btu:gn.37.14",
+    "btu:idc.8.31",
+    "btu:idc.9.1",
+    "btu:idc.9.18",
+    "btu:idc.9.2",
+    "btu:idc.9.23",
+    "btu:idc.9.26",
+    "btu:idc.9.3",
+    "btu:idc.9.49",
+    "btu:idc.9.6",
+    "btu:ios.24.1",
+    "btu:ios.24.25",
+    "btu:os.6.9"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:SICHEM"
+    "ndeib:SICHEM",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.6.52",
+    "btu:gn.34.26",
+    "btu:gn.37.14",
+    "btu:idc.8.31",
+    "btu:idc.9.1",
+    "btu:idc.9.18",
+    "btu:idc.9.2",
+    "btu:idc.9.23",
+    "btu:idc.9.26",
+    "btu:idc.9.3",
+    "btu:idc.9.49",
+    "btu:idc.9.6",
+    "btu:ios.24.1",
+    "btu:ios.24.25",
+    "btu:os.6.9"
    ],
    "labels": {
     "btu:gn.34.25": {
@@ -31899,13 +35116,50 @@
     "btu:lc.6.17",
     "btu:lc.10.13",
     "btu:act.12.20",
-    "btu:act.27.3"
+    "btu:act.27.3",
+    "btu:1mac.5.15",
+    "btu:2sam.24.6",
+    "btu:ez.27.8",
+    "btu:ez.28.21",
+    "btu:ez.28.22",
+    "btu:gn.49.13",
+    "btu:idc.1.31",
+    "btu:idc.18.28",
+    "btu:idt.2.28",
+    "btu:ier.25.22",
+    "btu:ier.47.4",
+    "btu:il.4.4",
+    "btu:ios.11.8",
+    "btu:ios.19.28",
+    "btu:is.23.4",
+    "btu:mt.15.21",
+    "btu:zach.9.2"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:SIDONE"
+    "ndeib:SIDONE",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.5.15",
+    "btu:2sam.24.6",
+    "btu:ez.27.8",
+    "btu:ez.28.21",
+    "btu:ez.28.22",
+    "btu:gn.49.13",
+    "btu:idc.1.31",
+    "btu:idc.18.28",
+    "btu:idt.2.28",
+    "btu:ier.25.22",
+    "btu:ier.47.4",
+    "btu:il.4.4",
+    "btu:ios.11.8",
+    "btu:ios.19.28",
+    "btu:is.23.4",
+    "btu:mt.15.21",
+    "btu:zach.9.2"
    ],
    "mentioned": [
     "btu:mt.11.22",
@@ -32130,13 +35384,58 @@
     "btu:dt.4.15",
     "btu:ex.24.4",
     "btu:act.7.30",
-    "btu:act.7.38"
+    "btu:act.7.38",
+    "btu:eccli.48.7",
+    "btu:gal.4.24",
+    "btu:gal.4.25",
+    "btu:idc.5.5",
+    "btu:idt.5.14",
+    "btu:lv.25.1",
+    "btu:lv.26.46",
+    "btu:lv.27.34",
+    "btu:lv.7.38",
+    "btu:ne.9.13",
+    "btu:nm.1.1",
+    "btu:nm.1.19",
+    "btu:nm.10.12",
+    "btu:nm.26.64",
+    "btu:nm.28.6",
+    "btu:nm.3.1",
+    "btu:nm.3.14",
+    "btu:nm.3.4",
+    "btu:nm.33.15",
+    "btu:nm.9.1",
+    "btu:nm.9.5"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:SINAI"
+    "ndeib:SINAI",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:eccli.48.7",
+    "btu:gal.4.24",
+    "btu:gal.4.25",
+    "btu:idc.5.5",
+    "btu:idt.5.14",
+    "btu:lv.25.1",
+    "btu:lv.26.46",
+    "btu:lv.27.34",
+    "btu:lv.7.38",
+    "btu:ne.9.13",
+    "btu:nm.1.1",
+    "btu:nm.1.19",
+    "btu:nm.10.12",
+    "btu:nm.26.64",
+    "btu:nm.28.6",
+    "btu:nm.3.1",
+    "btu:nm.3.14",
+    "btu:nm.3.4",
+    "btu:nm.33.15",
+    "btu:nm.9.1",
+    "btu:nm.9.5"
    ],
    "mentioned": [
     "btu:ex.16.1",
@@ -32391,13 +35690,28 @@
     "btu:1sam.14.47",
     "btu:2sam.8.3",
     "btu:2sam.10.6",
-    "btu:1reg.11.23"
+    "btu:1reg.11.23",
+    "btu:1par.18.3",
+    "btu:1par.18.5",
+    "btu:1par.18.9",
+    "btu:1par.19.6",
+    "btu:2par.8.3",
+    "btu:ps.60.2"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:ZOBA"
+    "ndeib:ZOBA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.18.3",
+    "btu:1par.18.5",
+    "btu:1par.18.9",
+    "btu:1par.19.6",
+    "btu:2par.8.3",
+    "btu:ps.60.2"
    ],
    "mentioned": [
     "btu:2sam.8.5",
@@ -32518,13 +35832,42 @@
     "btu:am.4.11",
     "btu:soph.2.9",
     "btu:dt.29.22",
-    "btu:gn.10.19"
+    "btu:gn.10.19",
+    "btu:2pe.2.6",
+    "btu:apc.11.8",
+    "btu:ez.16.46",
+    "btu:ez.16.48",
+    "btu:ez.16.49",
+    "btu:ez.16.55",
+    "btu:ez.16.56",
+    "btu:ids.1.7",
+    "btu:ier.23.14",
+    "btu:ier.49.18",
+    "btu:ier.50.40",
+    "btu:lam.4.6",
+    "btu:rom.9.29"
    ],
    "relations": [],
    "qid": "Q3297078",
    "qid_status": "auto",
    "evidence": [
-    "ndeib:SODOMA E GOMORRA"
+    "ndeib:SODOMA E GOMORRA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2pe.2.6",
+    "btu:apc.11.8",
+    "btu:ez.16.46",
+    "btu:ez.16.48",
+    "btu:ez.16.49",
+    "btu:ez.16.55",
+    "btu:ez.16.56",
+    "btu:ids.1.7",
+    "btu:ier.23.14",
+    "btu:ier.49.18",
+    "btu:ier.50.40",
+    "btu:lam.4.6",
+    "btu:rom.9.29"
    ],
    "mentioned": [
     "btu:gn.13.10",
@@ -32582,7 +35925,8 @@
     "btu:io.6.18",
     "btu:mt.14.24",
     "btu:mc.6.47",
-    "btu:mc.6.48"
+    "btu:mc.6.48",
+    "btu:io.6.1"
    ],
    "relations": [
     {
@@ -32596,7 +35940,11 @@
    "qid": "Q126982",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:GENEZARET, LAGO DI G"
+    "ndeib:GENEZARET, LAGO DI G",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:io.6.1"
    ],
    "labels": {
     "btu:nm.34.11": {
@@ -32853,13 +36201,18 @@
     "btu:ios.13.27",
     "btu:idc.8.5",
     "btu:1reg.7.46",
-    "btu:gn.33.17"
+    "btu:gn.33.17",
+    "btu:2par.4.17"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:SUCCOT"
+    "ndeib:SUCCOT",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2par.4.17"
    ],
    "mentioned": [
     "btu:idc.8.6",
@@ -33148,7 +36501,27 @@
     "btu:act.20.3",
     "btu:act.21.3",
     "btu:gal.1.21",
-    "btu:mt.4.24"
+    "btu:mt.4.24",
+    "btu:1mac.11.2",
+    "btu:1mac.3.41",
+    "btu:1par.19.6",
+    "btu:2par.1.17",
+    "btu:2par.16.2",
+    "btu:2par.16.7",
+    "btu:2par.18.10",
+    "btu:2par.18.30",
+    "btu:2par.22.5",
+    "btu:2par.24.23",
+    "btu:2par.28.23",
+    "btu:2par.28.5",
+    "btu:am.1.5",
+    "btu:ez.16.57",
+    "btu:idt.1.12",
+    "btu:idt.8.26",
+    "btu:is.7.1",
+    "btu:is.7.2",
+    "btu:is.7.8",
+    "btu:is.9.11"
    ],
    "relations": [
     {
@@ -33163,7 +36536,30 @@
    "qid_status": "auto",
    "evidence": [
     "ndeib:ARAM, ARAMEI#2",
-    "ndeib:SIRIA#0"
+    "ndeib:SIRIA#0",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1mac.11.2",
+    "btu:1mac.3.41",
+    "btu:1par.19.6",
+    "btu:2par.1.17",
+    "btu:2par.16.2",
+    "btu:2par.16.7",
+    "btu:2par.18.10",
+    "btu:2par.18.30",
+    "btu:2par.22.5",
+    "btu:2par.24.23",
+    "btu:2par.28.23",
+    "btu:2par.28.5",
+    "btu:am.1.5",
+    "btu:ez.16.57",
+    "btu:idt.1.12",
+    "btu:idt.8.26",
+    "btu:is.7.1",
+    "btu:is.7.2",
+    "btu:is.7.8",
+    "btu:is.9.11"
    ],
    "mentioned": [
     "btu:idc.10.6",
@@ -34001,13 +37397,18 @@
    },
    "attested": [
     "btu:ez.47.19",
-    "btu:ez.48.28"
+    "btu:ez.48.28",
+    "btu:1reg.9.18"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:TAMAR#4"
+    "ndeib:TAMAR#4",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1reg.9.18"
    ],
    "mentioned": [
     "btu:ez.47.18"
@@ -34056,13 +37457,20 @@
    },
    "attested": [
     "btu:gn.38.12",
-    "btu:ios.15.57"
+    "btu:ios.15.57",
+    "btu:gn.38.13",
+    "btu:gn.38.14"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:TIMNA"
+    "ndeib:TIMNA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:gn.38.13",
+    "btu:gn.38.14"
    ]
   },
   "bplace:thamnathsare": {
@@ -34110,13 +37518,18 @@
     "btu:idc.1.27",
     "btu:ios.21.25",
     "btu:1reg.4.12",
-    "btu:idc.5.19"
+    "btu:idc.5.19",
+    "btu:1par.7.29"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:TAANACH"
+    "ndeib:TAANACH",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:1par.7.29"
    ]
   },
   "bplace:thanathselo": {
@@ -34303,7 +37716,8 @@
     "btu:ez.38.13",
     "btu:is.23.6",
     "btu:is.23.10",
-    "btu:ps.72.10"
+    "btu:ps.72.10",
+    "btu:2par.9.21"
    ],
    "relations": [],
    "qid": null,
@@ -34312,7 +37726,11 @@
     "ndeib:TARSIS#4",
     "nv:btu:ez.38.13",
     "nv:btu:is.23.6",
-    "nv:btu:is.23.10"
+    "nv:btu:is.23.10",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2par.9.21"
    ],
    "mentioned": [
     "btu:2par.20.37",
@@ -34361,14 +37779,19 @@
     "btu:ier.6.1",
     "btu:ne.3.5",
     "btu:ne.3.27",
-    "btu:2sam.14.2"
+    "btu:2sam.14.2",
+    "btu:2sam.23.26"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
     "ndeib:TEKOA",
-    "nv:btu:2sam.14.2"
+    "nv:btu:2sam.14.2",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2sam.23.26"
    ]
   },
   "bplace:thelassar": {
@@ -34488,13 +37911,22 @@
     "btu:gn.36.42",
     "btu:1par.1.53",
     "btu:gn.36.34",
-    "btu:hab.3.3"
+    "btu:hab.3.3",
+    "btu:abd.1.9",
+    "btu:bar.3.22",
+    "btu:bar.3.23"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:TEMAN"
+    "ndeib:TEMAN",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:abd.1.9",
+    "btu:bar.3.22",
+    "btu:bar.3.23"
    ]
   },
   "bplace:thersa": {
@@ -34594,7 +38026,9 @@
    "attested": [
     "btu:act.17.1",
     "btu:act.17.5",
-    "btu:act.20.4"
+    "btu:act.20.4",
+    "btu:2tim.4.10",
+    "btu:phil.4.16"
    ],
    "relations": [
     {
@@ -34608,7 +38042,12 @@
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:TESSALONICA"
+    "ndeib:TESSALONICA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2tim.4.10",
+    "btu:phil.4.16"
    ],
    "mentioned": [
     "btu:act.17.11",
@@ -34836,13 +38275,20 @@
     "en": "great river of Mesopotamia"
    },
    "attested": [
-    "btu:dn.10.4"
+    "btu:dn.10.4",
+    "btu:eccli.24.35",
+    "btu:gn.2.14"
    ],
    "relations": [],
    "qid": "Q35591",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:TIGRI"
+    "ndeib:TIGRI",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:eccli.24.35",
+    "btu:gn.2.14"
    ]
   },
   "bplace:tob": {
@@ -35091,12 +38537,32 @@
     "it": "terre a est del Giordano e del Mar Morto",
     "en": "lands east of the Jordan and Dead Sea"
    },
-   "attested": [],
+   "attested": [
+    "btu:dt.4.41",
+    "btu:dt.4.46",
+    "btu:ios.1.15",
+    "btu:ios.12.1",
+    "btu:ios.14.3",
+    "btu:ios.22.4",
+    "btu:mc.3.8",
+    "btu:mt.4.25"
+   ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:TRANSGIORDANIA"
+    "ndeib:TRANSGIORDANIA",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:dt.4.41",
+    "btu:dt.4.46",
+    "btu:ios.1.15",
+    "btu:ios.12.1",
+    "btu:ios.14.3",
+    "btu:ios.22.4",
+    "btu:mc.3.8",
+    "btu:mt.4.25"
    ]
   },
   "bplace:tres-tabernae": {
@@ -35289,7 +38755,22 @@
     "btu:lc.10.14",
     "btu:act.21.3",
     "btu:act.21.5",
-    "btu:1mac.11.59"
+    "btu:1mac.11.59",
+    "btu:2mac.4.18",
+    "btu:2mac.4.32",
+    "btu:2mac.4.44",
+    "btu:am.1.10",
+    "btu:am.1.9",
+    "btu:idt.2.28",
+    "btu:ier.25.22",
+    "btu:ier.27.3",
+    "btu:ier.47.4",
+    "btu:il.4.4",
+    "btu:ps.45.13",
+    "btu:ps.83.8",
+    "btu:ps.87.4",
+    "btu:zach.9.2",
+    "btu:zach.9.3"
    ],
    "relations": [
     {
@@ -35303,7 +38784,25 @@
    "qid": "Q82070",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:TIRO"
+    "ndeib:TIRO",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2mac.4.18",
+    "btu:2mac.4.32",
+    "btu:2mac.4.44",
+    "btu:am.1.10",
+    "btu:am.1.9",
+    "btu:idt.2.28",
+    "btu:ier.25.22",
+    "btu:ier.27.3",
+    "btu:ier.47.4",
+    "btu:il.4.4",
+    "btu:ps.45.13",
+    "btu:ps.83.8",
+    "btu:ps.87.4",
+    "btu:zach.9.2",
+    "btu:zach.9.3"
    ],
    "mentioned": [
     "btu:1mac.5.15",
@@ -35648,7 +39147,10 @@
     "it": "valle del giudizio delle nazioni annunciata da Gioele",
     "en": "valley of the nations' judgment foretold by Joel"
    },
-   "attested": [],
+   "attested": [
+    "btu:il.4.12",
+    "btu:il.4.2"
+   ],
    "relations": [
     {
      "rel": "located_in",
@@ -35661,9 +39163,14 @@
    "qid": "Q531729",
    "qid_status": "auto",
    "evidence": [
-    "ndeib:GIOSAFAT, VALLE DI G"
+    "ndeib:GIOSAFAT, VALLE DI G",
+    "jev:jev-1.14.0"
    ],
    "review": "uncertain",
+   "jev_attested": [
+    "btu:il.4.12",
+    "btu:il.4.2"
+   ],
    "conjectures": [
     {
      "rel": "possibly_same_as",
@@ -36139,13 +39646,18 @@
    "attested": [
     "btu:ios.15.55",
     "btu:1sam.23.24",
-    "btu:1sam.26.1"
+    "btu:1sam.26.1",
+    "btu:2par.11.8"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:ZIF"
+    "ndeib:ZIF",
+    "jev:jev-1.14.0"
+   ],
+   "jev_attested": [
+    "btu:2par.11.8"
    ]
   }
  }

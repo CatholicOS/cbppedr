@@ -44841,6 +44841,60 @@
     "nv:btu:ier.19.6",
     "nv:btu:is.30.33"
    ]
+  },
+  "bpers:naaman.syrus": {
+   "attested": [
+    "btu:2reg.5.1"
+   ],
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:2reg.5.1"
+   ]
+  },
+  "bpers:hasabia.azricam-pater": {
+   "attested": [
+    "btu:ne.11.15"
+   ],
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:1par.9.14"
+   ]
+  },
+  "bpers:iuda.tribus": {
+   "attested": [
+    "btu:idc.1.3",
+    "btu:idc.1.4",
+    "btu:idc.1.17",
+    "btu:idc.1.18",
+    "btu:nm.2.3",
+    "btu:dt.27.12"
+   ],
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:idc.1.3"
+   ]
+  },
+  "bpers:hiram.artifex": {
+   "type": "person",
+   "kind": "individual",
+   "latin": "Hiram",
+   "it": "Chiram",
+   "en": "Hiram",
+   "descr_it": "artigiano del bronzo di Tiro, mandato dal re Chiram per gli arredi del Tempio (1 Re 7,13; 2 Cr 2,12)",
+   "descr_en": "bronze-worker from Tyre whom King Hiram sent to make the Temple's furnishings (1 Kgs 7:13; 2 Chr 2:12)",
+   "attested": [
+    "btu:1reg.7.13",
+    "btu:1reg.7.40",
+    "btu:1reg.7.45",
+    "btu:2par.2.12",
+    "btu:2par.4.11",
+    "btu:2par.4.16"
+   ],
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:1reg.7.13",
+    "nv:btu:2par.2.12"
+   ]
   }
  }
 }
