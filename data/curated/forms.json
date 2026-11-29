@@ -16031,6 +16031,7 @@
    "desertum Sin",
    "deserti Sin",
    "deserto Sin",
+   "Sin",
    "desertum",
    "deserti",
    "deserto"
@@ -18739,6 +18740,8 @@
    "salti Ephraim",
    "salto Ephraim",
    "saltum Ephraim",
+   "saltui Ephraim",
+   "saltu Ephraim",
    "salte Ephraim",
    "saltus",
    "salti",
@@ -19501,8 +19504,7 @@
    "vallis",
    "valli",
    "vallem",
-   "valle",
-   "Topheth"
+   "valle"
   ],
   "bplace:vallis-iephthael": [
    "vallis Iephthael",

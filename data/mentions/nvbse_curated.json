@@ -1,5 +1,5 @@
 {
- "$comment": "NVBSE mentions: hand corrections, unit by unit; a unit here replaces the generated one in nvbse.json (same shape; \"mentions\": [] removes that unit's mentions). Validated by scripts/validate.py. act.16.1, act.24.24: Iudaeae/Iudaea is the adjective (a Jewish woman), not the region: under review. nm.34.7: montem Hor and the Hor inside it name the northern Mount Hor, which the catalog holds twice (hor.septentrionalis, mons-hor.libani): under review until they are merged. nm.33.8: Etham there is the wilderness (desertum Etham), which has no entry; the camp bplace:etham.castra is under review. gn.1.10: Maria there is the seas God names, not a person: no mention. 1mac.10.67: Demetrius (II, nicator) son of Demetrius (I, soter): each span settled to its king. gn.4.17: the first Henoch is Cain's son, the second the city named after him. dt.32.4, 32.15, 32.18, 32.30, 32.31, 2sam.23.3, is.44.8: Petra there is God called the Rock, not the place.",
+ "$comment": "NVBSE mentions: hand corrections, unit by unit; a unit here replaces the generated one in nvbse.json (same shape; \"mentions\": [] removes that unit's mentions). Validated by scripts/validate.py. act.16.1, act.24.24: Iudaeae/Iudaea is the adjective (a Jewish woman), not the region: under review. nm.34.7: montem Hor and the Hor inside it name the northern Mount Hor, which the catalog holds twice (hor.septentrionalis, mons-hor.libani): under review until they are merged. nm.33.8: Etham there is the wilderness (desertum Etham), which has no entry; the camp bplace:etham.castra is under review. gn.1.10: Maria there is the seas God names, not a person: no mention. 1mac.10.67: Demetrius (II, nicator) son of Demetrius (I, soter): each span settled to its king. gn.4.17: the first Henoch is Cain's son, the second the city named after him. dt.32.4, 32.15, 32.18, 32.30, 32.31, 2sam.23.3, is.44.8: Petra there is God called the Rock, not the place. os.1.4: the first Iezrahel is Hosea's son, the second the place (the blood of Jezreel). 1sam.22.3: Maspha of Moab is the land; the king of Moab, the people. 2sam.18.6: Ephraim inside saltu Ephraim is part of the forest's name.",
  "edition": "NVBSE",
  "units": {
   "btu:1mac.10.67": {
@@ -24,6 +24,61 @@
      "candidates": [
       "bplace:creta"
      ]
+    }
+   ]
+  },
+  "btu:1sam.22.3": {
+   "hash": "56e39d0f2f42b3a9428d35f2103c083890aeab6566cb543a6402babcef852c32",
+   "mentions": [
+    {
+     "start": 17,
+     "end": 22,
+     "check": "a6b54c20",
+     "entry": "bpers:david"
+    },
+    {
+     "start": 31,
+     "end": 37,
+     "check": "a4750184",
+     "entry": "bplace:maspha.moab"
+    },
+    {
+     "start": 48,
+     "end": 52,
+     "check": "2c02ddee",
+     "entry": "bplace:moab"
+    },
+    {
+     "start": 72,
+     "end": 76,
+     "check": "2c02ddee",
+     "entry": "bpers:moabitae"
+    },
+    {
+     "start": 93,
+     "end": 103,
+     "check": "f3520e0b",
+     "entry": "bpers:isai"
+    }
+   ]
+  },
+  "btu:2sam.18.6": {
+   "hash": "2beece01b32a3f70fbcee7b4cb69c37f9b8243412d2f9ea90bbca5851b95988b",
+   "mentions": [
+    {
+     "start": 45,
+     "end": 51,
+     "check": "3552ac0c",
+     "candidates": [
+      "bpers:israel.populus",
+      "bplace:israel.terra"
+     ]
+    },
+    {
+     "start": 79,
+     "end": 92,
+     "check": "51e1de25",
+     "entry": "bplace:saltus-ephraim"
     }
    ]
   },
@@ -228,6 +283,44 @@
      "candidates": [
       "bplace:hor.septentrionalis",
       "bplace:mons-hor.libani"
+     ]
+    }
+   ]
+  },
+  "btu:os.1.4": {
+   "hash": "8d7fe5032276a8ecf35e209a4c1a0e15b92d25d01713dc7c9009280f1485f35a",
+   "mentions": [
+    {
+     "start": 44,
+     "end": 52,
+     "check": "b2d7e485",
+     "entry": "bpers:iezrahel.osee-filius"
+    },
+    {
+     "start": 99,
+     "end": 107,
+     "check": "b2d7e485",
+     "entry": "bplace:iezrahel.in-issachar"
+    },
+    {
+     "start": 120,
+     "end": 124,
+     "check": "c938eccc",
+     "candidates": [
+      "bpers:iehu.anathothites",
+      "bpers:iehu.hanani-filius",
+      "bpers:iehu.iosabiae-filius",
+      "bpers:iehu.obed-filius",
+      "bpers:iehu.rex-israel"
+     ]
+    },
+    {
+     "start": 156,
+     "end": 162,
+     "check": "3552ac0c",
+     "candidates": [
+      "bpers:israel.populus",
+      "bplace:israel.terra"
      ]
     }
    ]
