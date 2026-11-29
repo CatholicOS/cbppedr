@@ -5,9 +5,40 @@
   "persons-several": 0.9,
   "places-several": 0.99,
   "person-one": 0.9,
-  "place-one": 0.99
+  "place-one": 0.99,
+  "christus": 0.9
  },
  "units": {
+  "btu:1cor.1.17": [
+   {
+    "start": 18,
+    "end": 26,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   },
+   {
+    "start": 102,
+    "end": 109,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:1cor.1.2": [
    {
     "start": 24,
@@ -37,6 +68,52 @@
     "group": "persons-several",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
+   }
+  ],
+  "btu:1cor.1.23": [
+   {
+    "start": 22,
+    "end": 30,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.10.16": [
+   {
+    "start": 67,
+    "end": 74,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   },
+   {
+    "start": 134,
+    "end": 141,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.99,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:1cor.10.18": [
@@ -70,6 +147,38 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:1cor.10.9": [
+   {
+    "start": 15,
+    "end": 23,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.9,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.11.1": [
+   {
+    "start": 36,
+    "end": 43,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:1cor.12.13": [
    {
     "start": 81,
@@ -86,6 +195,150 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:1cor.12.27": [
+   {
+    "start": 23,
+    "end": 30,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.15.12": [
+   {
+    "start": 9,
+    "end": 17,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.9,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.15.14": [
+   {
+    "start": 9,
+    "end": 17,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.15.15": [
+   {
+    "start": 97,
+    "end": 105,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.9,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.15.16": [
+   {
+    "start": 35,
+    "end": 43,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.9,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.15.17": [
+   {
+    "start": 8,
+    "end": 16,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.15.18": [
+   {
+    "start": 27,
+    "end": 34,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.15.19": [
+   {
+    "start": 25,
+    "end": 32,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.15.20": [
+   {
+    "start": 11,
+    "end": 19,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:1cor.15.22": [
    {
     "start": 14,
@@ -100,6 +353,36 @@
     "group": "person+place",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
+   },
+   {
+    "start": 46,
+    "end": 53,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.9,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.15.3": [
+   {
+    "start": 54,
+    "end": 62,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:1cor.15.45": [
@@ -131,6 +414,226 @@
     "group": "place-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
+   }
+  ],
+  "btu:1cor.2.16": [
+   {
+    "start": 69,
+    "end": 76,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.3.1": [
+   {
+    "start": 101,
+    "end": 108,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.4.1": [
+   {
+    "start": 37,
+    "end": 44,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.4.10": [
+   {
+    "start": 19,
+    "end": 27,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   },
+   {
+    "start": 52,
+    "end": 59,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.4.15": [
+   {
+    "start": 44,
+    "end": 51,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.4.17": [
+   {
+    "start": 127,
+    "end": 134,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.5.7": [
+   {
+    "start": 108,
+    "end": 116,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.6.15": [
+   {
+    "start": 39,
+    "end": 46,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   },
+   {
+    "start": 73,
+    "end": 80,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.7.22": [
+   {
+    "start": 105,
+    "end": 112,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.8.11": [
+   {
+    "start": 60,
+    "end": 68,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.8.12": [
+   {
+    "start": 79,
+    "end": 87,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1cor.9.21": [
+   {
+    "start": 98,
+    "end": 105,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:1cor.9.9": [
@@ -11657,19 +12160,68 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:1pe.3.15": [
+  "btu:1pe.1.19": [
    {
-    "start": 14,
-    "end": 22,
-    "check": "8d77f23e",
+    "start": 61,
+    "end": 68,
+    "check": "9ef25851",
     "candidates": [
+     "bpers:christus.titulus",
      "bpers:iesus-christus"
     ],
     "choice": "bpers:iesus-christus",
-    "p": 0.99,
-    "group": "person-one",
+    "p": 0.96,
+    "group": "christus",
     "model": "jev-1.14.0",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1pe.2.21": [
+   {
+    "start": 34,
+    "end": 42,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1pe.3.16": [
+   {
+    "start": 141,
+    "end": 148,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1pe.3.18": [
+   {
+    "start": 8,
+    "end": 16,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:1pe.3.20": [
@@ -11700,6 +12252,54 @@
     "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
+   }
+  ],
+  "btu:1pe.4.1": [
+   {
+    "start": 0,
+    "end": 7,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1pe.4.13": [
+   {
+    "start": 30,
+    "end": 37,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1pe.5.14": [
+   {
+    "start": 70,
+    "end": 77,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:1reg.1.10": [
@@ -18862,21 +19462,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:1thess.2.7": [
-   {
-    "start": 27,
-    "end": 34,
-    "check": "9ef25851",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.99,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:1thess.3.2": [
    {
     "start": 11,
@@ -18890,6 +19475,20 @@
     "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
+   },
+   {
+    "start": 71,
+    "end": 78,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:1thess.3.6": [
@@ -18907,6 +19506,116 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:1thess.4.16": [
+   {
+    "start": 103,
+    "end": 110,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:1tim.5.11": [
+   {
+    "start": 74,
+    "end": 82,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.1.5": [
+   {
+    "start": 34,
+    "end": 41,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   },
+   {
+    "start": 60,
+    "end": 68,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.10.1": [
+   {
+    "start": 66,
+    "end": 73,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.10.5": [
+   {
+    "start": 121,
+    "end": 128,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.11.2": [
+   {
+    "start": 86,
+    "end": 93,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:2cor.11.22": [
    {
     "start": 53,
@@ -18922,19 +19631,180 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:2cor.11.4": [
+  "btu:2cor.11.23": [
    {
-    "start": 27,
-    "end": 35,
-    "check": "8d77f23e",
+    "start": 9,
+    "end": 16,
+    "check": "9ef25851",
     "candidates": [
+     "bpers:christus.titulus",
      "bpers:iesus-christus"
     ],
     "choice": "bpers:iesus-christus",
-    "p": 0.99,
-    "group": "person-one",
+    "p": 0.92,
+    "group": "christus",
     "model": "jev-1.14.0",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.11.3": [
+   {
+    "start": 129,
+    "end": 137,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.12.10": [
+   {
+    "start": 119,
+    "end": 126,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.12.19": [
+   {
+    "start": 55,
+    "end": 62,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.12.2": [
+   {
+    "start": 16,
+    "end": 23,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.12.9": [
+   {
+    "start": 170,
+    "end": 177,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.2.10": [
+   {
+    "start": 99,
+    "end": 106,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.2.12": [
+   {
+    "start": 41,
+    "end": 48,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.2.14": [
+   {
+    "start": 47,
+    "end": 54,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.2.15": [
+   {
+    "start": 5,
+    "end": 12,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.2.17": [
+   {
+    "start": 110,
+    "end": 117,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:2cor.3.13": [
@@ -18953,6 +19823,54 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:2cor.3.14": [
+   {
+    "start": 138,
+    "end": 145,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.3.3": [
+   {
+    "start": 35,
+    "end": 42,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.3.4": [
+   {
+    "start": 33,
+    "end": 41,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:2cor.3.7": [
    {
     "start": 112,
@@ -18967,6 +19885,164 @@
     "group": "person+place",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
+   }
+  ],
+  "btu:2cor.4.4": [
+   {
+    "start": 104,
+    "end": 111,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.5.10": [
+   {
+    "start": 49,
+    "end": 56,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.5.14": [
+   {
+    "start": 13,
+    "end": 20,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.5.16": [
+   {
+    "start": 84,
+    "end": 92,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.5.17": [
+   {
+    "start": 16,
+    "end": 23,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.5.18": [
+   {
+    "start": 51,
+    "end": 59,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.5.19": [
+   {
+    "start": 28,
+    "end": 35,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.5.20": [
+   {
+    "start": 4,
+    "end": 11,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   },
+   {
+    "start": 84,
+    "end": 91,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:2cor.8.23": [
+   {
+    "start": 100,
+    "end": 107,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:2mac.1.1": [
@@ -36378,6 +37454,22 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:2thess.3.5": [
+   {
+    "start": 66,
+    "end": 73,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:2tim.1.1": [
    {
     "start": 0,
@@ -38035,21 +39127,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:act.2.31": [
-   {
-    "start": 39,
-    "end": 46,
-    "check": "9ef25851",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.98,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:act.2.36": [
    {
     "start": 34,
@@ -38830,21 +39907,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:act.26.23": [
-   {
-    "start": 14,
-    "end": 22,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.99,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:act.26.24": [
    {
     "start": 68,
@@ -39284,21 +40346,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:act.3.18": [
-   {
-    "start": 62,
-    "end": 70,
-    "check": "8d77f23e",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 1.0,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:act.3.25": [
    {
     "start": 91,
@@ -39396,21 +40443,6 @@
     "choice": "bpers:ioannes.apostolus",
     "p": 0.91,
     "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:act.4.26": [
-   {
-    "start": 87,
-    "end": 95,
-    "check": "8d77f23e",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.98,
-    "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -40157,21 +41189,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:act.8.5": [
-   {
-    "start": 67,
-    "end": 75,
-    "check": "8d77f23e",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.99,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:act.9.12": [
    {
     "start": 15,
@@ -40242,21 +41259,6 @@
     "choice": "bpers:ananias.damascenus",
     "p": 1.0,
     "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:act.9.22": [
-   {
-    "start": 107,
-    "end": 115,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.98,
-    "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -41436,6 +42438,22 @@
     "group": "person+place",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
+   }
+  ],
+  "btu:apc.20.4": [
+   {
+    "start": 282,
+    "end": 289,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:apc.21.12": [
@@ -42639,19 +43657,244 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:col.1.2": [
+   {
+    "start": 58,
+    "end": 65,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:col.1.24": [
+   {
+    "start": 75,
+    "end": 82,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:col.1.27": [
+   {
+    "start": 86,
+    "end": 94,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:col.1.28": [
+   {
+    "start": 134,
+    "end": 141,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:col.1.7": [
+   {
+    "start": 90,
+    "end": 97,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:col.2.11": [
+   {
+    "start": 106,
+    "end": 113,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.9,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:col.2.17": [
+   {
+    "start": 40,
+    "end": 47,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:col.2.2": [
+   {
+    "start": 126,
+    "end": 133,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:col.2.20": [
+   {
+    "start": 20,
+    "end": 27,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.98,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:col.2.5": [
+   {
+    "start": 118,
+    "end": 126,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:col.2.8": [
+   {
+    "start": 139,
+    "end": 147,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:col.3.1": [
+   {
+    "start": 69,
+    "end": 77,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:col.3.15": [
    {
     "start": 7,
     "end": 14,
     "check": "9ef25851",
     "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:col.3.16": [
+   {
+    "start": 7,
+    "end": 14,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:col.3.3": [
+   {
+    "start": 53,
+    "end": 60,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
      "bpers:iesus-christus"
     ],
     "choice": "bpers:iesus-christus",
     "p": 0.98,
-    "group": "person-one",
+    "group": "christus",
     "model": "jev-1.14.0",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    }
   ],
   "btu:col.4.10": [
@@ -49688,16 +50931,79 @@
     "end": 70,
     "check": "9cf6e11b",
     "candidates": [
+     "bpers:christus.titulus",
      "bpers:iesus-christus"
     ],
     "choice": "bpers:iesus-christus",
-    "p": 1.0,
-    "group": "person-one",
+    "p": 0.97,
+    "group": "christus",
     "model": "jev-1.14.0",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.1.12": [
+   {
+    "start": 56,
+    "end": 63,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.1.20": [
+   {
+    "start": 21,
+    "end": 28,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.98,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.1.3": [
+   {
+    "start": 120,
+    "end": 127,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:eph.2.12": [
+   {
+    "start": 33,
+    "end": 40,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   },
    {
     "start": 67,
     "end": 73,
@@ -49713,19 +51019,356 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:eph.2.13": [
+   {
+    "start": 90,
+    "end": 97,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.2.5": [
+   {
+    "start": 51,
+    "end": 58,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.3.17": [
+   {
+    "start": 9,
+    "end": 17,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.3.19": [
+   {
+    "start": 47,
+    "end": 54,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.3.8": [
+   {
+    "start": 97,
+    "end": 104,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.4.12": [
+   {
+    "start": 74,
+    "end": 81,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.4.13": [
+   {
+    "start": 119,
+    "end": 126,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.4.15": [
+   {
+    "start": 82,
+    "end": 90,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.4.20": [
+   {
+    "start": 29,
+    "end": 37,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.4.32": [
+   {
+    "start": 79,
+    "end": 86,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.4.7": [
+   {
+    "start": 69,
+    "end": 76,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.5.14": [
+   {
+    "start": 122,
+    "end": 130,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.5.2": [
+   {
+    "start": 36,
+    "end": 44,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.5.21": [
+   {
+    "start": 27,
+    "end": 34,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.5.23": [
+   {
+    "start": 41,
+    "end": 49,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.5.24": [
+   {
+    "start": 29,
+    "end": 36,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.5.25": [
+   {
+    "start": 32,
+    "end": 40,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:eph.5.29": [
    {
     "start": 75,
     "end": 83,
     "check": "135ecc54",
     "candidates": [
+     "bpers:christus.titulus",
      "bpers:iesus-christus"
     ],
     "choice": "bpers:iesus-christus",
-    "p": 0.99,
-    "group": "person-one",
+    "p": 0.93,
+    "group": "christus",
     "model": "jev-1.14.0",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.5.32": [
+   {
+    "start": 44,
+    "end": 51,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.5.5": [
+   {
+    "start": 133,
+    "end": 140,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.9,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.6.5": [
+   {
+    "start": 95,
+    "end": 102,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:eph.6.6": [
+   {
+    "start": 66,
+    "end": 73,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:esd.1.1": [
@@ -59585,6 +61228,70 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:gal.1.10": [
+   {
+    "start": 95,
+    "end": 102,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:gal.1.22": [
+   {
+    "start": 57,
+    "end": 64,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:gal.1.6": [
+   {
+    "start": 67,
+    "end": 74,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.9,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:gal.1.7": [
+   {
+    "start": 89,
+    "end": 96,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:gal.2.11": [
    {
     "start": 26,
@@ -59601,19 +61308,178 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:gal.2.16": [
+   {
+    "start": 151,
+    "end": 158,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:gal.2.17": [
+   {
+    "start": 84,
+    "end": 92,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:gal.2.19": [
    {
     "start": 51,
     "end": 58,
     "check": "9cf6e11b",
     "candidates": [
+     "bpers:christus.titulus",
      "bpers:iesus-christus"
     ],
     "choice": "bpers:iesus-christus",
-    "p": 1.0,
-    "group": "person-one",
+    "p": 0.98,
+    "group": "christus",
     "model": "jev-1.14.0",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:gal.2.20": [
+   {
+    "start": 41,
+    "end": 49,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:gal.2.21": [
+   {
+    "start": 64,
+    "end": 72,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:gal.3.13": [
+   {
+    "start": 0,
+    "end": 8,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:gal.3.24": [
+   {
+    "start": 37,
+    "end": 45,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.9,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:gal.3.27": [
+   {
+    "start": 18,
+    "end": 26,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   },
+   {
+    "start": 44,
+    "end": 52,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:gal.3.29": [
+   {
+    "start": 13,
+    "end": 20,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:gal.4.19": [
+   {
+    "start": 50,
+    "end": 58,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.9,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:gal.4.24": [
@@ -59646,6 +61512,22 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:gal.5.1": [
+   {
+    "start": 18,
+    "end": 26,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:gal.5.2": [
    {
     "start": 9,
@@ -59660,6 +61542,52 @@
     "group": "persons-several",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
+   },
+   {
+    "start": 55,
+    "end": 63,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:gal.5.4": [
+   {
+    "start": 17,
+    "end": 24,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:gal.6.12": [
+   {
+    "start": 78,
+    "end": 85,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:gal.6.16": [
@@ -63510,6 +65438,21 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:heb.11.26": [
+   {
+    "start": 37,
+    "end": 44,
+    "check": "69b51400",
+    "candidates": [
+     "bplace:aegyptus"
+    ],
+    "choice": "bplace:aegyptus",
+    "p": 0.99,
+    "group": "place-one",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:heb.11.27": [
    {
     "start": 14,
@@ -63598,6 +65541,22 @@
     "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
+   }
+  ],
+  "btu:heb.3.14": [
+   {
+    "start": 16,
+    "end": 23,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:heb.3.16": [
@@ -63860,6 +65819,38 @@
     "group": "place-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
+   }
+  ],
+  "btu:heb.9.14": [
+   {
+    "start": 21,
+    "end": 28,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:heb.9.24": [
+   {
+    "start": 29,
+    "end": 37,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.91,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:iac.2.21": [
@@ -78956,21 +80947,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:io.1.20": [
-   {
-    "start": 65,
-    "end": 73,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.92,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:io.1.21": [
    {
     "start": 37,
@@ -79003,19 +80979,6 @@
   ],
   "btu:io.1.25": [
    {
-    "start": 74,
-    "end": 82,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.98,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   },
-   {
     "start": 89,
     "end": 94,
     "check": "be81d309",
@@ -79023,10 +80986,10 @@
      "bpers:elias.thesbites"
     ],
     "choice": "bpers:elias.thesbites",
-    "p": 1.0,
+    "p": 0.99,
     "group": "person-one",
     "model": "jev-1.14.0",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    }
   ],
   "btu:io.1.26": [
@@ -79177,21 +81140,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:io.10.24": [
-   {
-    "start": 90,
-    "end": 98,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.94,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:io.10.40": [
    {
     "start": 22,
@@ -79320,21 +81268,6 @@
     "choice": "bpers:lazarus.bethaniensis",
     "p": 0.99,
     "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:io.11.27": [
-   {
-    "start": 51,
-    "end": 59,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.99,
-    "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -80073,21 +82006,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:io.4.29": [
-   {
-    "start": 82,
-    "end": 90,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.97,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:io.4.5": [
    {
     "start": 82,
@@ -80241,64 +82159,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:io.7.26": [
-   {
-    "start": 92,
-    "end": 100,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.98,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:io.7.27": [
-   {
-    "start": 26,
-    "end": 34,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.9,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:io.7.41": [
-   {
-    "start": 25,
-    "end": 33,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.96,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   },
-   {
-    "start": 82,
-    "end": 90,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.95,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:io.7.42": [
    {
     "start": 34,
@@ -80321,38 +82181,10 @@
      "bpers:david"
     ],
     "choice": "bpers:david",
-    "p": 0.99,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   },
-   {
-    "start": 88,
-    "end": 96,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.99,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:io.9.22": [
-   {
-    "start": 113,
-    "end": 121,
-    "check": "8d77f23e",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
     "p": 0.98,
     "group": "person-one",
     "model": "jev-1.14.0",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    }
   ],
   "btu:iob.15.1": [
@@ -90899,21 +92731,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:lc.2.11": [
-   {
-    "start": 45,
-    "end": 53,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.99,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:lc.2.16": [
    {
     "start": 38,
@@ -91092,21 +92909,6 @@
     "choice": "bpers:ioannes-baptista",
     "p": 1.0,
     "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:lc.20.41": [
-   {
-    "start": 39,
-    "end": 47,
-    "check": "8d77f23e",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.95,
-    "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -91301,21 +93103,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:lc.22.67": [
-   {
-    "start": 21,
-    "end": 29,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.95,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:lc.22.8": [
    {
     "start": 9,
@@ -91351,36 +93138,6 @@
     "choice": "bpers:simon.cyrenaeus",
     "p": 1.0,
     "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:lc.23.35": [
-   {
-    "start": 124,
-    "end": 132,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.99,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:lc.23.39": [
-   {
-    "start": 84,
-    "end": 92,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.99,
-    "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -91438,36 +93195,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:lc.24.26": [
-   {
-    "start": 25,
-    "end": 33,
-    "check": "8d77f23e",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.98,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:lc.24.46": [
-   {
-    "start": 34,
-    "end": 42,
-    "check": "8d77f23e",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.98,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:lc.3.15": [
    {
     "start": 69,
@@ -91483,19 +93210,6 @@
     "choice": "bpers:ioannes-baptista",
     "p": 1.0,
     "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   },
-   {
-    "start": 97,
-    "end": 105,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.99,
-    "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -91817,21 +93531,6 @@
     "choice": "bpers:simon-petrus",
     "p": 0.99,
     "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:lc.4.41": [
-   {
-    "start": 137,
-    "end": 145,
-    "check": "8d77f23e",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.98,
-    "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -92275,21 +93974,6 @@
     "choice": "bpers:elias.thesbites",
     "p": 0.99,
     "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:lc.9.20": [
-   {
-    "start": 83,
-    "end": 91,
-    "check": "8d77f23e",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.98,
-    "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -95418,21 +97102,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:mc.15.32": [
-   {
-    "start": 0,
-    "end": 8,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 1.0,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:mc.15.35": [
    {
     "start": 57,
@@ -95852,21 +97521,6 @@
     "choice": "bpers:ioannes.apostolus",
     "p": 1.0,
     "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:mc.9.41": [
-   {
-    "start": 64,
-    "end": 71,
-    "check": "9ef25851",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.98,
-    "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -96454,21 +98108,6 @@
     "choice": "bpers:maria.mater-iesu",
     "p": 1.0,
     "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:mt.1.17": [
-   {
-    "start": 193,
-    "end": 201,
-    "check": "8d77f23e",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.98,
-    "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -97198,21 +98837,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:mt.16.16": [
-   {
-    "start": 39,
-    "end": 47,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.99,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:mt.16.18": [
    {
     "start": 24,
@@ -97223,21 +98847,6 @@
     ],
     "choice": "bpers:simon-petrus",
     "p": 1.0,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:mt.16.20": [
-   {
-    "start": 62,
-    "end": 70,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.97,
     "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
@@ -97562,21 +99171,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:mt.2.4": [
-   {
-    "start": 85,
-    "end": 93,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.99,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:mt.2.6": [
    {
     "start": 24,
@@ -97688,21 +99282,6 @@
     ],
     "choice": "bpers:isaac",
     "p": 1.0,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:mt.22.42": [
-   {
-    "start": 32,
-    "end": 39,
-    "check": "9cf6e11b",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.92,
     "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
@@ -97858,21 +99437,6 @@
     ],
     "choice": "bpers:simon-petrus",
     "p": 1.0,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:mt.26.68": [
-   {
-    "start": 30,
-    "end": 37,
-    "check": "d0c9ed80",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.99,
     "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
@@ -107621,6 +109185,166 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:phil.1.13": [
+   {
+    "start": 40,
+    "end": 47,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:phil.1.15": [
+   {
+    "start": 92,
+    "end": 100,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:phil.1.17": [
+   {
+    "start": 26,
+    "end": 34,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:phil.1.20": [
+   {
+    "start": 120,
+    "end": 128,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:phil.1.21": [
+   {
+    "start": 17,
+    "end": 25,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:phil.1.23": [
+   {
+    "start": 63,
+    "end": 70,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.98,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:phil.1.27": [
+   {
+    "start": 23,
+    "end": 30,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:phil.1.29": [
+   {
+    "start": 31,
+    "end": 38,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:phil.2.1": [
+   {
+    "start": 26,
+    "end": 33,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:phil.3.18": [
+   {
+    "start": 89,
+    "end": 96,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:phil.3.5": [
    {
     "start": 34,
@@ -107655,6 +109379,54 @@
     "group": "person+place",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
+   }
+  ],
+  "btu:phil.3.7": [
+   {
+    "start": 56,
+    "end": 64,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:phil.3.8": [
+   {
+    "start": 161,
+    "end": 169,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:phil.3.9": [
+   {
+    "start": 95,
+    "end": 102,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:phil.4.16": [
@@ -107732,6 +109504,22 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:philm.1.20": [
+   {
+    "start": 59,
+    "end": 66,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:philm.1.23": [
    {
     "start": 11,
@@ -107786,6 +109574,38 @@
     "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
+   }
+  ],
+  "btu:philm.1.6": [
+   {
+    "start": 82,
+    "end": 90,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.98,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:philm.1.8": [
+   {
+    "start": 39,
+    "end": 46,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:philm.1.9": [
@@ -110324,6 +112144,22 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:rom.10.7": [
+   {
+    "start": 45,
+    "end": 53,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:rom.11.2": [
    {
     "start": 128,
@@ -110406,6 +112242,70 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:rom.12.5": [
+   {
+    "start": 31,
+    "end": 38,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.14.15": [
+   {
+    "start": 121,
+    "end": 129,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.14.18": [
+   {
+    "start": 23,
+    "end": 30,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.14.9": [
+   {
+    "start": 12,
+    "end": 20,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
   "btu:rom.15.12": [
    {
     "start": 10,
@@ -110420,6 +112320,102 @@
     "group": "persons-several",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
+   }
+  ],
+  "btu:rom.15.18": [
+   {
+    "start": 61,
+    "end": 69,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.15.19": [
+   {
+    "start": 135,
+    "end": 142,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.15.29": [
+   {
+    "start": 63,
+    "end": 70,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.15.7": [
+   {
+    "start": 41,
+    "end": 49,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.92,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.16.10": [
+   {
+    "start": 29,
+    "end": 36,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.16.18": [
+   {
+    "start": 29,
+    "end": 36,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:rom.16.20": [
@@ -110453,19 +112449,52 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:rom.16.25": [
+  "btu:rom.16.5": [
    {
-    "start": 85,
-    "end": 92,
-    "check": "9ef25851",
+    "start": 84,
+    "end": 91,
+    "check": "9cf6e11b",
     "candidates": [
+     "bpers:christus.titulus",
      "bpers:iesus-christus"
     ],
     "choice": "bpers:iesus-christus",
-    "p": 0.99,
-    "group": "person-one",
+    "p": 0.93,
+    "group": "christus",
     "model": "jev-1.14.0",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.16.7": [
+   {
+    "start": 122,
+    "end": 129,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.16.9": [
+   {
+    "start": 38,
+    "end": 45,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:rom.2.9": [
@@ -110525,6 +112554,198 @@
     "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
+   }
+  ],
+  "btu:rom.5.6": [
+   {
+    "start": 11,
+    "end": 19,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.5.8": [
+   {
+    "start": 83,
+    "end": 91,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.6.4": [
+   {
+    "start": 86,
+    "end": 94,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.95,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.6.8": [
+   {
+    "start": 26,
+    "end": 33,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.98,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.6.9": [
+   {
+    "start": 14,
+    "end": 22,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.7.4": [
+   {
+    "start": 62,
+    "end": 69,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.8.10": [
+   {
+    "start": 9,
+    "end": 17,
+    "check": "135ecc54",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.8.11": [
+   {
+    "start": 88,
+    "end": 96,
+    "check": "8d77f23e",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.8.17": [
+   {
+    "start": 64,
+    "end": 71,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.98,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.8.35": [
+   {
+    "start": 30,
+    "end": 37,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.94,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.8.9": [
+   {
+    "start": 108,
+    "end": 115,
+    "check": "9ef25851",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.93,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
+   }
+  ],
+  "btu:rom.9.1": [
+   {
+    "start": 18,
+    "end": 25,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.96,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:rom.9.10": [
@@ -110659,6 +112880,22 @@
     "group": "place-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
+   }
+  ],
+  "btu:rom.9.3": [
+   {
+    "start": 38,
+    "end": 45,
+    "check": "9cf6e11b",
+    "candidates": [
+     "bpers:christus.titulus",
+     "bpers:iesus-christus"
+    ],
+    "choice": "bpers:iesus-christus",
+    "p": 0.97,
+    "group": "christus",
+    "model": "jev-1.14.0",
+    "date": "2026-11-30"
    }
   ],
   "btu:rom.9.31": [
