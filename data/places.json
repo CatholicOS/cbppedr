@@ -17749,20 +17749,13 @@
     "en": "town in the Shephelah of Judah"
    },
    "attested": [
-    "btu:ios.15.37",
-    "btu:1mac.7.40",
-    "btu:1mac.7.45"
+    "btu:ios.15.37"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "nv:btu:ios.15.37",
-    "jev:jev-1.14.0"
-   ],
-   "jev_attested": [
-    "btu:1mac.7.40",
-    "btu:1mac.7.45"
+    "nv:btu:ios.15.37"
    ]
   },
   "bplace:hadid": {
@@ -22504,6 +22497,7 @@
     "btu:dt.11.31",
     "btu:dt.12.10",
     "btu:dt.2.29",
+    "btu:dt.27.12",
     "btu:dt.27.2",
     "btu:dt.27.3",
     "btu:dt.27.4",
@@ -22591,6 +22585,7 @@
     "btu:dt.11.31",
     "btu:dt.12.10",
     "btu:dt.2.29",
+    "btu:dt.27.12",
     "btu:dt.27.2",
     "btu:dt.27.3",
     "btu:dt.27.4",
@@ -29521,8 +29516,8 @@
     "btu:is.42.11"
    ],
    "relations": [],
-   "qid": "Q5788",
-   "qid_status": "adjudicated",
+   "qid": null,
+   "qid_status": "reviewed",
    "evidence": [
     "ndeib:PETRA",
     "ndeib:SELA",

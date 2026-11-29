@@ -4185,23 +4185,6 @@
     "pt": "Pérgamo"
    }
   },
-  "bplace:petra": {
-   "image": {
-    "file": "The Treasury, Petra, Jordan5.jpg",
-    "author": "Diego Delso",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
-   },
-   "wikipedia": {
-    "la": "Petra (Iordania)",
-    "it": "Petra (Giordania)",
-    "en": "Petra",
-    "es": "Petra",
-    "fr": "Pétra",
-    "de": "Petra (Jordanien)",
-    "pt": "Petra"
-   }
-  },
   "bplace:phanuel": {
    "wikipedia": {
     "it": "Penuel",

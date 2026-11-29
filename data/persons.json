@@ -13610,8 +13610,7 @@
     "btu:gn.11.12",
     "btu:1par.1.18",
     "btu:lc.3.36",
-    "btu:gn.11.13",
-    "btu:idt.1.15"
+    "btu:gn.11.13"
    ],
    "relations": [
     {
@@ -13625,11 +13624,7 @@
    "qid": "Q457520",
    "qid_status": "auto",
    "evidence": [
-    "ndeib:ARFACSAD",
-    "jev:jev-1.14.0"
-   ],
-   "jev_attested": [
-    "btu:idt.1.15"
+    "ndeib:ARFACSAD"
    ],
    "mentioned": [
     "btu:gn.11.11"
@@ -41300,18 +41295,13 @@
     "en": "Levite descended from Asaph"
    },
    "attested": [
-    "btu:ne.11.22",
-    "btu:ne.11.15"
+    "btu:ne.11.22"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:CASABIA",
-    "jev:jev-1.14.0"
-   ],
-   "jev_attested": [
-    "btu:ne.11.15"
+    "ndeib:CASABIA"
    ]
   },
   "bpers:hasabia.azricam-pater": {
@@ -41327,13 +41317,16 @@
     "en": "Merarite, father of Azrikam"
    },
    "attested": [
-    "btu:1par.9.14"
+    "btu:1par.9.14",
+    "btu:ne.11.15"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:CASABIA"
+    "ndeib:CASABIA",
+    "reviewer:round3",
+    "nv:btu:1par.9.14"
    ]
   },
   "bpers:hasabia.helciae-caput": {
@@ -44560,6 +44553,35 @@
     "ndeib:IRA (PERSONA)"
    ]
   },
+  "bpers:hiram.artifex": {
+   "type": "person",
+   "kind": "individual",
+   "names": {
+    "la": "Hiram",
+    "it": "Chiram",
+    "en": "Hiram"
+   },
+   "description": {
+    "it": "artigiano del bronzo di Tiro, mandato dal re Chiram per gli arredi del Tempio (1 Re 7,13; 2 Cr 2,12)",
+    "en": "bronze-worker from Tyre whom King Hiram sent to make the Temple's furnishings (1 Kgs 7:13; 2 Chr 2:12)"
+   },
+   "attested": [
+    "btu:1reg.7.13",
+    "btu:1reg.7.40",
+    "btu:1reg.7.45",
+    "btu:2par.2.12",
+    "btu:2par.4.11",
+    "btu:2par.4.16"
+   ],
+   "relations": [],
+   "qid": null,
+   "qid_status": "unresolved",
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:1reg.7.13",
+    "nv:btu:2par.2.12"
+   ]
+  },
   "bpers:hiram.rex-tyri": {
    "type": "person",
    "kind": "individual",
@@ -44581,8 +44603,6 @@
     "btu:1reg.5.25",
     "btu:1reg.5.26",
     "btu:1reg.5.32",
-    "btu:1reg.7.13",
-    "btu:2par.2.12",
     "btu:2sam.5.11",
     "btu:1par.14.1",
     "btu:1reg.9.11",
@@ -44590,10 +44610,13 @@
     "btu:1reg.10.22",
     "btu:2par.9.21",
     "btu:1reg.9.27",
-    "btu:2par.4.11",
-    "btu:2par.4.16",
+    "btu:1reg.10.11",
+    "btu:1reg.9.14",
+    "btu:2par.2.10",
+    "btu:2par.2.2",
     "btu:2par.8.18",
-    "btu:2par.8.2"
+    "btu:2par.8.2",
+    "btu:2par.9.10"
    ],
    "relations": [],
    "qid": "Q467115",
@@ -44603,18 +44626,12 @@
     "jev:jev-1.14.0"
    ],
    "jev_attested": [
-    "btu:2par.4.11",
-    "btu:2par.4.16",
-    "btu:2par.8.18",
-    "btu:2par.8.2"
-   ],
-   "mentioned": [
-    "btu:1reg.7.40",
-    "btu:1reg.7.45",
-    "btu:1reg.9.14",
     "btu:1reg.10.11",
-    "btu:2par.2.2",
+    "btu:1reg.9.14",
     "btu:2par.2.10",
+    "btu:2par.2.2",
+    "btu:2par.8.18",
+    "btu:2par.8.2",
     "btu:2par.9.10"
    ]
   },
@@ -54948,7 +54965,6 @@
     "btu:lc.3.15",
     "btu:lc.4.41",
     "btu:lc.9.20",
-    "btu:mc.13.21",
     "btu:mc.15.32",
     "btu:mc.9.41",
     "btu:mt.1.17",
@@ -54957,7 +54973,6 @@
     "btu:mt.17.22",
     "btu:mt.2.4",
     "btu:mt.22.42",
-    "btu:mt.24.23",
     "btu:mt.26.68",
     "btu:rom.16.25"
    ],
@@ -55007,7 +55022,6 @@
     "btu:lc.3.15",
     "btu:lc.4.41",
     "btu:lc.9.20",
-    "btu:mc.13.21",
     "btu:mc.15.32",
     "btu:mc.9.41",
     "btu:mt.1.17",
@@ -55016,7 +55030,6 @@
     "btu:mt.17.22",
     "btu:mt.2.4",
     "btu:mt.22.42",
-    "btu:mt.24.23",
     "btu:mt.26.68",
     "btu:rom.16.25"
    ],
@@ -57913,7 +57926,6 @@
     "btu:act.3.3",
     "btu:act.3.4",
     "btu:act.4.19",
-    "btu:apc.22.8",
     "btu:lc.5.10",
     "btu:lc.8.51",
     "btu:lc.9.28",
@@ -57966,7 +57978,6 @@
     "btu:act.3.3",
     "btu:act.3.4",
     "btu:act.4.19",
-    "btu:apc.22.8",
     "btu:lc.5.10",
     "btu:lc.8.51",
     "btu:lc.9.28",
@@ -69014,16 +69025,9 @@
     "btu:gn.38.12",
     "btu:1par.2.10",
     "btu:lc.3.33",
-    "btu:2mac.13.1",
-    "btu:dt.27.12",
     "btu:ex.1.2",
-    "btu:idc.1.17",
-    "btu:idc.1.18",
-    "btu:idc.1.3",
-    "btu:idc.1.4",
     "btu:mt.1.2",
     "btu:mt.1.3",
-    "btu:nm.2.3",
     "btu:rt.4.12"
    ],
    "relations": [
@@ -69049,16 +69053,9 @@
     "jev:jev-1.14.0"
    ],
    "jev_attested": [
-    "btu:2mac.13.1",
-    "btu:dt.27.12",
     "btu:ex.1.2",
-    "btu:idc.1.17",
-    "btu:idc.1.18",
-    "btu:idc.1.3",
-    "btu:idc.1.4",
     "btu:mt.1.2",
     "btu:mt.1.3",
-    "btu:nm.2.3",
     "btu:rt.4.12"
    ],
    "mentioned": [
@@ -69169,6 +69166,10 @@
     "btu:ier.43.4",
     "btu:ier.43.5",
     "btu:ier.52.30",
+    "btu:idc.1.4",
+    "btu:idc.1.17",
+    "btu:nm.2.3",
+    "btu:dt.27.12",
     "btu:1par.12.25",
     "btu:1par.4.27",
     "btu:1par.9.3",
@@ -69216,6 +69217,8 @@
    "qid_status": "unresolved",
    "evidence": [
     "ndeib:GIUDA (AT)",
+    "reviewer:round3",
+    "nv:btu:idc.1.3",
     "jev:jev-1.14.0"
    ],
    "jev_attested": [
@@ -69447,7 +69450,45 @@
     "btu:ier.52.10",
     "btu:ier.52.27",
     "btu:ier.52.31"
-   ]
+   ],
+   "labels": {
+    "btu:idc.1.3": {
+     "as": "designation",
+     "editions": {
+      "NVBSE": "Iudas"
+     }
+    },
+    "btu:idc.1.18": {
+     "as": "designation",
+     "editions": {
+      "NVBSE": "Iudas"
+     }
+    },
+    "btu:idc.1.4": {
+     "as": "designation",
+     "editions": {
+      "NVBSE": "Iudas"
+     }
+    },
+    "btu:idc.1.17": {
+     "as": "designation",
+     "editions": {
+      "NVBSE": "Iudas"
+     }
+    },
+    "btu:nm.2.3": {
+     "as": "designation",
+     "editions": {
+      "NVBSE": "Iudas"
+     }
+    },
+    "btu:dt.27.12": {
+     "as": "designation",
+     "editions": {
+      "NVBSE": "Iudas"
+     }
+    }
+   }
   },
   "bpers:iudas-iscariotes": {
    "type": "person",
@@ -81504,24 +81545,13 @@
     "btu:gn.46.21",
     "btu:nm.26.40",
     "btu:1par.8.4",
-    "btu:1par.8.7",
-    "btu:2reg.5.11",
-    "btu:2reg.5.2",
-    "btu:2reg.5.4",
-    "btu:2reg.5.6"
+    "btu:1par.8.7"
    ],
    "relations": [],
    "qid": "Q31841835",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:NAAMAN",
-    "jev:jev-1.14.0"
-   ],
-   "jev_attested": [
-    "btu:2reg.5.11",
-    "btu:2reg.5.2",
-    "btu:2reg.5.4",
-    "btu:2reg.5.6"
+    "ndeib:NAAMAN"
    ]
   },
   "bpers:naaman.syrus": {
@@ -81537,13 +81567,28 @@
     "en": "Aramean commander healed of leprosy by Elisha"
    },
    "attested": [
-    "btu:lc.4.27"
+    "btu:lc.4.27",
+    "btu:2reg.5.1"
    ],
    "relations": [],
    "qid": "Q126778",
    "qid_status": "adjudicated",
    "evidence": [
-    "ndeib:NAAMAN"
+    "ndeib:NAAMAN",
+    "reviewer:round3",
+    "nv:btu:2reg.5.1"
+   ],
+   "mentioned": [
+    "btu:2reg.5.2",
+    "btu:2reg.5.4",
+    "btu:2reg.5.6",
+    "btu:2reg.5.9",
+    "btu:2reg.5.11",
+    "btu:2reg.5.17",
+    "btu:2reg.5.20",
+    "btu:2reg.5.21",
+    "btu:2reg.5.23",
+    "btu:2reg.5.27"
    ],
    "conjectures": [
     {
@@ -87331,20 +87376,15 @@
     "en": "Levite of the line of Kohath"
    },
    "attested": [
-    "btu:1par.6.9",
-    "btu:idt.6.21"
+    "btu:1par.6.9"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:OZIA, UZZIA",
-    "jev:jev-1.14.0"
+    "ndeib:OZIA, UZZIA"
    ],
-   "review": "uncertain",
-   "jev_attested": [
-    "btu:idt.6.21"
-   ]
+   "review": "uncertain"
   },
   "bpers:ozias.pater-athaiae": {
    "type": "person",

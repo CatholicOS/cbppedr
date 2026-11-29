@@ -8371,8 +8371,9 @@
      "start": 22,
      "end": 28,
      "check": "611608a0",
-     "entry": "bplace:hadasa.iuda",
-     "by": "jev"
+     "candidates": [
+      "bplace:hadasa.iuda"
+     ]
     },
     {
      "start": 65,
@@ -8394,8 +8395,9 @@
      "start": 41,
      "end": 47,
      "check": "611608a0",
-     "entry": "bplace:hadasa.iuda",
-     "by": "jev"
+     "candidates": [
+      "bplace:hadasa.iuda"
+     ]
     }
    ]
   },
@@ -33630,7 +33632,8 @@
      "start": 15,
      "end": 20,
      "check": "70a16eb5",
-     "entry": "bpers:hiram.rex-tyri"
+     "entry": "bpers:hiram.rex-tyri",
+     "by": "jev"
     },
     {
      "start": 45,
@@ -44136,7 +44139,7 @@
      "start": 34,
      "end": 39,
      "check": "70a16eb5",
-     "entry": "bpers:hiram.rex-tyri"
+     "entry": "bpers:hiram.artifex"
     },
     {
      "start": 43,
@@ -44295,7 +44298,7 @@
      "start": 13,
      "end": 18,
      "check": "70a16eb5",
-     "entry": "bpers:hiram.rex-tyri"
+     "entry": "bpers:hiram.artifex"
     },
     {
      "start": 76,
@@ -44340,7 +44343,7 @@
      "start": 57,
      "end": 62,
      "check": "70a16eb5",
-     "entry": "bpers:hiram.rex-tyri"
+     "entry": "bpers:hiram.artifex"
     },
     {
      "start": 68,
@@ -45227,7 +45230,8 @@
      "start": 13,
      "end": 18,
      "check": "70a16eb5",
-     "entry": "bpers:hiram.rex-tyri"
+     "entry": "bpers:hiram.rex-tyri",
+     "by": "jev"
     }
    ]
   },
@@ -61845,8 +61849,16 @@
      "start": 54,
      "end": 59,
      "check": "5cadba6a",
-     "entry": "bpers:iuda.iacob-filius",
-     "by": "jev"
+     "candidates": [
+      "bpers:iuda.iacob-filius",
+      "bpers:iuda.levita-esdrae",
+      "bpers:iuda.levita-reditus",
+      "bpers:iuda.tribus",
+      "bpers:iudas.asanae-filius",
+      "bpers:iudas.musicus",
+      "bpers:iudas.princeps-dedicationis",
+      "bplace:iuda"
+     ]
     },
     {
      "start": 78,
@@ -67325,7 +67337,8 @@
      "start": 12,
      "end": 17,
      "check": "70a16eb5",
-     "entry": "bpers:hiram.rex-tyri"
+     "entry": "bpers:hiram.rex-tyri",
+     "by": "jev"
     },
     {
      "start": 22,
@@ -67368,7 +67381,7 @@
      "start": 48,
      "end": 53,
      "check": "70a16eb5",
-     "entry": "bpers:hiram.rex-tyri"
+     "entry": "bpers:hiram.artifex"
     }
    ]
   },
@@ -67445,7 +67458,8 @@
      "start": 16,
      "end": 21,
      "check": "70a16eb5",
-     "entry": "bpers:hiram.rex-tyri"
+     "entry": "bpers:hiram.rex-tyri",
+     "by": "jev"
     },
     {
      "start": 28,
@@ -75276,8 +75290,7 @@
      "start": 12,
      "end": 17,
      "check": "70a16eb5",
-     "entry": "bpers:hiram.rex-tyri",
-     "by": "jev"
+     "entry": "bpers:hiram.artifex"
     },
     {
      "start": 77,
@@ -75300,8 +75313,7 @@
      "start": 68,
      "end": 73,
      "check": "70a16eb5",
-     "entry": "bpers:hiram.rex-tyri",
-     "by": "jev"
+     "entry": "bpers:hiram.artifex"
     }
    ]
   },
@@ -76409,7 +76421,8 @@
      "start": 13,
      "end": 18,
      "check": "70a16eb5",
-     "entry": "bpers:hiram.rex-tyri"
+     "entry": "bpers:hiram.rex-tyri",
+     "by": "jev"
     },
     {
      "start": 30,
@@ -88151,9 +88164,7 @@
      "start": 0,
      "end": 6,
      "check": "8b23710b",
-     "candidates": [
-      "bpers:naaman.beniamin-filius"
-     ]
+     "entry": "bpers:naaman.syrus"
     },
     {
      "start": 31,
@@ -88194,8 +88205,7 @@
      "start": 7,
      "end": 13,
      "check": "8b23710b",
-     "entry": "bpers:naaman.beniamin-filius",
-     "by": "jev"
+     "entry": "bpers:naaman.syrus"
     }
    ]
   },
@@ -88287,9 +88297,7 @@
      "start": 9,
      "end": 15,
      "check": "8b23710b",
-     "candidates": [
-      "bpers:naaman.beniamin-filius"
-     ]
+     "entry": "bpers:naaman.syrus"
     }
    ]
   },
@@ -88330,8 +88338,7 @@
      "start": 119,
      "end": 125,
      "check": "8b23710b",
-     "entry": "bpers:naaman.beniamin-filius",
-     "by": "jev"
+     "entry": "bpers:naaman.syrus"
     }
    ]
   },
@@ -88348,9 +88355,7 @@
      "start": 54,
      "end": 60,
      "check": "8b23710b",
-     "candidates": [
-      "bpers:naaman.beniamin-filius"
-     ]
+     "entry": "bpers:naaman.syrus"
     }
    ]
   },
@@ -88367,9 +88372,7 @@
      "start": 33,
      "end": 39,
      "check": "8b23710b",
-     "candidates": [
-      "bpers:naaman.beniamin-filius"
-     ]
+     "entry": "bpers:naaman.syrus"
     }
    ]
   },
@@ -88398,9 +88401,7 @@
      "start": 9,
      "end": 15,
      "check": "8b23710b",
-     "candidates": [
-      "bpers:naaman.beniamin-filius"
-     ]
+     "entry": "bpers:naaman.syrus"
     }
    ]
   },
@@ -88428,9 +88429,7 @@
      "start": 13,
      "end": 19,
      "check": "8b23710b",
-     "candidates": [
-      "bpers:naaman.beniamin-filius"
-     ]
+     "entry": "bpers:naaman.syrus"
     }
    ]
   },
@@ -88458,8 +88457,7 @@
      "start": 21,
      "end": 27,
      "check": "8b23710b",
-     "entry": "bpers:naaman.beniamin-filius",
-     "by": "jev"
+     "entry": "bpers:naaman.syrus"
     },
     {
      "start": 108,
@@ -88506,8 +88504,7 @@
      "start": 105,
      "end": 111,
      "check": "8b23710b",
-     "entry": "bpers:naaman.beniamin-filius",
-     "by": "jev"
+     "entry": "bpers:naaman.syrus"
     }
    ]
   },
@@ -88561,9 +88558,7 @@
      "start": 11,
      "end": 17,
      "check": "8b23710b",
-     "candidates": [
-      "bpers:naaman.beniamin-filius"
-     ]
+     "entry": "bpers:naaman.syrus"
     },
     {
      "start": 66,
@@ -116347,8 +116342,13 @@
      "start": 7,
      "end": 14,
      "check": "e4c19351",
-     "entry": "bpers:ioannes.apostolus",
-     "by": "jev"
+     "candidates": [
+      "bpers:ioannes-baptista",
+      "bpers:ioannes-marcus",
+      "bpers:ioannes.apostolus",
+      "bpers:ioannes.de-genere-sacerdotali",
+      "bpers:marcus"
+     ]
     }
    ]
   },
@@ -123252,9 +123252,8 @@
      "start": 58,
      "end": 65,
      "check": "ff2c2d40",
-     "candidates": [
-      "bplace:iordanis"
-     ]
+     "entry": "bplace:iordanis",
+     "by": "jev"
     },
     {
      "start": 78,
@@ -123272,8 +123271,7 @@
      "start": 92,
      "end": 97,
      "check": "2d36c823",
-     "entry": "bpers:iuda.iacob-filius",
-     "by": "jev"
+     "entry": "bpers:iuda.tribus"
     },
     {
      "start": 99,
@@ -172600,8 +172598,7 @@
      "start": 12,
      "end": 17,
      "check": "2d36c823",
-     "entry": "bpers:iuda.iacob-filius",
-     "by": "jev"
+     "entry": "bpers:iuda.tribus"
     },
     {
      "start": 161,
@@ -172618,8 +172615,7 @@
      "start": 9,
      "end": 14,
      "check": "2d36c823",
-     "entry": "bpers:iuda.iacob-filius",
-     "by": "jev"
+     "entry": "bpers:iuda.tribus"
     },
     {
      "start": 15,
@@ -172884,8 +172880,7 @@
      "start": 7,
      "end": 12,
      "check": "2d36c823",
-     "entry": "bpers:iuda.iacob-filius",
-     "by": "jev"
+     "entry": "bpers:iuda.tribus"
     },
     {
      "start": 13,
@@ -173094,8 +173089,7 @@
      "start": 12,
      "end": 17,
      "check": "2d36c823",
-     "entry": "bpers:iuda.iacob-filius",
-     "by": "jev"
+     "entry": "bpers:iuda.tribus"
     },
     {
      "start": 99,
@@ -182474,8 +182468,9 @@
      "start": 9,
      "end": 17,
      "check": "ac8b75dd",
-     "entry": "bpers:arphaxad.sem-filius",
-     "by": "jev"
+     "candidates": [
+      "bpers:arphaxad.sem-filius"
+     ]
     }
    ]
   },
@@ -184587,8 +184582,13 @@
      "start": 16,
      "end": 21,
      "check": "2b391ac8",
-     "entry": "bpers:ozias.caathita",
-     "by": "jev"
+     "candidates": [
+      "bpers:ozias.caathita",
+      "bpers:ozias.pater-athaiae",
+      "bpers:ozias.pater-ionathan",
+      "bpers:ozias.rex-iuda",
+      "bpers:ozias.sacerdos-harim"
+     ]
     },
     {
      "start": 96,
@@ -235744,8 +235744,9 @@
      "start": 46,
      "end": 54,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "candidates": [
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -242391,8 +242392,9 @@
      "start": 38,
      "end": 46,
      "check": "135ecc54",
-     "entry": "bpers:iesus-christus",
-     "by": "jev"
+     "candidates": [
+      "bpers:iesus-christus"
+     ]
     }
    ]
   },
@@ -245841,8 +245843,7 @@
      "start": 58,
      "end": 65,
      "check": "6e9984b4",
-     "entry": "bpers:hasabia.asaph",
-     "by": "jev"
+     "entry": "bpers:hasabia.azricam-pater"
     },
     {
      "start": 73,
@@ -255886,8 +255887,7 @@
      "start": 12,
      "end": 17,
      "check": "2d36c823",
-     "entry": "bpers:iuda.iacob-filius",
-     "by": "jev"
+     "entry": "bpers:iuda.tribus"
     },
     {
      "start": 90,

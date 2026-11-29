@@ -3085,36 +3085,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:1mac.7.40": [
-   {
-    "start": 22,
-    "end": 28,
-    "check": "611608a0",
-    "candidates": [
-     "bplace:hadasa.iuda"
-    ],
-    "choice": "bplace:hadasa.iuda",
-    "p": 0.99,
-    "group": "place-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:1mac.7.45": [
-   {
-    "start": 41,
-    "end": 47,
-    "check": "611608a0",
-    "candidates": [
-     "bplace:hadasa.iuda"
-    ],
-    "choice": "bplace:hadasa.iuda",
-    "p": 0.99,
-    "group": "place-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:1mac.7.5": [
    {
     "start": 43,
@@ -12433,6 +12403,26 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:1reg.10.11": [
+   {
+    "start": 15,
+    "end": 20,
+    "check": "70a16eb5",
+    "candidates": [
+     "bpers:hira.filius-acces",
+     "bpers:hira.iairites",
+     "bpers:hira.iethrites",
+     "bpers:hiram.artifex",
+     "bpers:hiram.rex-tyri",
+     "bpers:hiras"
+    ],
+    "choice": "bpers:hiram.rex-tyri",
+    "p": 0.99,
+    "group": "persons-several",
+    "model": "jev-1.14.0",
+    "date": "2026-11-29"
+   }
+  ],
   "btu:1reg.10.15": [
    {
     "start": 95,
@@ -16036,6 +16026,26 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:1reg.9.14": [
+   {
+    "start": 13,
+    "end": 18,
+    "check": "70a16eb5",
+    "candidates": [
+     "bpers:hira.filius-acces",
+     "bpers:hira.iairites",
+     "bpers:hira.iethrites",
+     "bpers:hiram.artifex",
+     "bpers:hiram.rex-tyri",
+     "bpers:hiras"
+    ],
+    "choice": "bpers:hiram.rex-tyri",
+    "p": 1.0,
+    "group": "persons-several",
+    "model": "jev-1.14.0",
+    "date": "2026-11-29"
+   }
+  ],
   "btu:1reg.9.18": [
    {
     "start": 14,
@@ -19303,26 +19313,6 @@
   ],
   "btu:2mac.13.1": [
    {
-    "start": 54,
-    "end": 59,
-    "check": "5cadba6a",
-    "candidates": [
-     "bpers:iuda.iacob-filius",
-     "bpers:iuda.levita-esdrae",
-     "bpers:iuda.levita-reditus",
-     "bpers:iuda.tribus",
-     "bpers:iudas.asanae-filius",
-     "bpers:iudas.musicus",
-     "bpers:iudas.princeps-dedicationis",
-     "bplace:iuda"
-    ],
-    "choice": "bpers:iuda.iacob-filius",
-    "p": 0.99,
-    "group": "person+place",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   },
-   {
     "start": 130,
     "end": 137,
     "check": "c78c9e72",
@@ -21400,6 +21390,26 @@
     "date": "2026-11-29"
    }
   ],
+  "btu:2par.2.10": [
+   {
+    "start": 12,
+    "end": 17,
+    "check": "70a16eb5",
+    "candidates": [
+     "bpers:hira.filius-acces",
+     "bpers:hira.iairites",
+     "bpers:hira.iethrites",
+     "bpers:hiram.artifex",
+     "bpers:hiram.rex-tyri",
+     "bpers:hiras"
+    ],
+    "choice": "bpers:hiram.rex-tyri",
+    "p": 0.98,
+    "group": "persons-several",
+    "model": "jev-1.14.0",
+    "date": "2026-11-29"
+   }
+  ],
   "btu:2par.2.13": [
    {
     "start": 28,
@@ -21446,6 +21456,26 @@
     "choice": "bplace:israel.terra",
     "p": 0.98,
     "group": "person+place",
+    "model": "jev-1.14.0",
+    "date": "2026-11-29"
+   }
+  ],
+  "btu:2par.2.2": [
+   {
+    "start": 16,
+    "end": 21,
+    "check": "70a16eb5",
+    "candidates": [
+     "bpers:hira.filius-acces",
+     "bpers:hira.iairites",
+     "bpers:hira.iethrites",
+     "bpers:hiram.artifex",
+     "bpers:hiram.rex-tyri",
+     "bpers:hiras"
+    ],
+    "choice": "bpers:hiram.rex-tyri",
+    "p": 0.98,
+    "group": "persons-several",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -25242,44 +25272,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:2par.4.11": [
-   {
-    "start": 12,
-    "end": 17,
-    "check": "70a16eb5",
-    "candidates": [
-     "bpers:hira.filius-acces",
-     "bpers:hira.iairites",
-     "bpers:hira.iethrites",
-     "bpers:hiram.rex-tyri",
-     "bpers:hiras"
-    ],
-    "choice": "bpers:hiram.rex-tyri",
-    "p": 1.0,
-    "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:2par.4.16": [
-   {
-    "start": 68,
-    "end": 73,
-    "check": "70a16eb5",
-    "candidates": [
-     "bpers:hira.filius-acces",
-     "bpers:hira.iairites",
-     "bpers:hira.iethrites",
-     "bpers:hiram.rex-tyri",
-     "bpers:hiras"
-    ],
-    "choice": "bpers:hiram.rex-tyri",
-    "p": 0.93,
-    "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:2par.4.17": [
    {
     "start": 58,
@@ -25840,11 +25832,12 @@
      "bpers:hira.filius-acces",
      "bpers:hira.iairites",
      "bpers:hira.iethrites",
+     "bpers:hiram.artifex",
      "bpers:hiram.rex-tyri",
      "bpers:hiras"
     ],
     "choice": "bpers:hiram.rex-tyri",
-    "p": 1.0,
+    "p": 0.98,
     "group": "persons-several",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
@@ -25859,11 +25852,12 @@
      "bpers:hira.filius-acces",
      "bpers:hira.iairites",
      "bpers:hira.iethrites",
+     "bpers:hiram.artifex",
      "bpers:hiram.rex-tyri",
      "bpers:hiras"
     ],
     "choice": "bpers:hiram.rex-tyri",
-    "p": 1.0,
+    "p": 0.99,
     "group": "persons-several",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
@@ -25987,6 +25981,26 @@
     "choice": "bpers:israel.populus",
     "p": 1.0,
     "group": "person+place",
+    "model": "jev-1.14.0",
+    "date": "2026-11-29"
+   }
+  ],
+  "btu:2par.9.10": [
+   {
+    "start": 13,
+    "end": 18,
+    "check": "70a16eb5",
+    "candidates": [
+     "bpers:hira.filius-acces",
+     "bpers:hira.iairites",
+     "bpers:hira.iethrites",
+     "bpers:hiram.artifex",
+     "bpers:hiram.rex-tyri",
+     "bpers:hiras"
+    ],
+    "choice": "bpers:hiram.rex-tyri",
+    "p": 0.96,
+    "group": "persons-several",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -30722,21 +30736,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:2reg.5.11": [
-   {
-    "start": 7,
-    "end": 13,
-    "check": "8b23710b",
-    "candidates": [
-     "bpers:naaman.beniamin-filius"
-    ],
-    "choice": "bpers:naaman.beniamin-filius",
-    "p": 0.92,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:2reg.5.14": [
    {
     "start": 28,
@@ -30766,19 +30765,6 @@
     "group": "person+place",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
-   },
-   {
-    "start": 119,
-    "end": 125,
-    "check": "8b23710b",
-    "candidates": [
-     "bpers:naaman.beniamin-filius"
-    ],
-    "choice": "bpers:naaman.beniamin-filius",
-    "p": 0.97,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
    }
   ],
   "btu:2reg.5.22": [
@@ -30801,19 +30787,6 @@
   ],
   "btu:2reg.5.4": [
    {
-    "start": 21,
-    "end": 27,
-    "check": "8b23710b",
-    "candidates": [
-     "bpers:naaman.beniamin-filius"
-    ],
-    "choice": "bpers:naaman.beniamin-filius",
-    "p": 0.91,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   },
-   {
     "start": 108,
     "end": 114,
     "check": "3552ac0c",
@@ -30824,21 +30797,6 @@
     "choice": "bplace:israel.terra",
     "p": 0.98,
     "group": "person+place",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:2reg.5.6": [
-   {
-    "start": 105,
-    "end": 111,
-    "check": "8b23710b",
-    "candidates": [
-     "bpers:naaman.beniamin-filius"
-    ],
-    "choice": "bpers:naaman.beniamin-filius",
-    "p": 0.91,
-    "group": "person-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -41496,25 +41454,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:apc.22.8": [
-   {
-    "start": 7,
-    "end": 14,
-    "check": "e4c19351",
-    "candidates": [
-     "bpers:ioannes-baptista",
-     "bpers:ioannes-marcus",
-     "bpers:ioannes.apostolus",
-     "bpers:ioannes.de-genere-sacerdotali",
-     "bpers:marcus"
-    ],
-    "choice": "bpers:ioannes.apostolus",
-    "p": 0.99,
-    "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:apc.5.5": [
    {
     "start": 73,
@@ -46226,18 +46165,15 @@
   ],
   "btu:dt.27.12": [
    {
-    "start": 92,
-    "end": 97,
-    "check": "2d36c823",
+    "start": 58,
+    "end": 65,
+    "check": "ff2c2d40",
     "candidates": [
-     "bpers:iuda.iacob-filius",
-     "bpers:iudas.asanae-filius",
-     "bpers:iudas.musicus",
-     "bpers:iudas.princeps-dedicationis"
+     "bplace:iordanis"
     ],
-    "choice": "bpers:iuda.iacob-filius",
-    "p": 0.97,
-    "group": "persons-several",
+    "choice": "bplace:iordanis",
+    "p": 0.99,
+    "group": "place-one",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    },
@@ -64038,42 +63974,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:idc.1.17": [
-   {
-    "start": 12,
-    "end": 17,
-    "check": "2d36c823",
-    "candidates": [
-     "bpers:iuda.iacob-filius",
-     "bpers:iudas.asanae-filius",
-     "bpers:iudas.musicus",
-     "bpers:iudas.princeps-dedicationis"
-    ],
-    "choice": "bpers:iuda.iacob-filius",
-    "p": 0.97,
-    "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:idc.1.18": [
-   {
-    "start": 9,
-    "end": 14,
-    "check": "2d36c823",
-    "candidates": [
-     "bpers:iuda.iacob-filius",
-     "bpers:iudas.asanae-filius",
-     "bpers:iudas.musicus",
-     "bpers:iudas.princeps-dedicationis"
-    ],
-    "choice": "bpers:iuda.iacob-filius",
-    "p": 0.95,
-    "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:idc.1.20": [
    {
     "start": 12,
@@ -64200,24 +64100,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:idc.1.3": [
-   {
-    "start": 7,
-    "end": 12,
-    "check": "2d36c823",
-    "candidates": [
-     "bpers:iuda.iacob-filius",
-     "bpers:iudas.asanae-filius",
-     "bpers:iudas.musicus",
-     "bpers:iudas.princeps-dedicationis"
-    ],
-    "choice": "bpers:iuda.iacob-filius",
-    "p": 1.0,
-    "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:idc.1.31": [
    {
     "start": 0,
@@ -64294,24 +64176,6 @@
     "choice": "bpers:nephthali.tribus",
     "p": 0.98,
     "group": "person+place",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:idc.1.4": [
-   {
-    "start": 12,
-    "end": 17,
-    "check": "2d36c823",
-    "candidates": [
-     "bpers:iuda.iacob-filius",
-     "bpers:iudas.asanae-filius",
-     "bpers:iudas.musicus",
-     "bpers:iudas.princeps-dedicationis"
-    ],
-    "choice": "bpers:iuda.iacob-filius",
-    "p": 0.95,
-    "group": "persons-several",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -69384,21 +69248,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:idt.1.15": [
-   {
-    "start": 9,
-    "end": 17,
-    "check": "ac8b75dd",
-    "candidates": [
-     "bpers:arphaxad.sem-filius"
-    ],
-    "choice": "bpers:arphaxad.sem-filius",
-    "p": 0.9,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:idt.1.5": [
    {
     "start": 36,
@@ -71019,25 +70868,6 @@
     "choice": "bpers:nabuchodonosor",
     "p": 1.0,
     "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:idt.6.21": [
-   {
-    "start": 16,
-    "end": 21,
-    "check": "2b391ac8",
-    "candidates": [
-     "bpers:ozias.caathita",
-     "bpers:ozias.pater-athaiae",
-     "bpers:ozias.pater-ionathan",
-     "bpers:ozias.rex-iuda",
-     "bpers:ozias.sacerdos-harim"
-    ],
-    "choice": "bpers:ozias.caathita",
-    "p": 0.9,
-    "group": "persons-several",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -95460,21 +95290,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:mc.13.21": [
-   {
-    "start": 46,
-    "end": 54,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.94,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:mc.13.3": [
    {
     "start": 98,
@@ -97893,21 +97708,6 @@
     "date": "2026-11-29"
    }
   ],
-  "btu:mt.24.23": [
-   {
-    "start": 38,
-    "end": 46,
-    "check": "135ecc54",
-    "candidates": [
-     "bpers:iesus-christus"
-    ],
-    "choice": "bpers:iesus-christus",
-    "p": 0.93,
-    "group": "person-one",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
   "btu:mt.24.37": [
    {
     "start": 16,
@@ -98664,30 +98464,6 @@
     "choice": "bpers:israel.populus",
     "p": 1.0,
     "group": "person+place",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   }
-  ],
-  "btu:ne.11.15": [
-   {
-    "start": 58,
-    "end": 65,
-    "check": "6e9984b4",
-    "candidates": [
-     "bpers:hasabia.asaph",
-     "bpers:hasabia.azricam-pater",
-     "bpers:hasabia.helciae-caput",
-     "bpers:hasabia.merari",
-     "bpers:hasabias.camuel-filius",
-     "bpers:hasabias.ceilae-princeps",
-     "bpers:hasabias.esdrae-socius",
-     "bpers:hasabias.hebronites",
-     "bpers:hasabias.idithun-filius",
-     "bpers:hasabias.iosiae-tempore"
-    ],
-    "choice": "bpers:hasabia.asaph",
-    "p": 0.92,
-    "group": "persons-several",
     "model": "jev-1.14.0",
     "date": "2026-11-29"
    }
@@ -101937,22 +101713,6 @@
    }
   ],
   "btu:nm.2.3": [
-   {
-    "start": 12,
-    "end": 17,
-    "check": "2d36c823",
-    "candidates": [
-     "bpers:iuda.iacob-filius",
-     "bpers:iudas.asanae-filius",
-     "bpers:iudas.musicus",
-     "bpers:iudas.princeps-dedicationis"
-    ],
-    "choice": "bpers:iuda.iacob-filius",
-    "p": 0.94,
-    "group": "persons-several",
-    "model": "jev-1.14.0",
-    "date": "2026-11-29"
-   },
    {
     "start": 105,
     "end": 113,

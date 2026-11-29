@@ -56059,8 +56059,8 @@
    ]
   },
   "bplace:petra": {
-   "qid": "Q5788",
-   "status": "adjudicated",
+   "qid": null,
+   "status": "reviewed",
    "candidates": [
     "Q5788",
     "Q611123",
@@ -56072,9 +56072,7 @@
     "Q4818121",
     "Q52063072",
     "Q2449370"
-   ],
-   "by": "jev-1.14.0",
-   "p_same": 0.93
+   ]
   },
   "bplace:petra-dividens": {
    "qid": null,

@@ -3594,7 +3594,9 @@
    "btu:1reg.9.10",
    "btu:1reg.9.26",
    "btu:1reg.9.28",
-   "btu:2par.8.17"
+   "btu:2par.8.17",
+   "btu:1reg.7.13",
+   "btu:2par.2.12"
   ],
   "bpers:hobab": [
    "btu:ex.2.18",
