@@ -318,7 +318,9 @@ class JevMentionsTest(MentionsTest):
 
     def test_every_malformed_field_is_reported_not_raised(self):
         from validate import jev_problems
-        cut = {"person+place": 0.95, "persons-several": 0.9, "places-several": 0.99, "person-one": 0.9, "place-one": 0.99}
+        cut = {"person+place": 0.95, "persons-several": 0.9, "places-several": 0.99, "person-one": 0.9, "place-one": 0.99,
+               "christus": 0.9}
+        self.assertEqual(jev_problems({"cutoffs": cut, "units": {"btu:gn.29.34": [self.d()]}}, self.IDS, self.UNITS), [])
         bad = [[], {}, [1], {"a": 1}, True]  # unhashable, or the wrong type
         fields = ("start", "end", "check", "candidates", "choice", "p", "group", "model", "date")
         for field in fields:
