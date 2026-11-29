@@ -145,6 +145,10 @@ class EvidenceTest(unittest.TestCase):
     def test_no_evidence(self):
         self.assertEqual(len(self.run_p([])), 1)
 
+    def test_jev_evidence(self):
+        self.assertEqual(self.run_p(["jev:jev-1.14.0", "nv:btu:gn.29.34"]), [])
+        self.assertEqual(len(self.run_p(["jev:Not A Model"])), 1)
+
     def test_reviewer_and_listed_publication_evidence(self):
         # a maintainer's identification: the reviewer's round and a published Catholic source
         sources = {"reviewer": {}, "pub": {}, "pub:catechismus-1997": {"title": "x", "authority": "authoritative"}}
@@ -273,6 +277,31 @@ class MentionsStrictShapeTest(MentionsTest):
         self.assertTrue(mention_docs_problems({"edition": "NVBSE", "units": []}, ok, self.IDS, self.UNITS))
 
 
+class JevMentionsTest(MentionsTest):
+    def d(self, **kw):
+        d = {"start": 0, "end": 4, "check": "0123abcd", "choice": "bpers:levi", "candidates": ["bpers:levi", "bplace:roma"],
+             "p": 0.97, "group": "person+place", "model": "jev-1.14.0", "date": "2026-11-29"}
+        d.update(kw)
+        return d
+
+    def test_jev_file(self):
+        from validate import jev_problems
+        ok = {"$comment": "x", "units": {"btu:gn.29.34": [self.d(), self.d(start=5, end=9, choice=None)]}}
+        self.assertEqual(jev_problems(ok, self.IDS, self.UNITS), [])
+        bad = {"units": {"btu:gn.99.1": [self.d(choice="bpers:nemo"), self.d(p=2, group="x", date="29/11", check="xyz")]}}
+        p = jev_problems(bad, self.IDS, self.UNITS)
+        self.assertEqual(len(p), 6, p)
+        self.assertTrue(jev_problems([], self.IDS, self.UNITS))
+
+    def test_by_jev_only_on_a_settled_mention(self):
+        self.assertEqual(self.check(self.doc(self.m(by="jev"))), [])
+        self.assertTrue(self.check(self.doc(self.m(by="reviewer"))))
+        m = self.m(by="jev")
+        m.pop("entry")
+        m["candidates"] = ["bpers:levi"]
+        self.assertTrue(self.check(self.doc(m)))
+
+
 class MentionsKeyTextTest(unittest.TestCase):
     def test_text_in_any_property_name_refused(self):
         from validate import mention_text_problems
@@ -299,6 +328,15 @@ class MentionedFieldTest(unittest.TestCase):
         self.assertTrue(self.check(["btu:gn.99.99"]))
         self.assertTrue(self.check(["btu:gn.29.34"]))
         self.assertTrue(self.check(["btu:gn.1.1", "btu:gn.1.1"]))
+
+    def test_jev_attested_subset_with_evidence(self):
+        from validate import problems
+        def run(**kw):
+            e = person(**kw)
+            return problems({"persons": cat({"bpers:levi.iacob-filius": e}), "places": cat({}), "events": cat({})})
+        self.assertEqual(run(jev_attested=["btu:gn.29.34"], evidence=["ndeib:LEVI#1", "jev:jev-1.14.0"]), [])
+        self.assertTrue(run(jev_attested=["btu:gn.29.34"]))
+        self.assertTrue(run(jev_attested=["btu:gn.1.1"], evidence=["jev:jev-1.14.0"]))
 
     def test_malformed_mentioned_is_a_problem_not_an_error(self):
         for bad in ([["btu:gn.1.1"]], 5, "btu:gn.1.1", [1]):

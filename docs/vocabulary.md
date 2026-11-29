@@ -105,6 +105,7 @@ Locations, never text.
 | `ndeib:` | a sense of the *Nuovo Dizionario Enciclopedico Illustrato della Bibbia* (Piemme 2005) | `ndeib:FILIPPO#1`; a headword without numbered senses has no `#` (`ndeib:IS-BAAL`); `~n` numbers a repeated headword |
 | `bj:herodian-tree` | the Jerusalem Bible's Hasmonean and Herodian family tree | `bj:herodian-tree` |
 | `bj:note:`, `bj:intro:` | a note or a book introduction of the Jerusalem Bible that states the fact (an identity the text implies but does not state) | `bj:note:At.12,12#p2648` (John Mark is the Mark of Col 4:10, Phlm 24, 2 Tim 4:11, 1 Pet 5:13) |
+| `jev:` | a verse that Jev, TypeSafe's decision model, settled among a mention's candidates (see *Settled by Jev*) | `jev:jev-1.14.0` |
 
 STEPBible's TIPNR may point to a verse or an identity, but is never itself evidence.
 
@@ -156,6 +157,17 @@ A source is **authoritative** when it is Catholic biblical scholarship or a Cath
 | `reviewed` | set by a person |
 | `adjudicated` | chosen among the candidates by a System One model (TypeSafe's Jev; `by` and `p_same` in `qids.json`), comparing our entry's names, relatives and verses with each item's Wikidata facts; accepted only when one candidate is judged the same with probability 0.8 or more and every other below 0.2, and checked on review |
 | `unresolved` | no item accepted; `candidates` in `data/curated/qids.json` are kept for review, `rejected` lists items judged wrong |
+
+## Settled by Jev
+
+A mention the matcher left under review can be settled by Jev, TypeSafe's calibrated decision model. Jev reads the verse in five editions (NVBSE, CEI2008, NABRE, VGCL, DRB), the editions' footnotes on it, the verses around it, and the candidates' names, descriptions, relations and nearby attestations. It then picks one candidate or "none" (a common word, or someone or somewhere not in the catalog).
+
+Only an answer whose probability reaches the cutoff measured for its group counts. The cutoffs were set so that the error stays at or below about 1% on a gold set. Such an answer is recorded in `data/curated/jev_mentions.json`:
+
+- **An entry:** the mention is settled with `"by": "jev"`, and the verse joins the entry's `attested`, with evidence `jev:<model>`; the entry's `jev_attested` lists these verses.
+- **"None":** the mention is removed.
+
+A reviewer always wins. A curated unit (`nvbse_curated.json`), a curated attestation (`entries.json`), a reviewed removal (`unattested.json`) or a conjecture that leaves the identity open overrules a Jev decision, and the matcher then drops the decision and reports it. A decision whose span or check no longer matches the text is dropped too. `scripts/jev_report.py` lists the Jev decisions by entry or by book, for re-review.
 
 ## Other markers
 

@@ -470,6 +470,60 @@ class ExtractTest(unittest.TestCase):
         self.assertIn("sin", words)
         self.assertTrue(all(w == w.lower() and " " not in w for w in words))
 
+    def jev_run(self, text, decisions, persons, key="gn_1_1", removed=None):
+        forms = {"bpers:a": ["Zacharias"], "bpers:b": ["Zacharias"]}
+        unit = "btu:" + key.replace("_", ".")
+        body, report = extract(texts(**{key: text}), forms, catalogs(persons), frozenset(), None, removed, None,
+                               frozenset(), {unit: decisions})
+        u = body["units"].get(unit)
+        return (u["mentions"] if u else []), report
+
+    def decision(self, choice, check_=None, start=5, end=14):
+        return {"start": start, "end": end, "check": check_ or check("Zacharias"), "choice": choice,
+                "candidates": ["bpers:a", "bpers:b"], "p": 0.99, "group": "persons-several",
+                "model": "jev-1.14.0", "date": "2026-11-29"}
+
+    def test_jev_settles_a_mention_under_review(self):
+        persons = {"bpers:a": person("btu:ex.1.1"), "bpers:b": person("btu:ex.2.1")}
+        mentions, report = self.jev_run("Fuit Zacharias", [self.decision("bpers:b")], persons)
+        self.assertEqual(mentions, [{"start": 5, "end": 14, "check": check("Zacharias"), "entry": "bpers:b", "by": "jev"}])
+        self.assertEqual(report["counts"]["jev_settled"], 1)
+
+    def test_jev_none_removes_the_mention(self):
+        persons = {"bpers:a": person("btu:ex.1.1"), "bpers:b": person("btu:ex.2.1")}
+        mentions, report = self.jev_run("Fuit Zacharias", [self.decision(None)], persons)
+        self.assertEqual(mentions, [])
+        self.assertEqual(report["counts"]["jev_none"], 1)
+
+    def test_stale_jev_decision_is_dropped_and_reported(self):
+        persons = {"bpers:a": person("btu:ex.1.1"), "bpers:b": person("btu:ex.2.1")}
+        mentions, report = self.jev_run("Fuit Zacharias", [self.decision("bpers:b", check_="00000000"),
+                                                            self.decision("bpers:a", start=0, end=4)], persons)
+        self.assertEqual(mentions[0]["candidates"], ["bpers:a", "bpers:b"])
+        self.assertEqual(sorted(d["why"] for d in report["jev_dropped"]), ["check", "span"])
+
+    def test_jev_attestation_is_discounted_and_a_reviewers_wins(self):
+        # the catalog attests b in the unit because Jev settled it (jev_attested): the decision still applies
+        persons = {"bpers:a": person("btu:ex.1.1"), "bpers:b": dict(person("btu:gn.1.1"), jev_attested=["btu:gn.1.1"])}
+        mentions, _ = self.jev_run("Fuit Zacharias", [self.decision("bpers:b")], persons)
+        self.assertEqual(mentions[0].get("by"), "jev")
+        # a's attestation of the unit is a reviewer's or a source's: the mention settles to a, the decision is dropped
+        persons = {"bpers:a": person("btu:gn.1.1"), "bpers:b": person("btu:ex.2.1")}
+        mentions, report = self.jev_run("Fuit Zacharias", [self.decision("bpers:b")], persons)
+        self.assertEqual(mentions[0], {"start": 5, "end": 14, "check": check("Zacharias"), "entry": "bpers:a"})
+        self.assertEqual(report["jev_dropped"][0]["why"], "settled")
+        # a review removed the unit from the chosen entry: dropped
+        persons = {"bpers:a": person("btu:ex.1.1"), "bpers:b": person("btu:ex.2.1")}
+        mentions, report = self.jev_run("Fuit Zacharias", [self.decision("bpers:b")], persons,
+                                        removed={"bpers:b": ["btu:gn.1.1"]})
+        self.assertIn("candidates", mentions[0])
+        self.assertEqual(report["jev_dropped"][0]["why"], "removed")
+        # a conjecture leaves the question open: dropped
+        persons = {"bpers:a": person("btu:ex.1.1"),
+                   "bpers:b": dict(person("btu:ex.2.1"), conjectures=[{"rel": "possibly_attested_at", "unit": "btu:gn.1.1"}])}
+        mentions, report = self.jev_run("Fuit Zacharias", [self.decision("bpers:b")], persons)
+        self.assertEqual(report["jev_dropped"][0]["why"], "conjecture")
+
     def test_esther_book_is_est(self):
         persons = {"bpers:aman": person("btu:est.3.1")}
         body, _ = extract(texts(est_3_2__GREEK="Aman"), {"bpers:aman": ["Aman"]}, catalogs(persons), frozenset())

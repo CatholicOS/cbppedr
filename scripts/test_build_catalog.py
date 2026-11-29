@@ -279,6 +279,20 @@ class MentionedTest(unittest.TestCase):
         e = self.run_build(m, removed={self.PH: ["btu:mc.6.17"]})
         self.assertEqual(e["mentioned"], ["btu:nm.33.20"])
 
+    def test_jev_settled_mention_joins_attested_with_jev_evidence(self):
+        m = self.units(**{"btu:mc.6.17": [self.mention(entry=self.PH, by="jev")], "btu:mt.2.1": [self.mention(entry=self.PH)]})
+        jev = {"btu:mc.6.17": [{"start": 0, "end": 4, "check": "0123abcd", "choice": self.PH, "model": "jev-1.14.0"}]}
+        out = build(DECISIONS, UNITS, tree={}, mentions=m, unit_order=self.ORDER, jev=jev)
+        e = out["persons"]["entries"][self.PH]
+        self.assertIn("btu:mc.6.17", e["attested"])
+        self.assertIn("jev:jev-1.14.0", e["evidence"])
+        self.assertEqual(e["jev_attested"], ["btu:mc.6.17"])
+        self.assertEqual(e["mentioned"], ["btu:mt.2.1"])
+        # a review removal wins over Jev
+        out = build(DECISIONS, UNITS, tree={}, mentions=m, unit_order=self.ORDER, jev=jev,
+                    removed={self.PH: ["btu:mc.6.17"]})
+        self.assertNotIn("btu:mc.6.17", out["persons"]["entries"][self.PH]["attested"])
+
     def test_mentions_need_a_complete_unit_order(self):
         m = self.units(**{"btu:mc.6.17": [self.mention(entry=self.PH)], "btu:mt.2.1": [self.mention(entry=self.PH)]})
         with self.assertRaisesRegex(ValueError, "unit_order"):

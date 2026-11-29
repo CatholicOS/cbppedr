@@ -57,7 +57,7 @@ def _evidence_ok(ev: str, sources: dict[str, dict] | None) -> bool:
     """A location (ndeib:, bj:, nv:), or a reviewer's round (reviewer:round2) or a publication listed in
     sources.json with its authority (pub:catechismus-1997#391): a reviewed identification's sources.
     Without `sources`, a publication is checked for its form only."""
-    if EVIDENCE.match(ev) or LOCATOR["reviewer"].match(ev):
+    if EVIDENCE.match(ev) or LOCATOR["reviewer"].match(ev) or re.fullmatch(r"jev:[a-z0-9.-]+", ev):
         return True
     if not LOCATOR["pub"].match(ev):
         return False
@@ -105,6 +105,11 @@ def problems(catalogs: dict[str, dict], sources: dict[str, dict] | None = None) 
                         out.append(f"{eid}: label {u} unknown edition {ed}")
                     if not isinstance(text, str) or not text.strip() or len(text.split()) > 6:
                         out.append(f"{eid}: label {u} {ed} empty, not text, or longer than six words")
+            jev_att = e.get("jev_attested", [])
+            if not isinstance(jev_att, list) or not set(jev_att) <= set(e.get("attested", [])) or len(set(jev_att)) != len(jev_att):
+                out.append(f"{eid}: jev_attested must be distinct units of attested")
+            elif jev_att and not any(str(ev).startswith("jev:") for ev in e.get("evidence", [])):
+                out.append(f"{eid}: jev_attested without jev: evidence")
             mentioned = e.get("mentioned", [])
             if not isinstance(mentioned, list) or not all(isinstance(u, str) for u in mentioned):
                 out.append(f"{eid}: mentioned is not a list of unit keys")
@@ -250,7 +255,9 @@ HEX8 = re.compile(r"[0-9a-f]{8}")
 UNIT_KEY = re.compile(r"^(btu:\S+?)(@(?:GREEK|HEBREW))?$")
 TOP_KEYS = frozenset({"$comment", "edition", "units"})
 UNIT_KEYS = frozenset({"hash", "mentions"})
-MENTION_KEYS = frozenset({"start", "end", "check", "entry", "candidates"})
+MENTION_KEYS = frozenset({"start", "end", "check", "entry", "candidates", "by"})
+JEV_GROUPS = frozenset({"person+place", "persons-several", "places-several", "person-one", "place-one"})
+JEV_KEYS = frozenset({"start", "end", "check", "choice", "candidates", "p", "group", "model", "date"})
 
 
 def _unit_key_ok(key: str, units: set[str] | frozenset[str]) -> bool:
@@ -290,7 +297,55 @@ def _mention_problems(where: str, m: object, ids: set[str]) -> list[str]:
         out.append(f"{where}: needs entry or candidates, not both nor neither")
     else:
         out += _id_problems(where, m, ids)
+    if "by" in m and (m["by"] != "jev" or "entry" not in m):
+        out.append(f"{where}: by is only \"jev\", on a settled mention")
     return out + _unknown_keys(where, m, MENTION_KEYS)
+
+
+def _jev_decision_problems(where: str, d: object, ids: set[str]) -> list[str]:
+    if not isinstance(d, dict):
+        return [f"{where}: decision malformed"]
+    out = _unknown_keys(where, d, JEV_KEYS)
+    s, e = d.get("start"), d.get("end")
+    if not (isinstance(s, int) and isinstance(e, int) and not isinstance(s, bool) and not isinstance(e, bool)
+            and 0 <= s < e):
+        out.append(f"{where}: span {s}-{e} (need 0 <= start < end)")
+    if not isinstance(d.get("check"), str) or not HEX8.fullmatch(d["check"]):
+        out.append(f"{where}: check is not 8 lowercase hex digits")
+    c = d.get("candidates")
+    if not isinstance(c, list) or not c or not all(isinstance(x, str) and x in ids for x in c) or c != sorted(set(c)):
+        out.append(f"{where}: candidates must be the mention's known ids, sorted and unique")
+        c = []
+    if d.get("choice") is not None and d.get("choice") not in c:
+        out.append(f"{where}: choice {d.get('choice')!r} is neither null (none) nor one of the candidates")
+    p = d.get("p")
+    if not isinstance(p, (int, float)) or isinstance(p, bool) or not 0 <= p <= 1:
+        out.append(f"{where}: p is not a probability")
+    if d.get("group") not in JEV_GROUPS:
+        out.append(f"{where}: unknown group {d.get('group')!r}")
+    if not isinstance(d.get("model"), str) or not re.fullmatch(r"[a-z0-9.-]+", d.get("model") or ""):
+        out.append(f"{where}: model is not a model id")
+    if not isinstance(d.get("date"), str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d.get("date") or ""):
+        out.append(f"{where}: date is not YYYY-MM-DD")
+    return out
+
+
+def jev_problems(doc: object, ids: set[str], units: set[str] | frozenset[str]) -> list[str]:
+    """data/curated/jev_mentions.json: by unit key, Jev's decisions on mentions under review: span, check,
+    the candidates, the choice (an id among them, or null for none), its probability, group, model, date."""
+    if not isinstance(doc, dict) or not isinstance(doc.get("units"), dict):
+        return ["jev_mentions: units is not an object"]
+    out = _unknown_keys("jev_mentions", doc, frozenset({"$comment", "cutoffs", "units"}))
+    for key, ds in doc["units"].items():
+        where = f"jev_mentions {key}"
+        if not _unit_key_ok(key, units):
+            out.append(f"{where}: not a known unit")
+        if not isinstance(ds, list) or not ds:
+            out.append(f"{where}: no decisions")
+            continue
+        for i, d in enumerate(ds):
+            out += _jev_decision_problems(f"{where} #{i}", d, ids)
+    return out
 
 
 def mention_problems(doc: dict, ids: set[str], units: set[str] | frozenset[str], name: str,
@@ -322,7 +377,7 @@ def mention_problems(doc: dict, ids: set[str], units: set[str] | frozenset[str],
     return out
 
 
-ALLOWED_STRING = re.compile(r"NVBSE|(bpers|bplace):\S+|btu:\S+?(@(GREEK|HEBREW))?|[0-9a-f]+")
+ALLOWED_STRING = re.compile(r"NVBSE|jev|(bpers|bplace):\S+|btu:\S+?(@(GREEK|HEBREW))?|[0-9a-f]+")
 
 
 def mention_text_problems(doc: object, name: str, path: str = "") -> list[str]:
@@ -447,6 +502,9 @@ def main() -> int:
     if u_path.exists():
         p += unnamed_problems(json.loads(u_path.read_text(encoding="utf-8"))["entries"], catalogs)
     p += mention_file_problems(ids)
+    jev_path = ROOT / "data/curated/jev_mentions.json"
+    if jev_path.exists():
+        p += jev_problems(json.loads(jev_path.read_text(encoding="utf-8")), ids, _units())
     all_entries = {eid: e for cat in catalogs.values() for eid, e in cat["entries"].items()}
     ds_path = ROOT / "data/curated/disputed_sites.json"
     disputed: set[str] = set()
