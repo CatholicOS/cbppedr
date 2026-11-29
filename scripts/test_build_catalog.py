@@ -293,6 +293,16 @@ class MentionedTest(unittest.TestCase):
                     removed={self.PH: ["btu:mc.6.17"]})
         self.assertNotIn("btu:mc.6.17", out["persons"]["entries"][self.PH]["attested"])
 
+    def test_jev_settle_not_attested_where_a_conjecture_is_open(self):
+        m = self.units(**{"btu:mc.6.17": [self.mention(entry=self.PH, by="jev")]})
+        conj = [{"source": self.PH, "rel": "possibly_attested_at", "unit": "btu:mc.6.17",
+                 "opinions": [{"by": "reviewer:round2", "says": "suggests", "summary": "x"}]}]
+        out = build(DECISIONS, UNITS, tree={}, mentions=m, unit_order=self.ORDER, conjectures=conj,
+                    known_units={"btu:mc.6.17", "btu:lc.3.1", "btu:mt.2.1"})
+        e = out["persons"]["entries"][self.PH]
+        self.assertNotIn("btu:mc.6.17", e["attested"])
+        self.assertNotIn("jev_attested", e)
+
     def test_mentions_need_a_complete_unit_order(self):
         m = self.units(**{"btu:mc.6.17": [self.mention(entry=self.PH)], "btu:mt.2.1": [self.mention(entry=self.PH)]})
         with self.assertRaisesRegex(ValueError, "unit_order"):

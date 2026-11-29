@@ -470,11 +470,12 @@ class ExtractTest(unittest.TestCase):
         self.assertIn("sin", words)
         self.assertTrue(all(w == w.lower() and " " not in w for w in words))
 
-    def jev_run(self, text, decisions, persons, key="gn_1_1", removed=None):
-        forms = {"bpers:a": ["Zacharias"], "bpers:b": ["Zacharias"]}
+    def jev_run(self, text, decisions, persons, key="gn_1_1", removed=None, forms=None, curated=frozenset(),
+                extra=None):
+        forms = forms or {"bpers:a": ["Zacharias"], "bpers:b": ["Zacharias"]}
         unit = "btu:" + key.replace("_", ".")
         body, report = extract(texts(**{key: text}), forms, catalogs(persons), frozenset(), None, removed, None,
-                               frozenset(), {unit: decisions})
+                               frozenset(), {unit: decisions, **(extra or {})}, curated)
         u = body["units"].get(unit)
         return (u["mentions"] if u else []), report
 
@@ -522,6 +523,35 @@ class ExtractTest(unittest.TestCase):
         persons = {"bpers:a": person("btu:ex.1.1"),
                    "bpers:b": dict(person("btu:ex.2.1"), conjectures=[{"rel": "possibly_attested_at", "unit": "btu:gn.1.1"}])}
         mentions, report = self.jev_run("Fuit Zacharias", [self.decision("bpers:b")], persons)
+        self.assertEqual(report["jev_dropped"][0]["why"], "conjecture")
+
+    def test_jev_decision_needs_the_same_candidates(self):
+        persons = {"bpers:a": person("btu:ex.1.1"), "bpers:b": person("btu:ex.2.1"), "bpers:c": person("btu:ex.3.1")}
+        forms = {"bpers:a": ["Zacharias"], "bpers:b": ["Zacharias"], "bpers:c": ["Zacharias"]}
+        for choice in ("bpers:b", None):  # a new bearer c: the question has changed
+            mentions, report = self.jev_run("Fuit Zacharias", [self.decision(choice)], persons, forms=forms)
+            self.assertEqual(mentions[0]["candidates"], ["bpers:a", "bpers:b", "bpers:c"])
+            self.assertEqual(report["jev_dropped"][0]["why"], "candidates")
+
+    def test_jev_decisions_of_a_curated_unit_are_reported_not_applied(self):
+        persons = {"bpers:a": person("btu:ex.1.1"), "bpers:b": person("btu:ex.2.1")}
+        mentions, report = self.jev_run("Fuit Zacharias", [self.decision("bpers:b")], persons,
+                                        curated=frozenset({"btu:gn.1.1"}))
+        self.assertIn("candidates", mentions[0])
+        self.assertEqual(report["counts"]["jev_settled"], 0)
+        self.assertEqual(report["jev_dropped"][0]["why"], "curated")
+
+    def test_jev_decision_of_an_absent_unit_is_reported(self):
+        persons = {"bpers:a": person("btu:ex.1.1"), "bpers:b": person("btu:ex.2.1")}
+        _, report = self.jev_run("Fuit Zacharias", [], persons, extra={"btu:gn.9.9": [self.decision("bpers:b")]})
+        self.assertEqual(report["jev_dropped"], [{"unit": "btu:gn.9.9", "start": 5, "end": 14, "why": "unit"}])
+
+    def test_two_jev_settles_of_possibly_same_entries_in_one_unit(self):
+        persons = {"bpers:a": dict(person("btu:ex.1.1"), conjectures=[{"rel": "possibly_same_as", "target": "bpers:b"}]),
+                   "bpers:b": person("btu:ex.2.1")}
+        d2 = dict(self.decision("bpers:b"), start=18, end=27)
+        mentions, report = self.jev_run("Fuit Zacharias et Zacharias", [self.decision("bpers:a"), d2], persons)
+        self.assertEqual([m.get("entry") for m in mentions], ["bpers:a", None])
         self.assertEqual(report["jev_dropped"][0]["why"], "conjecture")
 
     def test_esther_book_is_est(self):

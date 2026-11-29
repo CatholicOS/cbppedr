@@ -106,7 +106,8 @@ def problems(catalogs: dict[str, dict], sources: dict[str, dict] | None = None) 
                     if not isinstance(text, str) or not text.strip() or len(text.split()) > 6:
                         out.append(f"{eid}: label {u} {ed} empty, not text, or longer than six words")
             jev_att = e.get("jev_attested", [])
-            if not isinstance(jev_att, list) or not set(jev_att) <= set(e.get("attested", [])) or len(set(jev_att)) != len(jev_att):
+            if (not isinstance(jev_att, list) or not all(isinstance(u, str) for u in jev_att)
+                    or not set(jev_att) <= set(e.get("attested", [])) or len(set(jev_att)) != len(jev_att)):
                 out.append(f"{eid}: jev_attested must be distinct units of attested")
             elif jev_att and not any(str(ev).startswith("jev:") for ev in e.get("evidence", [])):
                 out.append(f"{eid}: jev_attested without jev: evidence")
@@ -316,7 +317,9 @@ def _jev_decision_problems(where: str, d: object, ids: set[str]) -> list[str]:
     if not isinstance(c, list) or not c or not all(isinstance(x, str) and x in ids for x in c) or c != sorted(set(c)):
         out.append(f"{where}: candidates must be the mention's known ids, sorted and unique")
         c = []
-    if d.get("choice") is not None and d.get("choice") not in c:
+    if "choice" not in d:
+        out.append(f"{where}: no choice (null for none)")
+    elif d["choice"] is not None and d["choice"] not in c:
         out.append(f"{where}: choice {d.get('choice')!r} is neither null (none) nor one of the candidates")
     p = d.get("p")
     if not isinstance(p, (int, float)) or isinstance(p, bool) or not 0 <= p <= 1:

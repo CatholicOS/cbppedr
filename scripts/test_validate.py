@@ -292,6 +292,9 @@ class JevMentionsTest(MentionsTest):
         p = jev_problems(bad, self.IDS, self.UNITS)
         self.assertEqual(len(p), 6, p)
         self.assertTrue(jev_problems([], self.IDS, self.UNITS))
+        missing = self.d()
+        missing.pop("choice")
+        self.assertTrue(jev_problems({"units": {"btu:gn.29.34": [missing]}}, self.IDS, self.UNITS))
 
     def test_by_jev_only_on_a_settled_mention(self):
         self.assertEqual(self.check(self.doc(self.m(by="jev"))), [])
@@ -337,6 +340,7 @@ class MentionedFieldTest(unittest.TestCase):
         self.assertEqual(run(jev_attested=["btu:gn.29.34"], evidence=["ndeib:LEVI#1", "jev:jev-1.14.0"]), [])
         self.assertTrue(run(jev_attested=["btu:gn.29.34"]))
         self.assertTrue(run(jev_attested=["btu:gn.1.1"], evidence=["jev:jev-1.14.0"]))
+        self.assertTrue(run(jev_attested=[[]], evidence=["jev:jev-1.14.0"]))  # a problem, not a TypeError
 
     def test_malformed_mentioned_is_a_problem_not_an_error(self):
         for bad in ([["btu:gn.1.1"]], 5, "btu:gn.1.1", [1]):

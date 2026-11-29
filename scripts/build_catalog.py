@@ -179,6 +179,7 @@ def build(decisions: list[dict], units: dict[str, list[str]], tree: dict | None 
             raise ValueError("mentions need unit_order, the CBTUDR order of the units")
         order = {u: i for i, u in enumerate(unit_order)}
         models = {(k, d["start"], d["end"]): d.get("model") for k, ds in (jev or {}).items() for d in ds}
+        open_units = {(c.get("source"), c.get("unit")) for c in conjectures or [] if c.get("rel") == "possibly_attested_at"}
         found: dict[str, set[str]] = {}
         for key, unit in mentions.items():
             u = key.split("@")[0]
@@ -187,7 +188,8 @@ def build(decisions: list[dict], units: dict[str, list[str]], tree: dict | None 
                     continue
                 if m.get("by") == "jev":  # settled by Jev: the verse joins attested, with Jev as evidence
                     entry = by_id[m["entry"]]
-                    if u not in entry["attested"] and u not in set((removed or {}).get(m["entry"]) or []):
+                    if (u not in entry["attested"] and u not in set((removed or {}).get(m["entry"]) or [])
+                            and (m["entry"], u) not in open_units):  # a conjecture keeps it open: not Jev's to settle
                         entry["attested"].append(u)
                         entry.setdefault("jev_attested", []).append(u)
                         ev = f"jev:{models.get((key, m['start'], m['end'])) or 'jev'}"

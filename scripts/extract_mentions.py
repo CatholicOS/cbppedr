@@ -331,7 +331,8 @@ def _crossing_row(key: str, text: str, hits: list[Hit]) -> dict | None:
 class _Run:
     """The accumulating state of one extraction."""
 
-    def __init__(self, forms, catalogs, stop, partial, removed=None, testaments=None, clause=frozenset(), jev=None):
+    def __init__(self, forms, catalogs, stop, partial, removed=None, testaments=None, clause=frozenset(), jev=None,
+                 curated=frozenset()):
         self.index = _index(name_forms(forms))
         self.stems = {id_: {stem(w) for f in fs for w in f.split()} for id_, fs in forms.items()}
         # lower-case one-word canonical forms ("praetorium"): looked for only where the entry is attested
@@ -341,6 +342,9 @@ class _Run:
         self.attested, self.designations = _attestations(catalogs)
         # Jev's decisions, by unit key; the attestations they put in the catalog are not the matcher's evidence
         self.jev = {k: list(ds) for k, ds in (jev or {}).items()}
+        self.curated = frozenset(curated)  # units a curated unit replaces: their decisions are not applied
+        self.jev_seen: set[str] = set()
+        self.jev_chosen: dict[str, set[str]] = {}  # by base unit, the entries Jev settled there in this run
         # a reviewer's open question (a conjecture) is not Jev's to settle
         self.conj_units: set[tuple[str, str]] = set()
         self.conj_same: dict[str, set[str]] = {}
@@ -408,6 +412,11 @@ class _Run:
         the choice is none. A decision that no longer matches (span, check, the mention settled otherwise,
         a choice no longer among the candidates, a unit a review removed from the entry, or a conjecture that
         leaves the question open) is dropped and reported: the matcher's own result and the reviewers' win."""
+        self.jev_seen.add(key)
+        if key in self.curated:
+            self.jev_dropped += [{"unit": key, "start": d["start"], "end": d["end"], "why": "curated"}
+                                 for d in self.jev.get(key, [])]
+            return mentions
         decisions = {(d["start"], d["end"]): d for d in self.jev.get(key, [])}
         out = []
         for m in mentions:
@@ -417,7 +426,7 @@ class _Run:
                 continue
             choice = d.get("choice")
             why = ("check" if d.get("check") != m["check"] else "settled" if "candidates" not in m
-                   else "candidates" if choice is not None and choice not in m["candidates"]
+                   else "candidates" if d.get("candidates") != m["candidates"]
                    else "removed" if choice is not None and base_unit(key) in self.removed.get(choice, ())
                    else "conjecture" if choice is not None and self.conjectured(choice, base_unit(key)) else None)
             if why:
@@ -427,6 +436,7 @@ class _Run:
                 self.jev_counts["none"] += 1
             else:
                 self.jev_counts["settled"] += 1
+                self.jev_chosen.setdefault(base_unit(key), set()).add(choice)
                 out.append({"start": m["start"], "end": m["end"], "check": m["check"], "entry": choice, "by": "jev"})
         for d in decisions.values():
             self.jev_dropped.append({"unit": key, "start": d["start"], "end": d["end"], "why": "span"})
@@ -435,7 +445,13 @@ class _Run:
     def conjectured(self, choice: str, unit: str) -> bool:
         """Whether a conjecture keeps the question open: the entry is only possibly attested in the unit, or it is
         possibly the same as an entry attested there."""
-        return (choice, unit) in self.conj_units or bool(self.conj_same.get(choice, set()) & self.attested.get(unit, set()))
+        here = self.attested.get(unit, set()) | self.jev_chosen.get(unit, set())
+        return (choice, unit) in self.conj_units or bool(self.conj_same.get(choice, set()) & here)
+
+    def unseen(self) -> None:
+        """Report the decisions of units the texts no longer hold."""
+        for key in sorted(set(self.jev) - self.jev_seen):
+            self.jev_dropped += [{"unit": key, "start": d["start"], "end": d["end"], "why": "unit"} for d in self.jev[key]]
 
     def clause_names(self, hits: list[Hit], text: str, unit: str, designated: set[Hit]) -> list[Hit]:
         """The hits but a clause word (clause_words_la.txt) at a clause start whose span no entry attested in
@@ -493,15 +509,18 @@ class _Run:
 def extract(texts: dict[str, dict], forms: dict[str, list[str]], catalogs: dict[str, dict],
             stop, partial: dict[str, list[str]] | None = None,
             removed: dict[str, list[str]] | None = None,
-            testaments: dict[str, str] | None = None, clause=frozenset(), jev: dict | None = None) -> tuple[dict, dict]:
+            testaments: dict[str, str] | None = None, clause=frozenset(), jev: dict | None = None,
+            curated=frozenset()) -> tuple[dict, dict]:
     """The public file's body and the private report; `partial` lists by entry its forms taken from a
     single word of a multiword name; `removed`, by entry, the units a review says do not refer to it;
     `testaments`, by book code, its Testament (a candidate must be attested in the unit's); `clause`, the
     words not taken for a name at a clause start (clause_words_la.txt); `jev`, by unit key, Jev's decisions
-    (jev_mentions.json). An entry's `jev_attested` units (Jev's own, in the catalog) are not attestations here."""
-    run = _Run(forms, catalogs, stop, partial, removed, testaments, clause, jev)
+    (jev_mentions.json). An entry's `jev_attested` units (Jev's own, in the catalog) are not attestations here;
+    `curated`, the unit keys nvbse_curated.json replaces (their decisions are reported, not applied)."""
+    run = _Run(forms, catalogs, stop, partial, removed, testaments, clause, jev, curated)
     for key in sorted(texts):
         run.unit(key, texts[key])
+    run.unseen()
     unmatched = run.unmatched()
     mentions = [m for u in run.units.values() for m in u["mentions"]]
     under_review = sum(1 for m in mentions if "candidates" in m)
@@ -541,8 +560,10 @@ def main() -> int:
     books = json.loads((CBTUDR / "data/books.json").read_text(encoding="utf-8"))["books"]
     testaments = {b["segment"]: b["testament"] for b in books}
     jev = json.loads(JEV.read_text(encoding="utf-8"))["units"] if JEV.exists() else {}
+    curated_path = OUT.with_name("nvbse_curated.json")
+    curated = set(json.loads(curated_path.read_text(encoding="utf-8"))["units"]) if curated_path.exists() else set()
     body, report = extract(texts, forms_doc["forms"], catalogs, load_stoplist(), forms_doc.get("partial", {}), removed,
-                           testaments, load_clause_words(), jev)
+                           testaments, load_clause_words(), jev, curated)
     _write(OUT, body, 1)
     _write(REPORT, report, 1)
     print(json.dumps(report["counts"]))
