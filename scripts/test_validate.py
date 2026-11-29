@@ -316,6 +316,28 @@ class JevMentionsTest(MentionsTest):
         self.assertTrue(jev_problems({"units": ok["units"]}, self.IDS, self.UNITS))  # no cutoffs
         self.assertTrue(jev_problems(dict(ok, cutoffs={"person+place": 2}), self.IDS, self.UNITS))
 
+    def test_every_malformed_field_is_reported_not_raised(self):
+        from validate import jev_problems
+        cut = {"person+place": 0.95, "persons-several": 0.9, "places-several": 0.99, "person-one": 0.9, "place-one": 0.99}
+        bad = [[], {}, [1], {"a": 1}, True]  # unhashable, or the wrong type
+        fields = ("start", "end", "check", "candidates", "choice", "p", "group", "model", "date")
+        for field in fields:
+            for value in bad:
+                with self.subTest(field=field, value=value):
+                    doc = {"cutoffs": cut, "units": {"btu:gn.29.34": [self.d(**{field: value}), self.d(**{field: value})]}}
+                    self.assertTrue(jev_problems(doc, self.IDS, self.UNITS))
+        for value in bad:
+            with self.subTest(field="cutoffs", value=value):
+                self.assertTrue(jev_problems({"cutoffs": value, "units": {"btu:gn.29.34": [self.d()]}}, self.IDS, self.UNITS))
+                self.assertTrue(jev_problems({"cutoffs": dict(cut, **{"person+place": value}),
+                                              "units": {"btu:gn.29.34": [self.d()]}}, self.IDS, self.UNITS))
+        for key in (1, None, ("btu:gn.29.34",)):  # a unit key that is not a string
+            with self.subTest(field="unit", value=key):
+                self.assertTrue(jev_problems({"cutoffs": cut, "units": {key: [self.d()]}}, self.IDS, self.UNITS))
+        for ds in ([[]], ["x"], [None]):  # a decision that is not an object
+            with self.subTest(field="decision", value=ds):
+                self.assertTrue(jev_problems({"cutoffs": cut, "units": {"btu:gn.29.34": ds}}, self.IDS, self.UNITS))
+
     def test_by_jev_only_on_a_settled_mention(self):
         self.assertEqual(self.check(self.doc(self.m(by="jev"))), [])
         self.assertTrue(self.check(self.doc(self.m(by="reviewer"))))

@@ -305,7 +305,13 @@ def _mention_problems(where: str, m: object, ids: set[str]) -> list[str]:
     return out + _unknown_keys(where, m, MENTION_KEYS)
 
 
+def _int(x: object) -> bool:
+    return isinstance(x, int) and not isinstance(x, bool)
+
+
 def _jev_decision_problems(where: str, d: object, ids: set[str]) -> list[str]:
+    """Every field is type-checked before it is compared, hashed or matched: a malformed value is a
+    problem, never an exception."""
     if not isinstance(d, dict):
         return [f"{where}: decision malformed"]
     out = _unknown_keys(where, d, JEV_KEYS)
@@ -321,7 +327,7 @@ def _jev_decision_problems(where: str, d: object, ids: set[str]) -> list[str]:
         c = []
     if "choice" not in d:
         out.append(f"{where}: no choice (null for none)")
-    elif d["choice"] is not None and d["choice"] not in c:
+    elif d["choice"] is not None and (not isinstance(d["choice"], str) or d["choice"] not in c):
         out.append(f"{where}: choice {d.get('choice')!r} is neither null (none) nor one of the candidates")
     p = d.get("p")
     if not isinstance(p, (int, float)) or isinstance(p, bool) or not 0 <= p <= 1:
@@ -347,13 +353,14 @@ def jev_problems(doc: object, ids: set[str], units: set[str] | frozenset[str]) -
         out.append("jev_mentions: cutoffs must give each group a probability")
         cutoffs = {}
     for key, ds in doc["units"].items():
-        where = f"jev_mentions {key}"
-        if not _unit_key_ok(key, units):
+        where = f"jev_mentions {key!r}" if not isinstance(key, str) else f"jev_mentions {key}"
+        if not isinstance(key, str) or not _unit_key_ok(key, units):
             out.append(f"{where}: not a known unit")
         if not isinstance(ds, list) or not ds:
             out.append(f"{where}: no decisions")
             continue
-        spans = [(d.get("start"), d.get("end")) for d in ds if isinstance(d, dict)]
+        spans = [(d["start"], d["end"]) for d in ds  # well-formed spans only: a malformed one is reported below
+                 if isinstance(d, dict) and _int(d.get("start")) and _int(d.get("end"))]
         for span in sorted({s for s in spans if spans.count(s) > 1}, key=str):
             out.append(f"{where}: more than one decision for span {span[0]}-{span[1]}")
         for i, d in enumerate(ds):
