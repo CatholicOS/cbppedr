@@ -241048,12 +241048,7 @@
      "start": 85,
      "end": 91,
      "check": "77c06570",
-     "candidates": [
-      "bplace:petra",
-      "bplace:petra-dividens",
-      "bplace:petra.deserti",
-      "bplace:petra.terminus"
-     ]
+     "entry": "bplace:petra"
     }
    ]
   },

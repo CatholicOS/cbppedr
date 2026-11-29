@@ -44765,6 +44765,15 @@
     "nv:btu:lc.3.37",
     "nv:btu:ids.1.14"
    ]
+  },
+  "bplace:petra": {
+   "attested": [
+    "btu:is.42.11"
+   ],
+   "evidence": [
+    "reviewer:round3",
+    "nv:btu:is.42.11"
+   ]
   }
  }
 }
