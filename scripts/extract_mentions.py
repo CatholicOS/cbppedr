@@ -419,14 +419,22 @@ class _Run:
         """Jev's decisions for the unit (data/curated/jev_mentions.json): an under-review mention with a
         decision of the same span and check is settled to its choice, marked "by": "jev", or removed when
         the choice is none. A decision that no longer matches (span, check, the mention settled otherwise,
-        a choice no longer among the candidates, a unit a review removed from the entry, or a conjecture that
+        a choice no longer among the candidates, a different decision for the same span, a unit a review removed from the entry, or a conjecture that
         leaves the question open) is dropped and reported: the matcher's own result and the reviewers' win."""
         self.jev_seen.add(key)
         if key in self.curated:
             self.jev_dropped += [{"unit": key, "start": d["start"], "end": d["end"], "why": "curated"}
                                  for d in self.jev.get(key, [])]
             return mentions
-        decisions = {(d["start"], d["end"]): d for d in self.jev.get(key, [])}
+        by_span: dict[tuple, list[dict]] = {}
+        for d in self.jev.get(key, []):
+            by_span.setdefault((d["start"], d["end"]), []).append(d)
+        decisions = {}
+        for span, ds in by_span.items():  # different answers for one span: neither applies, file order decides nothing
+            if all(d == ds[0] for d in ds):
+                decisions[span] = ds[0]
+            else:
+                self.jev_dropped += [{"unit": key, "start": d["start"], "end": d["end"], "why": "conflict"} for d in ds]
         out = []
         for m in mentions:
             d = decisions.pop((m["start"], m["end"]), None)

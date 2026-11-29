@@ -289,13 +289,15 @@ class JevMentionsTest(MentionsTest):
         cut = {"person+place": 0.95, "persons-several": 0.9, "places-several": 0.99, "person-one": 0.9, "place-one": 0.99}
         ok = {"$comment": "x", "cutoffs": cut, "units": {"btu:gn.29.34": [self.d(), self.d(start=5, end=9, choice=None)]}}
         self.assertEqual(jev_problems(ok, self.IDS, self.UNITS), [])
-        bad = {"cutoffs": cut, "units": {"btu:gn.99.1": [self.d(choice="bpers:nemo"), self.d(p=2, group="x", date="29/11", check="xyz")]}}
+        bad = {"cutoffs": cut, "units": {"btu:gn.99.1": [self.d(choice="bpers:nemo"), self.d(start=5, end=9, p=2, group="x", date="29/11", check="xyz")]}}
         p = jev_problems(bad, self.IDS, self.UNITS)
         self.assertEqual(len(p), 6, p)
         self.assertTrue(jev_problems([], self.IDS, self.UNITS))
         missing = self.d()
         missing.pop("choice")
         self.assertTrue(jev_problems({"cutoffs": cut, "units": {"btu:gn.29.34": [missing]}}, self.IDS, self.UNITS))
+        twice = {"cutoffs": cut, "units": {"btu:gn.29.34": [self.d(), self.d(choice=None)]}}  # one span, two answers
+        self.assertEqual(len(jev_problems(twice, self.IDS, self.UNITS)), 1)
         for g in ([], {}):  # a problem, not a TypeError
             self.assertTrue(jev_problems({"cutoffs": cut, "units": {"btu:gn.29.34": [self.d(group=g)]}}, self.IDS, self.UNITS))
         low = {"cutoffs": cut, "units": {"btu:gn.29.34": [self.d(p=0.94)]}}  # below person+place's 0.95

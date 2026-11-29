@@ -567,6 +567,15 @@ class ExtractTest(unittest.TestCase):
         _, report = self.jev_run("Fuit Zacharias", [self.decision("bpers:b")], persons, cutoffs={})  # no cutoff
         self.assertEqual(report["jev_dropped"][0]["why"], "cutoff")
 
+    def test_conflicting_jev_decisions_of_one_span_apply_neither(self):
+        persons = {"bpers:a": person("btu:ex.1.1"), "bpers:b": person("btu:ex.2.1")}
+        mentions, report = self.jev_run("Fuit Zacharias", [self.decision("bpers:a"), self.decision("bpers:b")], persons)
+        self.assertIn("candidates", mentions[0])
+        self.assertEqual([d["why"] for d in report["jev_dropped"]], ["conflict", "conflict"])
+        mentions, report = self.jev_run("Fuit Zacharias", [self.decision("bpers:b"), self.decision("bpers:b")], persons)
+        self.assertEqual(mentions[0]["entry"], "bpers:b")  # the same decision twice is one decision
+        self.assertEqual(report["jev_dropped"], [])
+
     def test_esther_book_is_est(self):
         persons = {"bpers:aman": person("btu:est.3.1")}
         body, _ = extract(texts(est_3_2__GREEK="Aman"), {"bpers:aman": ["Aman"]}, catalogs(persons), frozenset())

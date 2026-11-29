@@ -351,6 +351,9 @@ def jev_problems(doc: object, ids: set[str], units: set[str] | frozenset[str]) -
         if not isinstance(ds, list) or not ds:
             out.append(f"{where}: no decisions")
             continue
+        spans = [(d.get("start"), d.get("end")) for d in ds if isinstance(d, dict)]
+        for span in sorted({s for s in spans if spans.count(s) > 1}, key=str):
+            out.append(f"{where}: more than one decision for span {span[0]}-{span[1]}")
         for i, d in enumerate(ds):
             out += _jev_decision_problems(f"{where} #{i}", d, ids)
             ok = isinstance(d, dict) and isinstance(d.get("group"), str)  # a malformed group is reported above
