@@ -6,7 +6,9 @@ data/curated/forms.json, and the catalogs' `attested` and NVBSE designation labe
 (a boundary is a non-letter or the text's edge), case-sensitive; at each position the longest form wins.
 A one-word form starting lower-case (a common noun taken from a label) is not looked for as a name,
 but for a canonical one (not `partial`) in the units where its entry is attested ("praetorium");
-designations are looked for as written, only in their own unit.
+designations are looked for as written, only in their own unit. A word of clause_words_la.txt that is
+also a name form (Sin, the conjunction; Heri, yesterday) is no mention at a clause start unless an entry
+of the form is attested in the unit.
 Every occurrence in a verse is marked:
 
 - settled (`entry`): a designation label of the entry for that unit, found once there (a designation
@@ -54,6 +56,23 @@ ROOT = Path(__file__).resolve().parent.parent
 EDITION = "NVBSE"
 OUT = ROOT / "data/mentions/nvbse.json"
 REMOVED = ROOT / "data/curated/unattested.json"
+CLAUSE_WORDS = Path(__file__).resolve().parent / "clause_words_la.txt"
+
+
+def load_clause_words(path: Path = CLAUSE_WORDS) -> frozenset[str]:
+    """The words that, at a clause start, are ordinary words (Sin, the conjunction), not a name."""
+    words = set()
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.split("#", 1)[0].strip().lower()
+        if line:
+            words.add(line)
+    return frozenset(words)
+
+
+def _clause_start(text: str, i: int) -> bool:
+    """Whether position `i` opens a clause: nothing but spaces before it, or a non-letter (. ; : ? ! , or a quote)."""
+    before = text[:i].rstrip()
+    return not before or not _is_letter(before[-1])
 LOCAL = Path(os.environ.get("MENTIONS_LOCAL",
                             Path.home() / "development/BibleGet-I-O/data-local/cbppedr/mentions"))
 REPORT = LOCAL / "nvbse-report.json"
@@ -306,7 +325,7 @@ def _crossing_row(key: str, text: str, hits: list[Hit]) -> dict | None:
 class _Run:
     """The accumulating state of one extraction."""
 
-    def __init__(self, forms, catalogs, stop, partial, removed=None, testaments=None):
+    def __init__(self, forms, catalogs, stop, partial, removed=None, testaments=None, clause=frozenset()):
         self.index = _index(name_forms(forms))
         self.stems = {id_: {stem(w) for f in fs for w in f.split()} for id_, fs in forms.items()}
         # lower-case one-word canonical forms ("praetorium"): looked for only where the entry is attested
@@ -323,6 +342,7 @@ class _Run:
                 self.book_units[(id_, book(unit))] = self.book_units.get((id_, book(unit)), 0) + 1
                 self.chapters.add((id_, chapter(unit)))
         self.partial = {id_: set(fs) for id_, fs in (partial or {}).items()}
+        self.clause = frozenset(w.lower() for w in clause)
         # by book code its Testament (OT, deuterocanonical books included, or NT); None: no limit
         self.testaments = testaments
         self.entry_testaments = {id_: {testaments.get(b) for b in bs} for id_, bs in self.books.items()} \
@@ -342,7 +362,7 @@ class _Run:
         labels = self.designations.get(unit, {})
         designated = set(_find_indexed(text, _index(labels)))
         hits += [h for h in designated if h not in hits]
-        hits = _longest(self.in_testament(hits, unit))
+        hits = _longest(self.clause_names(self.in_testament(hits, unit), text, unit, designated))
         designated &= set(hits)
         crossing = _crossing(list(_spans(hits)))
         here = {id_ for start, end, id_ in hits if (start, end) not in crossing}
@@ -360,6 +380,17 @@ class _Run:
         if mentions:
             self.units[key] = {"hash": row["hash"], "mentions": mentions}
             self.review += _review_rows(key, text, mentions)
+
+    def clause_names(self, hits: list[Hit], text: str, unit: str, designated: set[Hit]) -> list[Hit]:
+        """The hits but a clause word (clause_words_la.txt) at a clause start whose span no entry attested in
+        the unit bears: "Sin autem" opens a clause with the conjunction, "desertum Sin" names the place."""
+        if not self.clause:
+            return hits
+        here = self.attested.get(unit, set())
+        spans = _spans(hits)
+        drop = {(s, e) for (s, e), ids in spans.items()
+                if text[s:e].lower() in self.clause and _clause_start(text, s) and not ids & here}
+        return [h for h in hits if (h[0], h[1]) not in drop or h in designated]
 
     def in_testament(self, hits: list[Hit], unit: str) -> list[Hit]:
         """In an Old Testament unit, the hits but those of a person attested only outside the Old
@@ -406,11 +437,12 @@ class _Run:
 def extract(texts: dict[str, dict], forms: dict[str, list[str]], catalogs: dict[str, dict],
             stop, partial: dict[str, list[str]] | None = None,
             removed: dict[str, list[str]] | None = None,
-            testaments: dict[str, str] | None = None) -> tuple[dict, dict]:
+            testaments: dict[str, str] | None = None, clause=frozenset()) -> tuple[dict, dict]:
     """The public file's body and the private report; `partial` lists by entry its forms taken from a
     single word of a multiword name; `removed`, by entry, the units a review says do not refer to it;
-    `testaments`, by book code, its Testament (a candidate must be attested in the unit's)."""
-    run = _Run(forms, catalogs, stop, partial, removed, testaments)
+    `testaments`, by book code, its Testament (a candidate must be attested in the unit's); `clause`, the
+    words not taken for a name at a clause start (clause_words_la.txt)."""
+    run = _Run(forms, catalogs, stop, partial, removed, testaments, clause)
     for key in sorted(texts):
         run.unit(key, texts[key])
     unmatched = run.unmatched()
@@ -450,7 +482,7 @@ def main() -> int:
     books = json.loads((CBTUDR / "data/books.json").read_text(encoding="utf-8"))["books"]
     testaments = {b["segment"]: b["testament"] for b in books}
     body, report = extract(texts, forms_doc["forms"], catalogs, load_stoplist(), forms_doc.get("partial", {}), removed,
-                           testaments)
+                           testaments, load_clause_words())
     _write(OUT, body, 1)
     _write(REPORT, report, 1)
     print(json.dumps(report["counts"]))
