@@ -339,6 +339,11 @@ def jev_problems(doc: object, ids: set[str], units: set[str] | frozenset[str]) -
     if not isinstance(doc, dict) or not isinstance(doc.get("units"), dict):
         return ["jev_mentions: units is not an object"]
     out = _unknown_keys("jev_mentions", doc, frozenset({"$comment", "cutoffs", "units"}))
+    cutoffs = doc.get("cutoffs")
+    if (not isinstance(cutoffs, dict) or set(cutoffs) != set(JEV_GROUPS)
+            or not all(isinstance(v, (int, float)) and not isinstance(v, bool) and 0 <= v <= 1 for v in cutoffs.values())):
+        out.append("jev_mentions: cutoffs must give each group a probability")
+        cutoffs = {}
     for key, ds in doc["units"].items():
         where = f"jev_mentions {key}"
         if not _unit_key_ok(key, units):
@@ -348,6 +353,9 @@ def jev_problems(doc: object, ids: set[str], units: set[str] | frozenset[str]) -
             continue
         for i, d in enumerate(ds):
             out += _jev_decision_problems(f"{where} #{i}", d, ids)
+            p, cut = (d.get("p"), cutoffs.get(d.get("group"))) if isinstance(d, dict) else (None, None)
+            if isinstance(p, (int, float)) and isinstance(cut, (int, float)) and p < cut:
+                out.append(f"{where} #{i}: p {p} is below the {d.get('group')} cutoff {cut}")
     return out
 
 

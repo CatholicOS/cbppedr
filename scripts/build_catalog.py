@@ -180,6 +180,11 @@ def build(decisions: list[dict], units: dict[str, list[str]], tree: dict | None 
         order = {u: i for i, u in enumerate(unit_order)}
         models = {(k, d["start"], d["end"]): d.get("model") for k, ds in (jev or {}).items() for d in ds}
         open_units = {(c.get("source"), c.get("unit")) for c in conjectures or [] if c.get("rel") == "possibly_attested_at"}
+        same: dict[str, set[str]] = {}  # possibly_same_as, both ways: the extractor's rule
+        for c in conjectures or []:
+            if c.get("rel") == "possibly_same_as" and c.get("source") and c.get("target"):
+                same.setdefault(c["source"], set()).add(c["target"])
+                same.setdefault(c["target"], set()).add(c["source"])
         found: dict[str, set[str]] = {}
         for key, unit in mentions.items():
             u = key.split("@")[0]
@@ -189,7 +194,8 @@ def build(decisions: list[dict], units: dict[str, list[str]], tree: dict | None 
                 if m.get("by") == "jev":  # settled by Jev: the verse joins attested, with Jev as evidence
                     entry = by_id[m["entry"]]
                     if (u not in entry["attested"] and u not in set((removed or {}).get(m["entry"]) or [])
-                            and (m["entry"], u) not in open_units):  # a conjecture keeps it open: not Jev's to settle
+                            and (m["entry"], u) not in open_units  # a conjecture keeps it open: not Jev's to settle
+                            and not any(o in by_id and u in by_id[o]["attested"] for o in same.get(m["entry"], ()))):
                         entry["attested"].append(u)
                         entry.setdefault("jev_attested", []).append(u)
                         ev = f"jev:{models.get((key, m['start'], m['end'])) or 'jev'}"

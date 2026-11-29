@@ -471,11 +471,11 @@ class ExtractTest(unittest.TestCase):
         self.assertTrue(all(w == w.lower() and " " not in w for w in words))
 
     def jev_run(self, text, decisions, persons, key="gn_1_1", removed=None, forms=None, curated=frozenset(),
-                extra=None):
+                extra=None, cutoffs=None):
         forms = forms or {"bpers:a": ["Zacharias"], "bpers:b": ["Zacharias"]}
         unit = "btu:" + key.replace("_", ".")
         body, report = extract(texts(**{key: text}), forms, catalogs(persons), frozenset(), None, removed, None,
-                               frozenset(), {unit: decisions, **(extra or {})}, curated)
+                               frozenset(), {unit: decisions, **(extra or {})}, curated, cutoffs)
         u = body["units"].get(unit)
         return (u["mentions"] if u else []), report
 
@@ -553,6 +553,19 @@ class ExtractTest(unittest.TestCase):
         mentions, report = self.jev_run("Fuit Zacharias et Zacharias", [self.decision("bpers:a"), d2], persons)
         self.assertEqual([m.get("entry") for m in mentions], ["bpers:a", None])
         self.assertEqual(report["jev_dropped"][0]["why"], "conjecture")
+
+    def test_jev_decision_below_its_group_cutoff_is_dropped(self):
+        persons = {"bpers:a": person("btu:ex.1.1"), "bpers:b": person("btu:ex.2.1")}
+        for choice in ("bpers:b", None):
+            low = dict(self.decision(choice), p=0.89)
+            mentions, report = self.jev_run("Fuit Zacharias", [low], persons, cutoffs={"persons-several": 0.9})
+            self.assertIn("candidates", mentions[0])
+            self.assertEqual(report["jev_dropped"][0]["why"], "cutoff")
+        mentions, _ = self.jev_run("Fuit Zacharias", [dict(self.decision("bpers:b"), p=0.9)], persons,
+                                   cutoffs={"persons-several": 0.9})
+        self.assertEqual(mentions[0]["entry"], "bpers:b")
+        _, report = self.jev_run("Fuit Zacharias", [self.decision("bpers:b")], persons, cutoffs={})  # no cutoff
+        self.assertEqual(report["jev_dropped"][0]["why"], "cutoff")
 
     def test_esther_book_is_est(self):
         persons = {"bpers:aman": person("btu:est.3.1")}

@@ -303,6 +303,23 @@ class MentionedTest(unittest.TestCase):
         self.assertNotIn("btu:mc.6.17", e["attested"])
         self.assertNotIn("jev_attested", e)
 
+    def test_jev_settle_not_attested_where_a_possibly_same_entry_is(self):
+        mf = "bpers:philippus.mariamnes-filius"
+        conj = [{"source": mf, "rel": "possibly_same_as", "target": self.PH,
+                 "opinions": [{"by": "reviewer:round2", "says": "suggests", "summary": "x"}]}]
+        known = {"btu:mc.6.17", "btu:lc.3.1", "btu:mt.2.1"}
+        m = self.units(**{"btu:mc.6.17": [self.mention(entry=self.PH, by="jev")]})
+        out = build(DECISIONS, UNITS, tree={}, mentions=m, unit_order=self.ORDER, conjectures=conj, known_units=known,
+                    curated={mf: {"attested": ["btu:mc.6.17"]}})  # a reviewer attests the other one there
+        self.assertNotIn("btu:mc.6.17", out["persons"]["entries"][self.PH]["attested"])
+        two = self.units(**{"btu:mc.6.17": [self.mention(entry=self.PH, by="jev"),
+                                            dict(self.mention(entry=mf, by="jev"), start=20, end=29)]})
+        out = build(DECISIONS, UNITS, tree={}, mentions=two, unit_order=self.ORDER, conjectures=conj, known_units=known)
+        e = out["persons"]["entries"]
+        self.assertEqual((e[self.PH].get("jev_attested"), e[mf].get("jev_attested")), (["btu:mc.6.17"], None))
+        out = build(DECISIONS, UNITS, tree={}, mentions=m, unit_order=self.ORDER, known_units=known)  # no conjecture
+        self.assertEqual(out["persons"]["entries"][self.PH]["jev_attested"], ["btu:mc.6.17"])
+
     def test_mentions_need_a_complete_unit_order(self):
         m = self.units(**{"btu:mc.6.17": [self.mention(entry=self.PH)], "btu:mt.2.1": [self.mention(entry=self.PH)]})
         with self.assertRaisesRegex(ValueError, "unit_order"):
