@@ -324,7 +324,7 @@ def _jev_decision_problems(where: str, d: object, ids: set[str]) -> list[str]:
     p = d.get("p")
     if not isinstance(p, (int, float)) or isinstance(p, bool) or not 0 <= p <= 1:
         out.append(f"{where}: p is not a probability")
-    if d.get("group") not in JEV_GROUPS:
+    if not isinstance(d.get("group"), str) or d["group"] not in JEV_GROUPS:
         out.append(f"{where}: unknown group {d.get('group')!r}")
     if not isinstance(d.get("model"), str) or not re.fullmatch(r"[a-z0-9.-]+", d.get("model") or ""):
         out.append(f"{where}: model is not a model id")
@@ -353,7 +353,8 @@ def jev_problems(doc: object, ids: set[str], units: set[str] | frozenset[str]) -
             continue
         for i, d in enumerate(ds):
             out += _jev_decision_problems(f"{where} #{i}", d, ids)
-            p, cut = (d.get("p"), cutoffs.get(d.get("group"))) if isinstance(d, dict) else (None, None)
+            ok = isinstance(d, dict) and isinstance(d.get("group"), str)  # a malformed group is reported above
+            p, cut = (d.get("p"), cutoffs.get(d["group"])) if ok else (None, None)
             if isinstance(p, (int, float)) and isinstance(cut, (int, float)) and p < cut:
                 out.append(f"{where} #{i}: p {p} is below the {d.get('group')} cutoff {cut}")
     return out

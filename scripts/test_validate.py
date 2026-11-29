@@ -296,6 +296,8 @@ class JevMentionsTest(MentionsTest):
         missing = self.d()
         missing.pop("choice")
         self.assertTrue(jev_problems({"cutoffs": cut, "units": {"btu:gn.29.34": [missing]}}, self.IDS, self.UNITS))
+        for g in ([], {}):  # a problem, not a TypeError
+            self.assertTrue(jev_problems({"cutoffs": cut, "units": {"btu:gn.29.34": [self.d(group=g)]}}, self.IDS, self.UNITS))
         low = {"cutoffs": cut, "units": {"btu:gn.29.34": [self.d(p=0.94)]}}  # below person+place's 0.95
         self.assertEqual(len(jev_problems(low, self.IDS, self.UNITS)), 1)
         self.assertTrue(jev_problems({"units": ok["units"]}, self.IDS, self.UNITS))  # no cutoffs
