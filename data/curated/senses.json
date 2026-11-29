@@ -17738,8 +17738,8 @@
      "latin": "Henoch",
      "it": "Enoc",
      "en": "Enoch",
-     "descr_it": "figlio di Caino",
-     "descr_en": "son of Cain",
+     "descr_it": "figlio di Caino, padre di Irad; Caino diede il suo nome alla città che costruì (Gn 4,17-18)",
+     "descr_en": "son of Cain, father of Irad; Cain named the city he built after him (Gn 4:17-18)",
      "relations": [
       {
        "rel": "child_of",
@@ -17756,8 +17756,8 @@
      "latin": "Henoch",
      "it": "Enoc",
      "en": "Enoch",
-     "descr_it": "città costruita da Caino e chiamata col nome del figlio",
-     "descr_en": "city built by Cain and named after his son",
+     "descr_it": "città costruita da Caino e chiamata col nome del figlio Enoc (Gn 4,17)",
+     "descr_en": "city built by Cain and named after his son Enoch (Gn 4:17)",
      "relations": [],
      "certain": true
     }

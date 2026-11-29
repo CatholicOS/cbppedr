@@ -40548,17 +40548,20 @@
     "en": "Enoch"
    },
    "description": {
-    "it": "figlio di Caino",
-    "en": "son of Cain"
+    "it": "figlio di Caino, padre di Irad; Caino diede il suo nome alla città che costruì (Gn 4,17-18)",
+    "en": "son of Cain, father of Irad; Cain named the city he built after him (Gn 4:17-18)"
    },
    "attested": [
-    "btu:gn.4.17"
+    "btu:gn.4.17",
+    "btu:gn.4.18"
    ],
    "relations": [],
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:ENOCH#1"
+    "ndeib:ENOCH#1",
+    "reviewer:round3",
+    "nv:btu:gn.4.18"
    ]
   },
   "bpers:henoch.iared-filius": {
@@ -40577,7 +40580,15 @@
     "btu:gn.5.18",
     "btu:gn.5.21",
     "btu:gn.5.22",
-    "btu:gn.5.24"
+    "btu:gn.5.24",
+    "btu:gn.5.19",
+    "btu:gn.5.23",
+    "btu:1par.1.3",
+    "btu:eccli.44.16",
+    "btu:eccli.49.16",
+    "btu:lc.3.37",
+    "btu:heb.11.5",
+    "btu:ids.1.14"
    ],
    "relations": [
     {
@@ -40591,7 +40602,10 @@
    "qid": null,
    "qid_status": "unresolved",
    "evidence": [
-    "ndeib:ENOCH#2"
+    "ndeib:ENOCH#2",
+    "reviewer:round3",
+    "nv:btu:lc.3.37",
+    "nv:btu:ids.1.14"
    ]
   },
   "bpers:henoch.madian-filius": {

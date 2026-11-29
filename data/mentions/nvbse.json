@@ -11071,13 +11071,7 @@
      "start": 0,
      "end": 6,
      "check": "dc73cb02",
-     "candidates": [
-      "bpers:henoch.cain-filius",
-      "bpers:henoch.iared-filius",
-      "bpers:henoch.madian-filius",
-      "bpers:henoch.ruben-filius",
-      "bplace:henoch"
-     ]
+     "entry": "bpers:henoch.iared-filius"
     },
     {
      "start": 8,
@@ -137077,13 +137071,7 @@
      "start": 0,
      "end": 6,
      "check": "dc73cb02",
-     "candidates": [
-      "bpers:henoch.cain-filius",
-      "bpers:henoch.iared-filius",
-      "bpers:henoch.madian-filius",
-      "bpers:henoch.ruben-filius",
-      "bplace:henoch"
-     ]
+     "entry": "bpers:henoch.iared-filius"
     }
    ]
   },
@@ -137993,13 +137981,7 @@
      "start": 33,
      "end": 39,
      "check": "dc73cb02",
-     "candidates": [
-      "bpers:henoch.cain-filius",
-      "bpers:henoch.iared-filius",
-      "bpers:henoch.madian-filius",
-      "bpers:henoch.ruben-filius",
-      "bplace:henoch"
-     ]
+     "entry": "bpers:henoch.iared-filius"
     }
    ]
   },
@@ -178302,13 +178284,7 @@
      "start": 6,
      "end": 12,
      "check": "dc73cb02",
-     "candidates": [
-      "bpers:henoch.cain-filius",
-      "bpers:henoch.iared-filius",
-      "bpers:henoch.madian-filius",
-      "bpers:henoch.ruben-filius",
-      "bplace:henoch"
-     ]
+     "entry": "bpers:henoch.cain-filius"
     },
     {
      "start": 20,
@@ -182281,13 +182257,7 @@
      "start": 32,
      "end": 38,
      "check": "dc73cb02",
-     "candidates": [
-      "bpers:henoch.cain-filius",
-      "bpers:henoch.iared-filius",
-      "bpers:henoch.madian-filius",
-      "bpers:henoch.ruben-filius",
-      "bplace:henoch"
-     ]
+     "entry": "bpers:henoch.iared-filius"
     }
    ]
   },
@@ -182354,13 +182324,7 @@
      "start": 25,
      "end": 31,
      "check": "dc73cb02",
-     "candidates": [
-      "bpers:henoch.cain-filius",
-      "bpers:henoch.iared-filius",
-      "bpers:henoch.madian-filius",
-      "bpers:henoch.ruben-filius",
-      "bplace:henoch"
-     ]
+     "entry": "bpers:henoch.iared-filius"
     }
    ]
   },
@@ -183828,13 +183792,7 @@
      "start": 5,
      "end": 11,
      "check": "dc73cb02",
-     "candidates": [
-      "bpers:henoch.cain-filius",
-      "bpers:henoch.iared-filius",
-      "bpers:henoch.madian-filius",
-      "bpers:henoch.ruben-filius",
-      "bplace:henoch"
-     ]
+     "entry": "bpers:henoch.iared-filius"
     }
    ]
   },
@@ -193783,14 +193741,9 @@
     },
     {
      "start": 68,
-     "end": 73,
-     "check": "d2bfbb71",
-     "candidates": [
-      "bplace:petra",
-      "bplace:petra-dividens",
-      "bplace:petra.deserti",
-      "bplace:petra.terminus"
-     ]
+     "end": 78,
+     "check": "71235a50",
+     "entry": "bplace:petra-oreb"
     },
     {
      "start": 74,
@@ -195639,13 +195592,7 @@
      "start": 42,
      "end": 48,
      "check": "dc73cb02",
-     "candidates": [
-      "bpers:henoch.cain-filius",
-      "bpers:henoch.iared-filius",
-      "bpers:henoch.madian-filius",
-      "bpers:henoch.ruben-filius",
-      "bplace:henoch"
-     ]
+     "entry": "bpers:henoch.iared-filius"
     }
    ]
   },
@@ -236610,22 +236557,16 @@
     },
     {
      "start": 76,
-     "end": 81,
-     "check": "d2bfbb71",
-     "candidates": [
-      "bplace:petra",
-      "bplace:petra-dividens",
-      "bplace:petra.deserti",
-      "bplace:petra.terminus"
-     ]
+     "end": 86,
+     "check": "71235a50",
+     "entry": "bplace:petra-oreb"
     },
     {
      "start": 82,
      "end": 86,
      "check": "16693f40",
      "candidates": [
-      "bpers:oreb",
-      "bplace:petra-oreb"
+      "bpers:oreb"
      ]
     },
     {
@@ -248197,13 +248138,7 @@
      "start": 29,
      "end": 35,
      "check": "dc73cb02",
-     "candidates": [
-      "bpers:henoch.cain-filius",
-      "bpers:henoch.iared-filius",
-      "bpers:henoch.madian-filius",
-      "bpers:henoch.ruben-filius",
-      "bplace:henoch"
-     ]
+     "entry": "bpers:henoch.iared-filius"
     },
     {
      "start": 46,
